@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "revision": "9fba1ea26b7b088ea1c928f7ad7a9ad508744fb4427180e20960c292a24cf1fc",
-  "built_at": "2026-12-01T06:58:21+08:00",
+  "revision": "bedb778cdc845f907ff6ac14dad70fa43e1898c077d2ec4bcee7700a8ccb4f3a",
+  "built_at": "2026-12-01T07:25:11+08:00",
   "strategy_as_of": "2026-11-30",
   "marks_as_of": "2026-11-30",
   "marks_quality": "OK",
@@ -64,8 +64,8 @@
       "hs300_dd60": -0.1104344870560245,
       "regime": "HIGH_RISK",
       "regime_cn": "高风险",
-      "quality": "OK_CROSSCHECKED|WARN_QVIX_MISSING",
-      "model_confidence": 86.4
+      "quality": "WARN_QVIX_MISSING",
+      "model_confidence": 86.5
     },
     "active_stage_ids": [
       "RISING_HARD",
@@ -3121,7 +3121,7 @@
         "rt_d1": -9.899999999999991,
         "rt_d5": 6.600000000000001,
         "hs300_dd60": -0.1104344870560245,
-        "model_confidence": 86.4,
+        "model_confidence": 86.5,
         "regime_cn": "高风险"
       },
       "active_stages": [
@@ -36930,7 +36930,7 @@
         "fresh_for_as_of": true
       }
     },
-    "updated_at": "2026-11-30T22:57:04+00:00",
+    "updated_at": "2026-11-30T23:25:11+00:00",
     "published_bar_preservation": {
       "status": "used",
       "candidate_as_of": "2026-11-30",
