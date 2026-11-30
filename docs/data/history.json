@@ -14385,7 +14385,7 @@
   },
   {
     "date": "2026-11-30",
-    "risk_temperature": 66.6,
+    "risk_temperature": 66.7,
     "regime": "HIGH_RISK",
     "avix_clean": 21.3322,
     "qvix": null,
@@ -14396,7 +14396,7 @@
     "qvix_replica_quality": "OK_REPLICA_ROLLING_MEDIAN_BASIS",
     "hs300_close": 4114.317,
     "drawdown_pressure": 87.8859,
-    "breadth_pressure": 5.3064,
-    "model_confidence": 86.5
+    "breadth_pressure": 6.4044,
+    "model_confidence": 86.4
   }
 ]

@@ -46,16 +46,16 @@
   },
   "market_state": {
     "trade_date": "2026-11-30",
-    "rt": 66.6,
+    "rt": 66.7,
     "prev_rt": 76.6,
-    "rt_d1": -10.0,
-    "rt_d5": 6.499999999999993,
+    "rt_d1": -9.899999999999991,
+    "rt_d5": 6.600000000000001,
     "rt_rollmax_10": 76.6,
     "hs300_dd60": -0.1104344870560245,
     "regime": "HIGH_RISK",
     "regime_cn": "高风险",
-    "quality": "WARN_QVIX_MISSING",
-    "model_confidence": 86.5
+    "quality": "OK_CROSSCHECKED|WARN_QVIX_MISSING",
+    "model_confidence": 86.4
   },
   "active_stage_ids": [
     "RISING_HARD",
@@ -3107,11 +3107,11 @@
       }
     },
     "market_state": {
-      "rt": 66.6,
-      "rt_d1": -10.0,
-      "rt_d5": 6.499999999999993,
+      "rt": 66.7,
+      "rt_d1": -9.899999999999991,
+      "rt_d5": 6.600000000000001,
       "hs300_dd60": -0.1104344870560245,
-      "model_confidence": 86.5,
+      "model_confidence": 86.4,
       "regime_cn": "高风险"
     },
     "active_stages": [
