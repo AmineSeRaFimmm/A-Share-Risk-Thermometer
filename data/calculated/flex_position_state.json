@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-30",
   "mode": "aggressive",
   "core": {
     "status": "open",
     "entry_signal_date": "2026-11-25",
     "entry_date": "2026-11-26",
     "exit_due_date": "2026-12-02",
-    "days_held": 2,
-    "days_remaining": 3,
+    "days_held": 3,
+    "days_remaining": 2,
     "stage_id": "CSI300_CORE_BUY",
     "names": [
       "沪深300"
@@ -25,8 +25,8 @@
     "entry_signal_date": "2026-11-24",
     "entry_date": "2026-11-25",
     "exit_due_date": "2026-12-04",
-    "days_held": 3,
-    "days_remaining": 5,
+    "days_held": 4,
+    "days_remaining": 4,
     "stage_id": "FALLING_HARD",
     "names": [
       "有色金属",
@@ -1106,6 +1106,70 @@
         }
       ],
       "execution_basis": "ETF_OPEN_CONFIRMED"
+    },
+    {
+      "event_type": "EXIT",
+      "close_code": "EVENT_FLIP",
+      "reason_cn": "卫星已持有 4 日 ≥ 最短 3 日，开仓阶段 FALLING_HARD 命中对立 RISING_HARD，提前平仓",
+      "days_held": 4,
+      "id": "satellite:2026-11-24:2026-11-25:2026-11-30:EVENT_FLIP",
+      "sleeve": "satellite",
+      "trigger_date": "2026-11-30",
+      "signal_date": "2026-11-30",
+      "execution_date": "2026-12-01",
+      "execution_status": "PENDING",
+      "execution_bar_complete": false,
+      "position": {
+        "status": "open",
+        "entry_signal_date": "2026-11-24",
+        "entry_date": "2026-11-25",
+        "exit_due_date": "2026-12-04",
+        "days_held": 4,
+        "days_remaining": 4,
+        "stage_id": "FALLING_HARD",
+        "names": [
+          "有色金属",
+          "煤炭",
+          "基础化工",
+          "电力设备"
+        ],
+        "weights": {
+          "有色金属": 0.3741,
+          "煤炭": 0.2996,
+          "基础化工": 0.1902,
+          "电力设备": 0.136
+        },
+        "etf_code": null,
+        "execution_mode": "T_PLUS_1_OPEN",
+        "entry_price_type": "open",
+        "planned_hold_days": null
+      },
+      "reentry_policy": "NO_SIGNAL_ON_EXIT_SESSION_NEXT_SESSION_SIGNAL",
+      "event_id": "satellite:2026-11-24:2026-11-25:2026-11-30:EVENT_FLIP",
+      "signal_id": "2026-11-24",
+      "requires_open_marks": true,
+      "members": [
+        {
+          "name": "有色金属",
+          "etf_code": "512400",
+          "weight_in_sleeve": 0.3741
+        },
+        {
+          "name": "煤炭",
+          "etf_code": "515220",
+          "weight_in_sleeve": 0.2996
+        },
+        {
+          "name": "基础化工",
+          "etf_code": "516020",
+          "weight_in_sleeve": 0.1902
+        },
+        {
+          "name": "电力设备",
+          "etf_code": "516850",
+          "weight_in_sleeve": 0.136
+        }
+      ]
     }
   ],
   "cooldown_through": {

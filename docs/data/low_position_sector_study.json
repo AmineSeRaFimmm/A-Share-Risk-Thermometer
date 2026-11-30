@@ -49,11 +49,11 @@
       "return_5y": -0.6332,
       "benchmark_return_5y": -0.2203,
       "relative_return_5y": -0.4129,
-      "pe_ttm": 23.73,
-      "pb": 2.11,
-      "dividend_yield": 2.76,
-      "valuation_low_score": 0.4301,
-      "low_position_score": 94.5588,
+      "pe_ttm": 23.94,
+      "pb": 2.13,
+      "dividend_yield": 2.73,
+      "valuation_low_score": 0.4194,
+      "low_position_score": 94.505,
       "relationship_type": "关系偏弱或样本不足"
     },
     {
@@ -72,11 +72,11 @@
       "return_5y": -0.5229,
       "benchmark_return_5y": -0.1908,
       "relative_return_5y": -0.3322,
-      "pe_ttm": 6.58,
+      "pe_ttm": 6.78,
       "pb": 0.72,
-      "dividend_yield": 2.28,
-      "valuation_low_score": 0.7581,
-      "low_position_score": 93.6729,
+      "dividend_yield": 2.26,
+      "valuation_low_score": 0.7634,
+      "low_position_score": 93.6998,
       "relationship_type": "高温回落修复观察"
     },
     {
@@ -95,9 +95,9 @@
       "return_5y": -0.4903,
       "benchmark_return_5y": -0.1908,
       "relative_return_5y": -0.2995,
-      "pe_ttm": 19.31,
-      "pb": 1.62,
-      "dividend_yield": 2.28,
+      "pe_ttm": 19.58,
+      "pb": 1.64,
+      "dividend_yield": 2.24,
       "valuation_low_score": 0.5323,
       "low_position_score": 86.7767,
       "relationship_type": "关系偏弱或样本不足"
@@ -118,11 +118,11 @@
       "return_5y": -0.4587,
       "benchmark_return_5y": -0.1908,
       "relative_return_5y": -0.2679,
-      "pe_ttm": 19.88,
-      "pb": 0.89,
-      "dividend_yield": 2.75,
-      "valuation_low_score": 0.6667,
-      "low_position_score": 86.5852,
+      "pe_ttm": 20.0,
+      "pb": 0.9,
+      "dividend_yield": 2.73,
+      "valuation_low_score": 0.6774,
+      "low_position_score": 86.639,
       "relationship_type": "关系偏弱或样本不足"
     },
     {
@@ -141,9 +141,9 @@
       "return_5y": -0.4232,
       "benchmark_return_5y": -0.1908,
       "relative_return_5y": -0.2325,
-      "pe_ttm": 27.14,
-      "pb": 2.13,
-      "dividend_yield": 2.0,
+      "pe_ttm": 27.76,
+      "pb": 2.18,
+      "dividend_yield": 1.95,
       "valuation_low_score": 0.2796,
       "low_position_score": 83.8788,
       "relationship_type": "高温回落修复观察"
@@ -166,11 +166,11 @@
       "return_5y": -0.6332,
       "benchmark_return_5y": -0.2203,
       "relative_return_5y": -0.4129,
-      "pe_ttm": 23.73,
-      "pb": 2.11,
-      "dividend_yield": 2.76,
-      "valuation_low_score": 0.4301,
-      "low_position_score": 94.5588
+      "pe_ttm": 23.94,
+      "pb": 2.13,
+      "dividend_yield": 2.73,
+      "valuation_low_score": 0.4194,
+      "low_position_score": 94.505
     },
     {
       "symbol": 801180.0,
@@ -188,11 +188,11 @@
       "return_5y": -0.5229,
       "benchmark_return_5y": -0.1908,
       "relative_return_5y": -0.3322,
-      "pe_ttm": 6.58,
+      "pe_ttm": 6.78,
       "pb": 0.72,
-      "dividend_yield": 2.28,
-      "valuation_low_score": 0.7581,
-      "low_position_score": 93.6729
+      "dividend_yield": 2.26,
+      "valuation_low_score": 0.7634,
+      "low_position_score": 93.6998
     },
     {
       "symbol": 801200.0,
@@ -210,9 +210,9 @@
       "return_5y": -0.4903,
       "benchmark_return_5y": -0.1908,
       "relative_return_5y": -0.2995,
-      "pe_ttm": 19.31,
-      "pb": 1.62,
-      "dividend_yield": 2.28,
+      "pe_ttm": 19.58,
+      "pb": 1.64,
+      "dividend_yield": 2.24,
       "valuation_low_score": 0.5323,
       "low_position_score": 86.7767
     },
@@ -232,11 +232,11 @@
       "return_5y": -0.4587,
       "benchmark_return_5y": -0.1908,
       "relative_return_5y": -0.2679,
-      "pe_ttm": 19.88,
-      "pb": 0.89,
-      "dividend_yield": 2.75,
-      "valuation_low_score": 0.6667,
-      "low_position_score": 86.5852
+      "pe_ttm": 20.0,
+      "pb": 0.9,
+      "dividend_yield": 2.73,
+      "valuation_low_score": 0.6774,
+      "low_position_score": 86.639
     },
     {
       "symbol": 801210.0,
@@ -254,9 +254,9 @@
       "return_5y": -0.4232,
       "benchmark_return_5y": -0.1908,
       "relative_return_5y": -0.2325,
-      "pe_ttm": 27.14,
-      "pb": 2.13,
-      "dividend_yield": 2.0,
+      "pe_ttm": 27.76,
+      "pb": 2.18,
+      "dividend_yield": 1.95,
       "valuation_low_score": 0.2796,
       "low_position_score": 83.8788
     },
@@ -276,11 +276,11 @@
       "return_5y": -0.3796,
       "benchmark_return_5y": -0.1908,
       "relative_return_5y": -0.1889,
-      "pe_ttm": 22.12,
+      "pe_ttm": 22.1,
       "pb": 3.76,
-      "dividend_yield": 4.49,
-      "valuation_low_score": 0.4409,
-      "low_position_score": 79.1543
+      "dividend_yield": 4.5,
+      "valuation_low_score": 0.4516,
+      "low_position_score": 79.208
     },
     {
       "symbol": 801140.0,
@@ -298,9 +298,9 @@
       "return_5y": -0.3503,
       "benchmark_return_5y": -0.1908,
       "relative_return_5y": -0.1595,
-      "pe_ttm": 20.73,
-      "pb": 1.77,
-      "dividend_yield": 3.09,
+      "pe_ttm": 21.18,
+      "pb": 1.8,
+      "dividend_yield": 3.02,
       "valuation_low_score": 0.5699,
       "low_position_score": 79.116
     },
@@ -320,11 +320,11 @@
       "return_5y": -0.4487,
       "benchmark_return_5y": -0.1908,
       "relative_return_5y": -0.258,
-      "pe_ttm": 19.79,
-      "pb": 2.29,
-      "dividend_yield": 1.86,
-      "valuation_low_score": 0.3548,
-      "low_position_score": 77.4892
+      "pe_ttm": 20.37,
+      "pb": 2.35,
+      "dividend_yield": 1.81,
+      "valuation_low_score": 0.3387,
+      "low_position_score": 77.4085
     },
     {
       "symbol": 801720.0,
@@ -342,9 +342,9 @@
       "return_5y": -0.2056,
       "benchmark_return_5y": -0.1908,
       "relative_return_5y": -0.0148,
-      "pe_ttm": 10.5,
-      "pb": 0.56,
-      "dividend_yield": 3.61,
+      "pe_ttm": 10.64,
+      "pb": 0.57,
+      "dividend_yield": 3.56,
       "valuation_low_score": 0.8817,
       "low_position_score": 76.9786
     },
@@ -364,11 +364,11 @@
       "return_5y": -0.4544,
       "benchmark_return_5y": -0.1908,
       "relative_return_5y": -0.2636,
-      "pe_ttm": 22.1,
-      "pb": 1.49,
-      "dividend_yield": 3.51,
-      "valuation_low_score": 0.6183,
-      "low_position_score": 75.5683
+      "pe_ttm": 23.21,
+      "pb": 1.58,
+      "dividend_yield": 3.38,
+      "valuation_low_score": 0.5806,
+      "low_position_score": 75.3802
     },
     {
       "symbol": 801150.0,
@@ -386,9 +386,9 @@
       "return_5y": -0.3883,
       "benchmark_return_5y": -0.1908,
       "relative_return_5y": -0.1975,
-      "pe_ttm": 25.49,
-      "pb": 2.54,
-      "dividend_yield": 1.81,
+      "pe_ttm": 25.79,
+      "pb": 2.56,
+      "dividend_yield": 1.8,
       "valuation_low_score": 0.1935,
       "low_position_score": 73.7923
     },
@@ -408,9 +408,9 @@
       "return_5y": -0.2669,
       "benchmark_return_5y": -0.1908,
       "relative_return_5y": -0.0761,
-      "pe_ttm": 34.84,
-      "pb": 3.4,
-      "dividend_yield": 1.28,
+      "pe_ttm": 36.22,
+      "pb": 3.53,
+      "dividend_yield": 1.23,
       "valuation_low_score": 0.0753,
       "low_position_score": 73.4585
     }

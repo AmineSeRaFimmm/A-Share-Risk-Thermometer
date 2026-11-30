@@ -1,19 +1,19 @@
 {
   "status": "ready",
   "latest": {
-    "trade_date": "2026-11-27",
+    "trade_date": "2026-11-30",
     "execution_trade_date": null,
     "execution_sse_open": null,
-    "avix": 24.6755,
-    "sse_open": 3482.375,
-    "sse_close": 3606.487,
-    "sse_ret1": 0.0373,
-    "sse_ret10": -0.0077,
-    "sse_ma5": 3529.4312,
-    "sse_ma10": 3553.3547,
+    "avix": 21.3322,
+    "sse_open": 3600.538,
+    "sse_close": 3674.492,
+    "sse_ret1": 0.0189,
+    "sse_ret10": 0.02,
+    "sse_ma5": 3556.54,
+    "sse_ma10": 3560.5469,
     "s3_signal": false,
-    "s4_signal": true,
-    "s3_s4_signal": true,
+    "s4_signal": false,
+    "s3_s4_signal": false,
     "s3_buy": false,
     "s3_sell": false,
     "s4_buy": false,
@@ -26,31 +26,6 @@
     "signal_quality": "OK"
   },
   "recent_buy": [
-    {
-      "trade_date": "2020-02-06",
-      "execution_trade_date": "2020-02-07",
-      "execution_sse_open": 2858.932,
-      "avix": 25.149,
-      "sse_open": 2826.885,
-      "sse_close": 2866.51,
-      "sse_ret1": 0.0172,
-      "sse_ret10": -0.0723,
-      "sse_ma5": 2838.204,
-      "sse_ma10": 2954.9281,
-      "s3_signal": true,
-      "s4_signal": true,
-      "s3_s4_signal": true,
-      "s3_buy": false,
-      "s3_sell": false,
-      "s4_buy": true,
-      "s4_sell": false,
-      "s3_s4_buy": false,
-      "s3_s4_sell": false,
-      "s3_sell_reason": "",
-      "s4_sell_reason": "",
-      "s3_s4_sell_reason": "",
-      "signal_quality": "OK"
-    },
     {
       "trade_date": "2020-07-20",
       "execution_trade_date": "2020-07-21",
@@ -525,6 +500,31 @@
       "s4_sell_reason": "",
       "s3_s4_sell_reason": "",
       "signal_quality": "OK"
+    },
+    {
+      "trade_date": "2026-11-27",
+      "execution_trade_date": "2026-11-30",
+      "execution_sse_open": 3600.538,
+      "avix": 24.6755,
+      "sse_open": 3482.375,
+      "sse_close": 3606.487,
+      "sse_ret1": 0.0373,
+      "sse_ret10": -0.0077,
+      "sse_ma5": 3529.4312,
+      "sse_ma10": 3553.3547,
+      "s3_signal": false,
+      "s4_signal": true,
+      "s3_s4_signal": true,
+      "s3_buy": false,
+      "s3_sell": false,
+      "s4_buy": true,
+      "s4_sell": false,
+      "s3_s4_buy": true,
+      "s3_s4_sell": false,
+      "s3_sell_reason": "",
+      "s4_sell_reason": "",
+      "s3_s4_sell_reason": "",
+      "signal_quality": "OK"
     }
   ],
   "recent_sell": [
@@ -906,8 +906,8 @@
   ],
   "position": {
     "s3": "flat",
-    "s4": "flat",
-    "s3_s4": "flat",
+    "s4": "holding",
+    "s3_s4": "holding",
     "last_action": {
       "s3": {
         "action": "sell",
@@ -915,14 +915,12 @@
         "reason": "AVIX<20"
       },
       "s4": {
-        "action": "sell",
-        "trade_date": "2026-08-07",
-        "reason": "AVIX<20"
+        "action": "buy",
+        "trade_date": "2026-11-27"
       },
       "s3_s4": {
-        "action": "sell",
-        "trade_date": "2026-08-07",
-        "reason": "AVIX<20"
+        "action": "buy",
+        "trade_date": "2026-11-27"
       }
     }
   },
