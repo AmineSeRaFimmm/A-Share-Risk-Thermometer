@@ -1,16 +1,16 @@
 {
   "status": "ready",
   "latest": {
-    "trade_date": "2026-12-01",
+    "trade_date": "2026-12-02",
     "execution_trade_date": null,
     "execution_sse_open": null,
-    "avix": 19.674,
-    "sse_open": 3644.201,
-    "sse_close": 3653.223,
-    "sse_ret1": -0.0058,
-    "sse_ret10": 0.0191,
-    "sse_ma5": 3577.5108,
-    "sse_ma10": 3567.4113,
+    "avix": 18.2335,
+    "sse_open": 3655.246,
+    "sse_close": 3667.755,
+    "sse_ret1": 0.004,
+    "sse_ret10": 0.0223,
+    "sse_ma5": 3615.7678,
+    "sse_ma10": 3575.4036,
     "s3_signal": false,
     "s4_signal": false,
     "s3_s4_signal": false,
@@ -902,12 +902,37 @@
       "s4_sell_reason": "AVIX<20",
       "s3_s4_sell_reason": "AVIX<20",
       "signal_quality": "OK"
+    },
+    {
+      "trade_date": "2026-12-01",
+      "execution_trade_date": "2026-12-02",
+      "execution_sse_open": 3655.246,
+      "avix": 19.674,
+      "sse_open": 3644.201,
+      "sse_close": 3653.223,
+      "sse_ret1": -0.0058,
+      "sse_ret10": 0.0191,
+      "sse_ma5": 3577.5108,
+      "sse_ma10": 3567.4113,
+      "s3_signal": false,
+      "s4_signal": false,
+      "s3_s4_signal": false,
+      "s3_buy": false,
+      "s3_sell": false,
+      "s4_buy": false,
+      "s4_sell": true,
+      "s3_s4_buy": false,
+      "s3_s4_sell": true,
+      "s3_sell_reason": "",
+      "s4_sell_reason": "AVIX<20",
+      "s3_s4_sell_reason": "AVIX<20",
+      "signal_quality": "OK"
     }
   ],
   "position": {
     "s3": "flat",
-    "s4": "holding",
-    "s3_s4": "holding",
+    "s4": "flat",
+    "s3_s4": "flat",
     "last_action": {
       "s3": {
         "action": "sell",
@@ -915,12 +940,14 @@
         "reason": "AVIX<20"
       },
       "s4": {
-        "action": "buy",
-        "trade_date": "2026-11-27"
+        "action": "sell",
+        "trade_date": "2026-12-01",
+        "reason": "AVIX<20"
       },
       "s3_s4": {
-        "action": "buy",
-        "trade_date": "2026-11-27"
+        "action": "sell",
+        "trade_date": "2026-12-01",
+        "reason": "AVIX<20"
       }
     }
   },
