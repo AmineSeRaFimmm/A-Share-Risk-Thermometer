@@ -1,9 +1,9 @@
 {
-  "build_time": "2026-12-02T13:58:38+08:00",
+  "build_time": "2026-12-02T15:20:59+08:00",
   "etf_marks_as_of": "2026-12-02",
   "etf_marks_quality": "OK",
   "etf_marks_revision": "2026-12-02|OK",
-  "flex_snapshot_revision": "526dec4a4600bea0f1a2d098e06d5f4c6351d13e65826c9935a67f4ae03a9d1b",
+  "flex_snapshot_revision": "75d6b455fa4095153f4c1462968fa0b305a987ca1c8f7c70a92f597d92bf0bc0",
   "flex_snapshot_strategy_as_of": "2026-12-02",
   "flex_snapshot_marks_as_of": "2026-12-02",
   "revision_reason": "SITE_BUILD"
