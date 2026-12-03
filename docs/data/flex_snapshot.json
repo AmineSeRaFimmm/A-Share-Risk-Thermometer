@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "revision": "1cb9728a3c5a612d26cc1fead79aa284bfaf6a915bbd86c66e7a98054ec21fe3",
-  "built_at": "2026-12-03T20:00:33+08:00",
+  "revision": "4d528aaafce0c2915f432fc495f5d77241b881381d0dd183b486b34274dbac12",
+  "built_at": "2026-12-03T20:38:21+08:00",
   "strategy_as_of": "2026-12-03",
   "marks_as_of": "2026-12-03",
   "marks_quality": "OK_FINAL_QUOTE_PENDING_DAILY_CONFIRMATION",
@@ -9073,20 +9073,7 @@
     "coverage_missing_codes": [],
     "coverage_stale_codes": [
       "159766",
-      "159995",
-      "512010",
-      "512200",
-      "512580",
-      "512660",
-      "512800",
-      "512880",
-      "513180",
-      "515210",
-      "515710",
-      "515880",
-      "516110",
-      "516670",
-      "560620"
+      "159995"
     ],
     "coverage_complete_as_of": "2026-12-02",
     "quality": "OK_FINAL_QUOTE_PENDING_DAILY_CONFIRMATION",
@@ -18716,10 +18703,7 @@
         "bar_count": 159,
         "first": "2026-04-13",
         "last": "2026-12-03",
-        "fresh_for_as_of": true,
-        "bar_sources": {
-          "2026-12-03": "TENCENT_ETF_FINAL_QUOTE"
-        }
+        "fresh_for_as_of": true
       },
       "512010": {
         "etf_code": "512010",
@@ -19671,12 +19655,18 @@
             "close": 0.38,
             "high": 0.382,
             "low": 0.377
+          },
+          "2026-12-03": {
+            "open": 0.381,
+            "close": 0.382,
+            "high": 0.387,
+            "low": 0.38
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true
       },
       "512200": {
         "etf_code": "512200",
@@ -20628,12 +20618,18 @@
             "close": 1.067,
             "high": 1.07,
             "low": 1.051
+          },
+          "2026-12-03": {
+            "open": 1.064,
+            "close": 1.068,
+            "high": 1.078,
+            "low": 1.058
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true
       },
       "512400": {
         "etf_code": "512400",
@@ -21596,10 +21592,7 @@
         "bar_count": 159,
         "first": "2026-04-13",
         "last": "2026-12-03",
-        "fresh_for_as_of": true,
-        "bar_sources": {
-          "2026-12-03": "TENCENT_ETF_FINAL_QUOTE"
-        }
+        "fresh_for_as_of": true
       },
       "512430": {
         "etf_code": "512430",
@@ -22484,10 +22477,7 @@
         "bar_count": 146,
         "first": "2026-04-30",
         "last": "2026-12-03",
-        "fresh_for_as_of": true,
-        "bar_sources": {
-          "2026-12-03": "TENCENT_ETF_FINAL_QUOTE"
-        }
+        "fresh_for_as_of": true
       },
       "512580": {
         "etf_code": "512580",
@@ -23439,12 +23429,18 @@
             "close": 0.972,
             "high": 0.981,
             "low": 0.966
+          },
+          "2026-12-03": {
+            "open": 0.971,
+            "close": 0.973,
+            "high": 0.98,
+            "low": 0.97
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true
       },
       "512660": {
         "etf_code": "512660",
@@ -24396,12 +24392,18 @@
             "close": 0.985,
             "high": 1.0,
             "low": 0.971
+          },
+          "2026-12-03": {
+            "open": 0.981,
+            "close": 0.988,
+            "high": 1.0,
+            "low": 0.978
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true
       },
       "512800": {
         "etf_code": "512800",
@@ -25353,12 +25355,18 @@
             "close": 0.903,
             "high": 0.907,
             "low": 0.897
+          },
+          "2026-12-03": {
+            "open": 0.9,
+            "close": 0.9,
+            "high": 0.907,
+            "low": 0.893
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true
       },
       "512880": {
         "etf_code": "512880",
@@ -26310,12 +26318,18 @@
             "close": 0.979,
             "high": 0.987,
             "low": 0.976
+          },
+          "2026-12-03": {
+            "open": 0.977,
+            "close": 0.978,
+            "high": 0.982,
+            "low": 0.976
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true
       },
       "512980": {
         "etf_code": "512980",
@@ -27278,10 +27292,7 @@
         "bar_count": 159,
         "first": "2026-04-13",
         "last": "2026-12-03",
-        "fresh_for_as_of": true,
-        "bar_sources": {
-          "2026-12-03": "TENCENT_ETF_FINAL_QUOTE"
-        }
+        "fresh_for_as_of": true
       },
       "513180": {
         "etf_code": "513180",
@@ -28233,12 +28244,18 @@
             "close": 0.442,
             "high": 0.45,
             "low": 0.437
+          },
+          "2026-12-03": {
+            "open": 0.443,
+            "close": 0.44,
+            "high": 0.445,
+            "low": 0.436
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true
       },
       "515210": {
         "etf_code": "515210",
@@ -29190,12 +29207,18 @@
             "close": 1.012,
             "high": 1.017,
             "low": 1.007
+          },
+          "2026-12-03": {
+            "open": 1.012,
+            "close": 1.012,
+            "high": 1.021,
+            "low": 1.011
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true
       },
       "515220": {
         "etf_code": "515220",
@@ -30158,10 +30181,7 @@
         "bar_count": 159,
         "first": "2026-04-13",
         "last": "2026-12-03",
-        "fresh_for_as_of": true,
-        "bar_sources": {
-          "2026-12-03": "TENCENT_ETF_FINAL_QUOTE"
-        }
+        "fresh_for_as_of": true
       },
       "515710": {
         "etf_code": "515710",
@@ -31113,12 +31133,18 @@
             "close": 0.525,
             "high": 0.528,
             "low": 0.515
+          },
+          "2026-12-03": {
+            "open": 0.525,
+            "close": 0.526,
+            "high": 0.529,
+            "low": 0.521
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true
       },
       "515880": {
         "etf_code": "515880",
@@ -32070,12 +32096,18 @@
             "close": 0.452,
             "high": 0.459,
             "low": 0.446
+          },
+          "2026-12-03": {
+            "open": 0.446,
+            "close": 0.45,
+            "high": 0.459,
+            "low": 0.445
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true
       },
       "516020": {
         "etf_code": "516020",
@@ -33038,10 +33070,7 @@
         "bar_count": 159,
         "first": "2026-04-13",
         "last": "2026-12-03",
-        "fresh_for_as_of": true,
-        "bar_sources": {
-          "2026-12-03": "TENCENT_ETF_FINAL_QUOTE"
-        }
+        "fresh_for_as_of": true
       },
       "516110": {
         "etf_code": "516110",
@@ -33993,12 +34022,18 @@
             "close": 1.019,
             "high": 1.035,
             "low": 1.013
+          },
+          "2026-12-03": {
+            "open": 1.02,
+            "close": 1.014,
+            "high": 1.024,
+            "low": 1.012
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true
       },
       "516670": {
         "etf_code": "516670",
@@ -34950,12 +34985,18 @@
             "close": 0.588,
             "high": 0.591,
             "low": 0.584
+          },
+          "2026-12-03": {
+            "open": 0.587,
+            "close": 0.589,
+            "high": 0.593,
+            "low": 0.584
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true
       },
       "516850": {
         "etf_code": "516850",
@@ -35918,10 +35959,7 @@
         "bar_count": 159,
         "first": "2026-04-13",
         "last": "2026-12-03",
-        "fresh_for_as_of": true,
-        "bar_sources": {
-          "2026-12-03": "TENCENT_ETF_FINAL_QUOTE"
-        }
+        "fresh_for_as_of": true
       },
       "560620": {
         "etf_code": "560620",
@@ -36873,15 +36911,21 @@
             "close": 0.96,
             "high": 0.963,
             "low": 0.955
+          },
+          "2026-12-03": {
+            "open": 0.96,
+            "close": 0.958,
+            "high": 0.96,
+            "low": 0.957
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true
       }
     },
-    "updated_at": "2026-12-03T10:22:08+00:00",
+    "updated_at": "2026-12-03T12:38:21+00:00",
     "published_bar_preservation": {
       "status": "used",
       "candidate_as_of": "2026-12-03",
@@ -37722,8 +37766,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-08-04",
-          "2026-12-03"
+          "2026-08-04"
         ],
         "512010": [
           "2026-04-13",
@@ -37963,8 +38006,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-08-04",
-          "2026-12-03"
+          "2026-08-04"
         ],
         "512430": [
           "2026-04-30",
@@ -38031,8 +38073,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-08-04",
-          "2026-12-03"
+          "2026-08-04"
         ],
         "512580": [
           "2026-04-13",
@@ -38432,8 +38473,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-08-04",
-          "2026-12-03"
+          "2026-08-04"
         ],
         "513180": [
           "2026-04-13",
@@ -38673,8 +38713,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-08-04",
-          "2026-12-03"
+          "2026-08-04"
         ],
         "515710": [
           "2026-04-13",
@@ -38914,8 +38953,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-08-04",
-          "2026-12-03"
+          "2026-08-04"
         ],
         "516110": [
           "2026-04-13",
@@ -39155,8 +39193,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-08-04",
-          "2026-12-03"
+          "2026-08-04"
         ],
         "560620": [
           "2026-04-13",
