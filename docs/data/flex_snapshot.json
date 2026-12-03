@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "revision": "db4be34b0b7df1398320902b6d5cc36ed55fb15fae7987c23a8b7e700f7e82df",
-  "built_at": "2026-12-03T17:08:05+08:00",
+  "revision": "8c3d7d67b6113ecf3efdc1506805e9e7fb287861de378710286121b002ce49cd",
+  "built_at": "2026-12-03T17:12:46+08:00",
   "strategy_as_of": "2026-12-03",
-  "marks_as_of": "2026-12-02",
-  "marks_quality": "WARN_INCOMPLETE_AS_OF",
+  "marks_as_of": "2026-12-03",
+  "marks_quality": "OK_FINAL_QUOTE_PENDING_DAILY_CONFIRMATION",
   "strategy_publication_status": "CURRENT",
   "official_strategy_pending": false,
   "calendar_coverage_through": "2026-12-31",
@@ -165,19 +165,16 @@
       {
         "sleeve": "core",
         "name": "沪深300",
-        "action": "CLOSE",
-        "action_cn": "到期卖出",
-        "side": "CLOSE",
-        "side_cn": "卖出",
+        "action": "FLAT",
+        "action_cn": "观望/不新开",
+        "side": "FLAT",
+        "side_cn": "观望",
         "priority": "P0",
-        "entry": "下一交易日开盘",
-        "exit": "平仓",
         "weight_target": 0.0,
         "weight_hint": "0%",
-        "why": "核心持有满 5 日，按对应入场路径卖出（CORE_MAX_HOLD 确定性路径）",
-        "close_code": "CORE_MAX_HOLD",
-        "guaranteed": true,
-        "days_held": 6,
+        "why": "未同时满足 60≤RT<80 与 60日回撤≤-5%",
+        "entry": "—",
+        "exit": "—",
         "sector": "沪深300",
         "etf_code": "510300",
         "etf_name": "沪深300ETF华泰柏瑞",
@@ -648,9 +645,9 @@
     ],
     "flex_panel": {
       "version": "flex_v2",
-      "status": "卫星",
+      "status": "持有",
       "status_code": "SAT_ONLY",
-      "headline": "组合 Flex v2：卫星仓",
+      "headline": "组合 Flex v2：持仓管理（无新开）",
       "as_of": "2026-12-03",
       "execution_cn": "CORE严格条件且盘中连续稳定 → T日14:50尾盘执行；其余信号 → T+1开盘",
       "core_tail_policy": {
@@ -2873,23 +2870,19 @@
         "as_of": "2026-12-03",
         "mode": "aggressive",
         "core": {
-          "status": "open",
-          "entry_signal_date": "2026-11-25",
-          "entry_date": "2026-11-26",
-          "exit_due_date": "2026-12-02",
-          "days_held": 6,
+          "status": "flat",
+          "entry_signal_date": null,
+          "entry_date": null,
+          "exit_due_date": null,
+          "days_held": 0,
           "days_remaining": 0,
-          "stage_id": "CSI300_CORE_BUY",
-          "names": [
-            "沪深300"
-          ],
-          "weights": {
-            "沪深300": 1.0
-          },
-          "etf_code": "510300",
+          "stage_id": null,
+          "names": [],
+          "weights": {},
+          "etf_code": null,
           "execution_mode": "T_PLUS_1_OPEN",
           "entry_price_type": "open",
-          "planned_hold_days": 5
+          "planned_hold_days": null
         },
         "satellite": {
           "status": "open",
@@ -4057,8 +4050,8 @@
             "trigger_date": "2026-12-02",
             "signal_date": "2026-12-02",
             "execution_date": "2026-12-03",
-            "execution_status": "PENDING",
-            "execution_bar_complete": false,
+            "execution_status": "EXECUTED",
+            "execution_bar_complete": true,
             "position": {
               "status": "open",
               "entry_signal_date": "2026-11-25",
@@ -4089,12 +4082,12 @@
                 "weight_in_sleeve": 1.0
               }
             ],
-            "execution_blocked_code": "MISSING_EXECUTION_OPEN"
+            "execution_basis": "ETF_OPEN_CONFIRMED"
           }
         ],
         "cooldown_through": {
           "satellite": "2026-12-01",
-          "core": "2026-11-24"
+          "core": "2026-12-03"
         },
         "satellite_risk_check": {
           "signal_id": "2026-12-02",
@@ -4105,42 +4098,48 @@
               "etf_code": "515220",
               "etf_name": "煤炭ETF国泰",
               "weight_in_sleeve": 0.3123,
-              "portfolio_weight": null
+              "portfolio_weight": null,
+              "entry_open": 1.152
             },
             {
               "name": "有色金属",
               "etf_code": "512400",
               "etf_name": "有色金属ETF南方",
               "weight_in_sleeve": 0.3049,
-              "portfolio_weight": null
+              "portfolio_weight": null,
+              "entry_open": 1.335
             },
             {
               "name": "基础化工",
               "etf_code": "516020",
               "etf_name": "化工ETF华宝",
               "weight_in_sleeve": 0.1551,
-              "portfolio_weight": null
+              "portfolio_weight": null,
+              "entry_open": 0.706
             },
             {
               "name": "电力设备",
               "etf_code": "516850",
               "etf_name": "新能源ETF华夏",
               "weight_in_sleeve": 0.1109,
-              "portfolio_weight": null
+              "portfolio_weight": null,
+              "entry_open": 0.693
             },
             {
               "name": "石油石化",
               "etf_code": "159697",
               "etf_name": "石油ETF鹏华",
               "weight_in_sleeve": 0.0612,
-              "portfolio_weight": null
+              "portfolio_weight": null,
+              "entry_open": 1.226
             },
             {
               "name": "轻工制造",
               "etf_code": "512430",
               "etf_name": "家居家电ETF华泰柏瑞",
               "weight_in_sleeve": 0.0556,
-              "portfolio_weight": null
+              "portfolio_weight": null,
+              "entry_open": 0.838
             }
           ],
           "min_hold_days": 3,
@@ -4148,17 +4147,11 @@
           "take_profit": 0.04,
           "transaction_cost_bps_one_way": 1.0,
           "return_formula": "sum(weight * close / entry_open) / (1 + entry_cost_rate) - 1",
-          "status": "BLOCKED",
-          "blocked_code": "MISSING_ENTRY_OPEN",
-          "missing": [
-            "515220",
-            "512400",
-            "516020",
-            "516850",
-            "159697",
-            "512430"
-          ],
-          "reason_cn": "2026-12-03 入场开盘价不完整，不能判定首次止盈止损"
+          "status": "CLEAR",
+          "checked_through": "2026-12-03",
+          "latest_return": -0.0010583109798971702,
+          "days_held": 1,
+          "reason_cn": "截至共同 EOD 尚未触发卫星止盈止损"
         }
       },
       "execution_events": [
@@ -5297,8 +5290,8 @@
           "trigger_date": "2026-12-02",
           "signal_date": "2026-12-02",
           "execution_date": "2026-12-03",
-          "execution_status": "PENDING",
-          "execution_bar_complete": false,
+          "execution_status": "EXECUTED",
+          "execution_bar_complete": true,
           "position": {
             "status": "open",
             "entry_signal_date": "2026-11-25",
@@ -5329,32 +5322,24 @@
               "weight_in_sleeve": 1.0
             }
           ],
-          "execution_blocked_code": "MISSING_EXECUTION_OPEN"
+          "execution_basis": "ETF_OPEN_CONFIRMED"
         }
       ],
       "cooldown_through": {
         "satellite": "2026-12-01",
-        "core": "2026-11-24"
+        "core": "2026-12-03"
       },
       "exit_plan": {
         "as_of": "2026-12-03",
         "core": {
-          "status": "open",
-          "entry_signal_date": "2026-11-25",
-          "entry_date": "2026-11-26",
-          "days_held": 6,
+          "status": "flat",
+          "entry_signal_date": null,
+          "entry_date": null,
+          "days_held": 0,
           "hold_days": 5,
           "execution_mode": "T_PLUS_1_OPEN",
           "entry_price_type": "open",
-          "triggered_close": {
-            "close_code": "CORE_MAX_HOLD",
-            "why": "核心已持有 6 日 ≥ 5 日，必须平仓",
-            "guaranteed": true
-          },
-          "max_signal_date": "2026-12-02",
-          "max_exec_next_open": "2026-12-03",
-          "exit_due_date": "2026-12-02",
-          "days_to_max": 0
+          "triggered_close": null
         },
         "satellite": {
           "status": "open",
@@ -5388,10 +5373,10 @@
       "core": {
         "sleeve": "core",
         "name": "沪深300 主策略",
-        "action": "CLOSE",
-        "action_cn": "到期卖出",
-        "tone": "sell",
-        "detail": "主策略持有期满，下一交易日开盘卖出。",
+        "action": "FLAT",
+        "action_cn": "观望/不新开",
+        "tone": "wait",
+        "detail": "未同时满足 60≤RT<80 与 60日回撤≤-5%。",
         "rule": "60≤RT<80 且 60日回撤≤-5%；持有5日",
         "active": false,
         "etf_code": "510300",
@@ -5399,23 +5384,19 @@
         "etf_label": "510300 沪深300ETF华泰柏瑞",
         "weight_target": 0.0,
         "position": {
-          "status": "open",
-          "entry_signal_date": "2026-11-25",
-          "entry_date": "2026-11-26",
-          "exit_due_date": "2026-12-02",
-          "days_held": 6,
+          "status": "flat",
+          "entry_signal_date": null,
+          "entry_date": null,
+          "exit_due_date": null,
+          "days_held": 0,
           "days_remaining": 0,
-          "stage_id": "CSI300_CORE_BUY",
-          "names": [
-            "沪深300"
-          ],
-          "weights": {
-            "沪深300": 1.0
-          },
-          "etf_code": "510300",
+          "stage_id": null,
+          "names": [],
+          "weights": {},
+          "etf_code": null,
           "execution_mode": "T_PLUS_1_OPEN",
           "entry_price_type": "open",
-          "planned_hold_days": 5
+          "planned_hold_days": null
         },
         "execution_mode": "T_PLUS_1_OPEN"
       },
@@ -5744,34 +5725,7 @@
         }
       },
       "buy_list": [],
-      "sell_list": [
-        {
-          "sleeve": "core",
-          "name": "沪深300",
-          "action": "CLOSE",
-          "action_cn": "到期卖出",
-          "side": "CLOSE",
-          "side_cn": "卖出",
-          "priority": "P0",
-          "entry": "下一交易日开盘",
-          "exit": "平仓",
-          "weight_target": 0.0,
-          "weight_hint": "0%",
-          "why": "核心持有满 5 日，按对应入场路径卖出（CORE_MAX_HOLD 确定性路径）",
-          "close_code": "CORE_MAX_HOLD",
-          "guaranteed": true,
-          "days_held": 6,
-          "sector": "沪深300",
-          "etf_code": "510300",
-          "etf_name": "沪深300ETF华泰柏瑞",
-          "etf_label": "510300 沪深300ETF华泰柏瑞",
-          "etf_quality": "good",
-          "etf_quality_cn": "贴合",
-          "etf_note": "核心指数仓默认标的；备选 510310/159919",
-          "etf_display": "沪深300 → 510300 沪深300ETF华泰柏瑞",
-          "instrument_display": "沪深300（510300 沪深300ETF华泰柏瑞）"
-        }
-      ],
+      "sell_list": [],
       "hold_list": [
         {
           "sleeve": "satellite",
@@ -6052,79 +6006,22 @@
           "instrument_display": "美容护理（159928 消费ETF汇添富）"
         }
       ],
-      "close_list": [
-        {
-          "sleeve": "core",
-          "name": "沪深300",
-          "action": "CLOSE",
-          "action_cn": "到期卖出",
-          "side": "CLOSE",
-          "side_cn": "卖出",
-          "priority": "P0",
-          "entry": "下一交易日开盘",
-          "exit": "平仓",
-          "weight_target": 0.0,
-          "weight_hint": "0%",
-          "why": "核心持有满 5 日，按对应入场路径卖出（CORE_MAX_HOLD 确定性路径）",
-          "close_code": "CORE_MAX_HOLD",
-          "guaranteed": true,
-          "days_held": 6,
-          "sector": "沪深300",
-          "etf_code": "510300",
-          "etf_name": "沪深300ETF华泰柏瑞",
-          "etf_label": "510300 沪深300ETF华泰柏瑞",
-          "etf_quality": "good",
-          "etf_quality_cn": "贴合",
-          "etf_note": "核心指数仓默认标的；备选 510310/159919",
-          "etf_display": "沪深300 → 510300 沪深300ETF华泰柏瑞",
-          "instrument_display": "沪深300（510300 沪深300ETF华泰柏瑞）"
-        }
-      ],
-      "minimal_actions": [
-        {
-          "sleeve": "core",
-          "name": "沪深300",
-          "action": "CLOSE",
-          "action_cn": "到期卖出",
-          "side": "CLOSE",
-          "side_cn": "卖出",
-          "priority": "P0",
-          "entry": "下一交易日开盘",
-          "exit": "平仓",
-          "weight_target": 0.0,
-          "weight_hint": "0%",
-          "why": "核心持有满 5 日，按对应入场路径卖出（CORE_MAX_HOLD 确定性路径）",
-          "close_code": "CORE_MAX_HOLD",
-          "guaranteed": true,
-          "days_held": 6,
-          "sector": "沪深300",
-          "etf_code": "510300",
-          "etf_name": "沪深300ETF华泰柏瑞",
-          "etf_label": "510300 沪深300ETF华泰柏瑞",
-          "etf_quality": "good",
-          "etf_quality_cn": "贴合",
-          "etf_note": "核心指数仓默认标的；备选 510310/159919",
-          "etf_display": "沪深300 → 510300 沪深300ETF华泰柏瑞",
-          "instrument_display": "沪深300（510300 沪深300ETF华泰柏瑞）"
-        }
-      ],
+      "close_list": [],
+      "minimal_actions": [],
       "all_actions": [
         {
           "sleeve": "core",
           "name": "沪深300",
-          "action": "CLOSE",
-          "action_cn": "到期卖出",
-          "side": "CLOSE",
-          "side_cn": "卖出",
+          "action": "FLAT",
+          "action_cn": "观望/不新开",
+          "side": "FLAT",
+          "side_cn": "观望",
           "priority": "P0",
-          "entry": "下一交易日开盘",
-          "exit": "平仓",
           "weight_target": 0.0,
           "weight_hint": "0%",
-          "why": "核心持有满 5 日，按对应入场路径卖出（CORE_MAX_HOLD 确定性路径）",
-          "close_code": "CORE_MAX_HOLD",
-          "guaranteed": true,
-          "days_held": 6,
+          "why": "未同时满足 60≤RT<80 与 60日回撤≤-5%",
+          "entry": "—",
+          "exit": "—",
           "sector": "沪深300",
           "etf_code": "510300",
           "etf_name": "沪深300ETF华泰柏瑞",
@@ -9124,7 +9021,7 @@
     "as_of": "2026-12-03",
     "start": "2026-08-05",
     "source": "AKSHARE_FUND_ETF_HIST_EM",
-    "fetch_workers": 4,
+    "fetch_workers": 1,
     "not_broker_feed": true,
     "required_codes": [
       "159697",
@@ -9171,53 +9068,28 @@
     ],
     "code_count": 29,
     "missing_codes": [],
-    "stale_codes": [
-      "159697",
-      "159928",
-      "159998",
-      "510300",
-      "512400",
-      "512430",
-      "512980",
-      "515220",
-      "516020",
-      "516850"
-    ],
-    "complete_as_of": "2026-12-02",
+    "stale_codes": [],
+    "complete_as_of": "2026-12-03",
     "coverage_missing_codes": [],
     "coverage_stale_codes": [
-      "159666",
-      "159697",
-      "159730",
-      "159745",
       "159766",
-      "159886",
-      "159928",
       "159995",
-      "159998",
-      "510300",
       "512010",
       "512200",
-      "512400",
-      "512430",
       "512580",
       "512660",
       "512800",
       "512880",
-      "512980",
       "513180",
       "515210",
-      "515220",
       "515710",
       "515880",
-      "516020",
       "516110",
       "516670",
-      "516850",
       "560620"
     ],
     "coverage_complete_as_of": "2026-12-02",
-    "quality": "WARN_INCOMPLETE_AS_OF",
+    "quality": "OK_FINAL_QUOTE_PENDING_DAILY_CONFIRMATION",
     "by_code": {
       "159666": {
         "etf_code": "159666",
@@ -10169,12 +10041,18 @@
             "close": 0.974,
             "high": 0.98,
             "low": 0.97
+          },
+          "2026-12-03": {
+            "open": 0.978,
+            "close": 0.972,
+            "high": 0.978,
+            "low": 0.971
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true
       },
       "159697": {
         "etf_code": "159697",
@@ -11126,12 +11004,21 @@
             "close": 1.23,
             "high": 1.233,
             "low": 1.222
+          },
+          "2026-12-03": {
+            "open": 1.226,
+            "close": 1.223,
+            "high": 1.233,
+            "low": 1.22
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true,
+        "bar_sources": {
+          "2026-12-03": "TENCENT_ETF_FINAL_QUOTE"
+        }
       },
       "159730": {
         "etf_code": "159730",
@@ -12083,12 +11970,18 @@
             "close": 1.048,
             "high": 1.051,
             "low": 1.039
+          },
+          "2026-12-03": {
+            "open": 1.048,
+            "close": 1.043,
+            "high": 1.056,
+            "low": 1.042
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true
       },
       "159745": {
         "etf_code": "159745",
@@ -13040,12 +12933,18 @@
             "close": 0.469,
             "high": 0.473,
             "low": 0.466
+          },
+          "2026-12-03": {
+            "open": 0.47,
+            "close": 0.47,
+            "high": 0.474,
+            "low": 0.467
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true
       },
       "159766": {
         "etf_code": "159766",
@@ -14954,12 +14853,18 @@
             "close": 0.72,
             "high": 0.729,
             "low": 0.713
+          },
+          "2026-12-03": {
+            "open": 0.717,
+            "close": 0.719,
+            "high": 0.724,
+            "low": 0.717
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true
       },
       "159928": {
         "etf_code": "159928",
@@ -15911,12 +15816,21 @@
             "close": 0.704,
             "high": 0.707,
             "low": 0.691
+          },
+          "2026-12-03": {
+            "open": 0.702,
+            "close": 0.703,
+            "high": 0.707,
+            "low": 0.697
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true,
+        "bar_sources": {
+          "2026-12-03": "TENCENT_ETF_FINAL_QUOTE"
+        }
       },
       "159995": {
         "etf_code": "159995",
@@ -17825,12 +17739,21 @@
             "close": 0.849,
             "high": 0.855,
             "low": 0.822
+          },
+          "2026-12-03": {
+            "open": 0.838,
+            "close": 0.848,
+            "high": 0.857,
+            "low": 0.836
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true,
+        "bar_sources": {
+          "2026-12-03": "TENCENT_ETF_FINAL_QUOTE"
+        }
       },
       "510300": {
         "etf_code": "510300",
@@ -18782,12 +18705,21 @@
             "close": 4.151,
             "high": 4.168,
             "low": 4.128
+          },
+          "2026-12-03": {
+            "open": 4.137,
+            "close": 4.129,
+            "high": 4.153,
+            "low": 4.123
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true,
+        "bar_sources": {
+          "2026-12-03": "TENCENT_ETF_FINAL_QUOTE"
+        }
       },
       "512010": {
         "etf_code": "512010",
@@ -21653,12 +21585,21 @@
             "close": 1.333,
             "high": 1.339,
             "low": 1.31
+          },
+          "2026-12-03": {
+            "open": 1.335,
+            "close": 1.342,
+            "high": 1.355,
+            "low": 1.322
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true,
+        "bar_sources": {
+          "2026-12-03": "TENCENT_ETF_FINAL_QUOTE"
+        }
       },
       "512430": {
         "etf_code": "512430",
@@ -22532,12 +22473,21 @@
             "close": 0.837,
             "high": 0.838,
             "low": 0.832
+          },
+          "2026-12-03": {
+            "open": 0.838,
+            "close": 0.838,
+            "high": 0.845,
+            "low": 0.837
           }
         },
-        "bar_count": 145,
+        "bar_count": 146,
         "first": "2026-04-30",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true,
+        "bar_sources": {
+          "2026-12-03": "TENCENT_ETF_FINAL_QUOTE"
+        }
       },
       "512580": {
         "etf_code": "512580",
@@ -27317,12 +27267,21 @@
             "close": 0.757,
             "high": 0.763,
             "low": 0.747
+          },
+          "2026-12-03": {
+            "open": 0.755,
+            "close": 0.755,
+            "high": 0.766,
+            "low": 0.748
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true,
+        "bar_sources": {
+          "2026-12-03": "TENCENT_ETF_FINAL_QUOTE"
+        }
       },
       "513180": {
         "etf_code": "513180",
@@ -30188,12 +30147,21 @@
             "close": 1.152,
             "high": 1.159,
             "low": 1.142
+          },
+          "2026-12-03": {
+            "open": 1.152,
+            "close": 1.144,
+            "high": 1.158,
+            "low": 1.142
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true,
+        "bar_sources": {
+          "2026-12-03": "TENCENT_ETF_FINAL_QUOTE"
+        }
       },
       "515710": {
         "etf_code": "515710",
@@ -33059,12 +33027,21 @@
             "close": 0.695,
             "high": 0.701,
             "low": 0.69
+          },
+          "2026-12-03": {
+            "open": 0.706,
+            "close": 0.702,
+            "high": 0.71,
+            "low": 0.693
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true,
+        "bar_sources": {
+          "2026-12-03": "TENCENT_ETF_FINAL_QUOTE"
+        }
       },
       "516110": {
         "etf_code": "516110",
@@ -35930,12 +35907,21 @@
             "close": 0.697,
             "high": 0.704,
             "low": 0.69
+          },
+          "2026-12-03": {
+            "open": 0.693,
+            "close": 0.697,
+            "high": 0.704,
+            "low": 0.692
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-13",
-        "last": "2026-12-02",
-        "fresh_for_as_of": false
+        "last": "2026-12-03",
+        "fresh_for_as_of": true,
+        "bar_sources": {
+          "2026-12-03": "TENCENT_ETF_FINAL_QUOTE"
+        }
       },
       "560620": {
         "etf_code": "560620",
@@ -36895,7 +36881,55 @@
         "fresh_for_as_of": false
       }
     },
-    "updated_at": "2026-12-03T09:08:05+00:00",
+    "updated_at": "2026-12-03T09:12:46+00:00",
+    "eod_completion_source": "PRESERVED_POST_CLOSE_FINAL_QUOTE",
+    "final_quote_fallback": {
+      "trade_date": "2026-12-03",
+      "status": "complete",
+      "code_count": 10,
+      "quotes": {
+        "159697": {
+          "source": "TENCENT_ETF_FINAL_QUOTE",
+          "quote_time": "2026-12-03T16:14:48+08:00"
+        },
+        "159928": {
+          "source": "TENCENT_ETF_FINAL_QUOTE",
+          "quote_time": "2026-12-03T16:14:54+08:00"
+        },
+        "159998": {
+          "source": "TENCENT_ETF_FINAL_QUOTE",
+          "quote_time": "2026-12-03T16:14:30+08:00"
+        },
+        "510300": {
+          "source": "TENCENT_ETF_FINAL_QUOTE",
+          "quote_time": "2026-12-03T16:14:37+08:00"
+        },
+        "512400": {
+          "source": "TENCENT_ETF_FINAL_QUOTE",
+          "quote_time": "2026-12-03T16:14:38+08:00"
+        },
+        "512430": {
+          "source": "TENCENT_ETF_FINAL_QUOTE",
+          "quote_time": "2026-12-03T16:14:56+08:00"
+        },
+        "512980": {
+          "source": "TENCENT_ETF_FINAL_QUOTE",
+          "quote_time": "2026-12-03T16:14:58+08:00"
+        },
+        "515220": {
+          "source": "TENCENT_ETF_FINAL_QUOTE",
+          "quote_time": "2026-12-03T16:14:49+08:00"
+        },
+        "516020": {
+          "source": "TENCENT_ETF_FINAL_QUOTE",
+          "quote_time": "2026-12-03T16:14:40+08:00"
+        },
+        "516850": {
+          "source": "TENCENT_ETF_FINAL_QUOTE",
+          "quote_time": "2026-12-03T16:14:54+08:00"
+        }
+      }
+    },
     "published_bar_preservation": {
       "status": "used",
       "candidate_as_of": "2026-12-03",
@@ -41704,7 +41738,7 @@
     "strategy_id": "FLEX_AGGRESSIVE",
     "mode": "aggressive",
     "as_of": "2026-12-03",
-    "marks_as_of": "2026-12-02",
+    "marks_as_of": "2026-12-03",
     "status": "ACTION",
     "headline_cn": "2026-12-03 有 1 项处于执行窗口的策略动作",
     "items": [
@@ -41718,8 +41752,8 @@
         "trigger_date": "2026-12-02",
         "signal_date": "2026-12-02",
         "execution_date": "2026-12-03",
-        "execution_status": "PENDING",
-        "execution_bar_complete": false,
+        "execution_status": "EXECUTED",
+        "execution_bar_complete": true,
         "position": {
           "status": "open",
           "entry_signal_date": "2026-11-25",
@@ -41750,7 +41784,7 @@
             "weight_in_sleeve": 1.0
           }
         ],
-        "execution_blocked_code": "MISSING_EXECUTION_OPEN",
+        "execution_basis": "ETF_OPEN_CONFIRMED",
         "action_cn": "策略离场",
         "title_cn": "策略离场",
         "execution_mode": "T_PLUS_1_OPEN",
@@ -42900,8 +42934,8 @@
         "trigger_date": "2026-12-02",
         "signal_date": "2026-12-02",
         "execution_date": "2026-12-03",
-        "execution_status": "PENDING",
-        "execution_bar_complete": false,
+        "execution_status": "EXECUTED",
+        "execution_bar_complete": true,
         "position": {
           "status": "open",
           "entry_signal_date": "2026-11-25",
@@ -42932,7 +42966,7 @@
             "weight_in_sleeve": 1.0
           }
         ],
-        "execution_blocked_code": "MISSING_EXECUTION_OPEN"
+        "execution_basis": "ETF_OPEN_CONFIRMED"
       }
     ],
     "satellite_risk_event": {
@@ -42944,42 +42978,48 @@
           "etf_code": "515220",
           "etf_name": "煤炭ETF国泰",
           "weight_in_sleeve": 0.3123,
-          "portfolio_weight": null
+          "portfolio_weight": null,
+          "entry_open": 1.152
         },
         {
           "name": "有色金属",
           "etf_code": "512400",
           "etf_name": "有色金属ETF南方",
           "weight_in_sleeve": 0.3049,
-          "portfolio_weight": null
+          "portfolio_weight": null,
+          "entry_open": 1.335
         },
         {
           "name": "基础化工",
           "etf_code": "516020",
           "etf_name": "化工ETF华宝",
           "weight_in_sleeve": 0.1551,
-          "portfolio_weight": null
+          "portfolio_weight": null,
+          "entry_open": 0.706
         },
         {
           "name": "电力设备",
           "etf_code": "516850",
           "etf_name": "新能源ETF华夏",
           "weight_in_sleeve": 0.1109,
-          "portfolio_weight": null
+          "portfolio_weight": null,
+          "entry_open": 0.693
         },
         {
           "name": "石油石化",
           "etf_code": "159697",
           "etf_name": "石油ETF鹏华",
           "weight_in_sleeve": 0.0612,
-          "portfolio_weight": null
+          "portfolio_weight": null,
+          "entry_open": 1.226
         },
         {
           "name": "轻工制造",
           "etf_code": "512430",
           "etf_name": "家居家电ETF华泰柏瑞",
           "weight_in_sleeve": 0.0556,
-          "portfolio_weight": null
+          "portfolio_weight": null,
+          "entry_open": 0.838
         }
       ],
       "min_hold_days": 3,
@@ -42987,17 +43027,11 @@
       "take_profit": 0.04,
       "transaction_cost_bps_one_way": 1.0,
       "return_formula": "sum(weight * close / entry_open) / (1 + entry_cost_rate) - 1",
-      "status": "BLOCKED",
-      "blocked_code": "MISSING_ENTRY_OPEN",
-      "missing": [
-        "515220",
-        "512400",
-        "516020",
-        "516850",
-        "159697",
-        "512430"
-      ],
-      "reason_cn": "2026-12-03 入场开盘价不完整，不能判定首次止盈止损"
+      "status": "CLEAR",
+      "checked_through": "2026-12-03",
+      "latest_return": -0.0010583109798971702,
+      "days_held": 1,
+      "reason_cn": "截至共同 EOD 尚未触发卫星止盈止损"
     },
     "visibility_policy": {
       "policy_id": "SIGNAL_THROUGH_EXECUTION_SESSION",
@@ -43012,10 +43046,10 @@
       "strategy_publication_status": "CURRENT",
       "official_strategy_pending": false,
       "strategy_provisional": false,
-      "marks_as_of": "2026-12-02",
-      "marks_quality": "WARN_INCOMPLETE_AS_OF",
-      "risk_check_status": "BLOCKED",
-      "complete": false
+      "marks_as_of": "2026-12-03",
+      "marks_quality": "OK_FINAL_QUOTE_PENDING_DAILY_CONFIRMATION",
+      "risk_check_status": "CLEAR",
+      "complete": true
     },
     "provenance": {
       "source": "FLEX_ENGINE_ATOMIC_SNAPSHOT",
