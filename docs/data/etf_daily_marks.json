@@ -5,7 +5,7 @@
   "as_of": "2026-12-03",
   "start": "2026-08-05",
   "source": "AKSHARE_FUND_ETF_HIST_EM",
-  "fetch_workers": 4,
+  "fetch_workers": 1,
   "not_broker_feed": true,
   "required_codes": [
     "159697",
@@ -55,12 +55,9 @@
   "stale_codes": [],
   "complete_as_of": "2026-12-03",
   "coverage_missing_codes": [],
-  "coverage_stale_codes": [
-    "159766",
-    "159995"
-  ],
-  "coverage_complete_as_of": "2026-12-02",
-  "quality": "OK_FINAL_QUOTE_PENDING_DAILY_CONFIRMATION",
+  "coverage_stale_codes": [],
+  "coverage_complete_as_of": "2026-12-03",
+  "quality": "OK",
   "by_code": {
     "159666": {
       "etf_code": "159666",
@@ -1986,10 +1983,7 @@
       "bar_count": 159,
       "first": "2026-04-13",
       "last": "2026-12-03",
-      "fresh_for_as_of": true,
-      "bar_sources": {
-        "2026-12-03": "TENCENT_ETF_FINAL_QUOTE"
-      }
+      "fresh_for_as_of": true
     },
     "159730": {
       "etf_code": "159730",
@@ -4867,12 +4861,18 @@
           "close": 0.52,
           "high": 0.523,
           "low": 0.516
+        },
+        "2026-12-03": {
+          "open": 0.518,
+          "close": 0.52,
+          "high": 0.523,
+          "low": 0.516
         }
       },
-      "bar_count": 158,
+      "bar_count": 159,
       "first": "2026-04-13",
-      "last": "2026-12-02",
-      "fresh_for_as_of": false
+      "last": "2026-12-03",
+      "fresh_for_as_of": true
     },
     "159886": {
       "etf_code": "159886",
@@ -6798,10 +6798,7 @@
       "bar_count": 159,
       "first": "2026-04-13",
       "last": "2026-12-03",
-      "fresh_for_as_of": true,
-      "bar_sources": {
-        "2026-12-03": "TENCENT_ETF_FINAL_QUOTE"
-      }
+      "fresh_for_as_of": true
     },
     "159995": {
       "etf_code": "159995",
@@ -7753,12 +7750,18 @@
           "close": 0.934,
           "high": 0.947,
           "low": 0.91
+        },
+        "2026-12-03": {
+          "open": 0.925,
+          "close": 0.917,
+          "high": 0.932,
+          "low": 0.912
         }
       },
-      "bar_count": 158,
+      "bar_count": 159,
       "first": "2026-04-13",
-      "last": "2026-12-02",
-      "fresh_for_as_of": false
+      "last": "2026-12-03",
+      "fresh_for_as_of": true
     },
     "159998": {
       "etf_code": "159998",
@@ -8721,10 +8724,7 @@
       "bar_count": 159,
       "first": "2026-04-13",
       "last": "2026-12-03",
-      "fresh_for_as_of": true,
-      "bar_sources": {
-        "2026-12-03": "TENCENT_ETF_FINAL_QUOTE"
-      }
+      "fresh_for_as_of": true
     },
     "510300": {
       "etf_code": "510300",
@@ -27909,7 +27909,7 @@
       "fresh_for_as_of": true
     }
   },
-  "updated_at": "2026-12-03T12:38:21+00:00",
+  "updated_at": "2026-12-03T13:16:39+00:00",
   "published_bar_preservation": {
     "status": "used",
     "candidate_as_of": "2026-12-03",
@@ -28023,8 +28023,7 @@
         "2026-07-30",
         "2026-07-31",
         "2026-08-03",
-        "2026-08-04",
-        "2026-12-03"
+        "2026-08-04"
       ],
       "159697": [
         "2026-04-13",
@@ -28104,8 +28103,7 @@
         "2026-07-30",
         "2026-07-31",
         "2026-08-03",
-        "2026-08-04",
-        "2026-12-03"
+        "2026-08-04"
       ],
       "159730": [
         "2026-04-13",
@@ -28185,8 +28183,7 @@
         "2026-07-30",
         "2026-07-31",
         "2026-08-03",
-        "2026-08-04",
-        "2026-12-03"
+        "2026-08-04"
       ],
       "159745": [
         "2026-04-13",
@@ -28266,8 +28263,7 @@
         "2026-07-30",
         "2026-07-31",
         "2026-08-03",
-        "2026-08-04",
-        "2026-12-03"
+        "2026-08-04"
       ],
       "159766": [
         "2026-04-13",
@@ -28427,8 +28423,7 @@
         "2026-07-30",
         "2026-07-31",
         "2026-08-03",
-        "2026-08-04",
-        "2026-12-03"
+        "2026-08-04"
       ],
       "159928": [
         "2026-04-13",
@@ -28508,8 +28503,7 @@
         "2026-07-30",
         "2026-07-31",
         "2026-08-03",
-        "2026-08-04",
-        "2026-12-03"
+        "2026-08-04"
       ],
       "159995": [
         "2026-04-13",
@@ -28669,8 +28663,7 @@
         "2026-07-30",
         "2026-07-31",
         "2026-08-03",
-        "2026-08-04",
-        "2026-12-03"
+        "2026-08-04"
       ],
       "510300": [
         "2026-04-13",
@@ -30259,54 +30252,6 @@
         "2026-08-03",
         "2026-08-04"
       ]
-    }
-  },
-  "eod_completion_source": "PRESERVED_POST_CLOSE_FINAL_QUOTE",
-  "final_quote_fallback": {
-    "trade_date": "2026-12-03",
-    "status": "complete",
-    "code_count": 10,
-    "quotes": {
-      "159697": {
-        "source": "TENCENT_ETF_FINAL_QUOTE",
-        "quote_time": "2026-12-03T16:14:48+08:00"
-      },
-      "159928": {
-        "source": "TENCENT_ETF_FINAL_QUOTE",
-        "quote_time": "2026-12-03T16:14:54+08:00"
-      },
-      "159998": {
-        "source": "TENCENT_ETF_FINAL_QUOTE",
-        "quote_time": "2026-12-03T16:14:30+08:00"
-      },
-      "510300": {
-        "source": "TENCENT_ETF_FINAL_QUOTE",
-        "quote_time": "2026-12-03T16:14:37+08:00"
-      },
-      "512400": {
-        "source": "TENCENT_ETF_FINAL_QUOTE",
-        "quote_time": "2026-12-03T16:14:38+08:00"
-      },
-      "512430": {
-        "source": "TENCENT_ETF_FINAL_QUOTE",
-        "quote_time": "2026-12-03T16:14:56+08:00"
-      },
-      "512980": {
-        "source": "TENCENT_ETF_FINAL_QUOTE",
-        "quote_time": "2026-12-03T16:14:58+08:00"
-      },
-      "515220": {
-        "source": "TENCENT_ETF_FINAL_QUOTE",
-        "quote_time": "2026-12-03T16:14:49+08:00"
-      },
-      "516020": {
-        "source": "TENCENT_ETF_FINAL_QUOTE",
-        "quote_time": "2026-12-03T16:14:40+08:00"
-      },
-      "516850": {
-        "source": "TENCENT_ETF_FINAL_QUOTE",
-        "quote_time": "2026-12-03T16:14:54+08:00"
-      }
     }
   }
 }
