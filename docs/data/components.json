@@ -1,6 +1,6 @@
 {
   "trade_date": "2026-12-03",
-  "temperature_mode": "ESTIMATED_CLOSE",
+  "temperature_mode": "OFFICIAL_CLOSE",
   "components": [
     {
       "key": "avix_percentile_2y",
@@ -9,37 +9,37 @@
       "weight": 0.28,
       "contribution": 16.5,
       "observed": true,
-      "raw_value": 19.2661,
-      "source": "SINA_AKSHARE_REALTIME_MONTH_MID",
-      "quote_time": "2026-12-03T16:59:44+08:00",
+      "raw_value": 19.2823,
+      "source": "OFFICIAL_CLOSE",
+      "quote_time": "2026-12-03",
       "fetch_time": null,
-      "quality": "TIME_UNVERIFIED"
+      "quality": "WARN_QVIX_REALTIME_PROXY"
     },
     {
       "key": "avix_zscore_1y",
       "name": "AVIX Z-score",
-      "score": 52.4814,
+      "score": 52.5902,
       "weight": 0.14,
-      "contribution": 7.3474,
+      "contribution": 7.3626,
       "observed": true,
-      "raw_value": 19.2661,
-      "source": "SINA_AKSHARE_REALTIME_MONTH_MID",
-      "quote_time": "2026-12-03T16:59:44+08:00",
+      "raw_value": 19.2823,
+      "source": "OFFICIAL_CLOSE",
+      "quote_time": "2026-12-03",
       "fetch_time": null,
-      "quality": "TIME_UNVERIFIED"
+      "quality": "WARN_QVIX_REALTIME_PROXY"
     },
     {
       "key": "avix_5d_change",
       "name": "AVIX 5日变化",
-      "score": 37.0653,
+      "score": 37.2222,
       "weight": 0.08,
-      "contribution": 2.9652,
+      "contribution": 2.9778,
       "observed": true,
-      "raw_value": 19.2661,
-      "source": "SINA_AKSHARE_REALTIME_MONTH_MID",
-      "quote_time": "2026-12-03T16:59:44+08:00",
+      "raw_value": 19.2823,
+      "source": "OFFICIAL_CLOSE",
+      "quote_time": "2026-12-03",
       "fetch_time": null,
-      "quality": "TIME_UNVERIFIED"
+      "quality": "WARN_QVIX_REALTIME_PROXY"
     },
     {
       "key": "qvix_confirmation",
@@ -49,36 +49,36 @@
       "contribution": 7.2,
       "observed": true,
       "raw_value": 20.73,
-      "source": "AKSHARE_300ETF_MIN_QVIX_PROXY",
+      "source": "OPTBBS_300ETF_EOD_QVIX_PROXY_CROSSCHECKED_EASTMONEY_DELAYED",
       "quote_time": "2026-12-03T15:00:57+08:00",
       "fetch_time": null,
-      "quality": "CROSSCHECKED|PROXY"
+      "quality": "CROSS_CONFIRMED|DELAYED|EOD_PROVISIONAL|PROXY"
     },
     {
       "key": "realized_vol_percentile",
       "name": "实现波动率",
       "score": 75.9921,
       "weight": 0.12,
-      "contribution": 9.1191,
+      "contribution": 9.119,
       "observed": true,
-      "raw_value": 18.7712,
-      "source": "EASTMONEY_INDEX_QUOTE_RT",
-      "quote_time": null,
-      "fetch_time": "2026-12-03T16:59:48+08:00",
-      "quality": "REALTIME_INDEX"
+      "raw_value": null,
+      "source": "OFFICIAL_CLOSE",
+      "quote_time": "2026-12-03",
+      "fetch_time": null,
+      "quality": "WARN_QVIX_REALTIME_PROXY"
     },
     {
       "key": "drawdown_pressure",
       "name": "回撤压力",
-      "score": 87.5464,
+      "score": 87.5461,
       "weight": 0.12,
-      "contribution": 10.5056,
+      "contribution": 10.5055,
       "observed": true,
-      "raw_value": -0.1126,
-      "source": "EASTMONEY_INDEX_QUOTE_RT",
-      "quote_time": null,
-      "fetch_time": "2026-12-03T16:59:48+08:00",
-      "quality": "REALTIME_INDEX"
+      "raw_value": null,
+      "source": "OFFICIAL_CLOSE",
+      "quote_time": "2026-12-03",
+      "fetch_time": null,
+      "quality": "WARN_QVIX_REALTIME_PROXY"
     },
     {
       "key": "market_breadth_pressure",
@@ -87,11 +87,11 @@
       "weight": 0.1,
       "contribution": 3.8445,
       "observed": true,
-      "raw_value": 0.6336,
-      "source": "PARSE_EM_ZDFENBU",
-      "quote_time": null,
+      "raw_value": null,
+      "source": "OFFICIAL_CLOSE",
+      "quote_time": "2026-12-03",
       "fetch_time": null,
-      "quality": "SINGLE_SOURCE"
+      "quality": "WARN_QVIX_REALTIME_PROXY"
     },
     {
       "key": "turnover_stress",
@@ -100,11 +100,11 @@
       "weight": 0.04,
       "contribution": 0.0,
       "observed": true,
-      "raw_value": 0.7964,
-      "source": "EASTMONEY_INDEX_QUOTE_RT",
-      "quote_time": null,
-      "fetch_time": "2026-12-03T16:59:48+08:00",
-      "quality": "SESSION_NORMALIZED"
+      "raw_value": null,
+      "source": "OFFICIAL_CLOSE",
+      "quote_time": "2026-12-03",
+      "fetch_time": null,
+      "quality": "WARN_QVIX_REALTIME_PROXY"
     }
   ]
 }

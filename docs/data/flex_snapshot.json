@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "revision": "9ad076451ad8252f6a0271b7c59564e09e4215ea9c8252acaa9243a6f2ef24f5",
-  "built_at": "2026-12-03T17:00:02+08:00",
-  "strategy_as_of": "2026-12-02",
+  "revision": "db4be34b0b7df1398320902b6d5cc36ed55fb15fae7987c23a8b7e700f7e82df",
+  "built_at": "2026-12-03T17:08:05+08:00",
+  "strategy_as_of": "2026-12-03",
   "marks_as_of": "2026-12-02",
-  "marks_quality": "OK",
-  "strategy_publication_status": "OFFICIAL_PENDING",
-  "official_strategy_pending": true,
+  "marks_quality": "WARN_INCOMPLETE_AS_OF",
+  "strategy_publication_status": "CURRENT",
+  "official_strategy_pending": false,
   "calendar_coverage_through": "2026-12-31",
   "stage_playbook": {
     "title": "风险温度分阶段交易指令（严格研究版）",
@@ -45,23 +45,23 @@
         "research/output/core_plus_sectors/core_plus_sectors_report.md"
       ]
     },
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "data_quality": {
       "risk_source": "OFFICIAL_CLOSE",
-      "official_as_of": "2026-12-02",
+      "official_as_of": "2026-12-03",
       "bridged": false,
       "bridged_dates": [],
       "bridge_source": null,
       "note_cn": "策略日期与正式风险因子日期一致。"
     },
     "market_state": {
-      "trade_date": "2026-12-02",
-      "rt": 48.3,
-      "prev_rt": 62.2,
-      "rt_d1": -13.900000000000006,
-      "rt_d5": -18.0,
+      "trade_date": "2026-12-03",
+      "rt": 57.5,
+      "prev_rt": 56.5,
+      "rt_d1": 1.0,
+      "rt_d5": -5.399999999999999,
       "rt_rollmax_10": 76.6,
-      "hs300_dd60": -0.1090557975093031,
+      "hs300_dd60": -0.1125880186447068,
       "regime": "CAUTION",
       "regime_cn": "警戒",
       "quality": "WARN_QVIX_REALTIME_PROXY",
@@ -177,7 +177,7 @@
         "why": "核心持有满 5 日，按对应入场路径卖出（CORE_MAX_HOLD 确定性路径）",
         "close_code": "CORE_MAX_HOLD",
         "guaranteed": true,
-        "days_held": 5,
+        "days_held": 6,
         "sector": "沪深300",
         "etf_code": "510300",
         "etf_name": "沪深300ETF华泰柏瑞",
@@ -190,62 +190,19 @@
       },
       {
         "sleeve": "satellite",
-        "name": "有色金属",
-        "action": "OPEN",
-        "action_cn": "新开超配",
-        "side": "OVERWEIGHT",
-        "side_cn": "超配买入",
-        "priority": "P1",
-        "entry": "T+1 开盘",
-        "exit": "收益≤-3%止损 / ≥4%止盈；否则 3–8 日（事件可提前）",
-        "hold_days": 8,
-        "stop_loss": -0.03,
-        "take_profit": 0.04,
-        "risk_rule_cn": "卫星篮子收益≤-3%止损，≥4%止盈",
-        "weight_target": 0.3741,
-        "weight_hint": "37%",
-        "weight_in_sat": 0.3741,
-        "why": "降温后5日超额显著为正",
-        "win_rate": 0.53,
-        "n": 477,
-        "score": 0.051047,
-        "observe_only": false,
-        "size_note": null,
-        "semantic": "相对超额偏好→绝对仓位研究指令；熊市仍可能绝对亏损",
-        "sector": "有色金属",
-        "etf_code": "512400",
-        "etf_name": "有色金属ETF南方",
-        "etf_label": "512400 有色金属ETF南方",
-        "etf_quality": "good",
-        "etf_quality_cn": "贴合",
-        "etf_note": "",
-        "etf_display": "有色金属 → 512400 有色金属ETF南方",
-        "instrument_display": "有色金属（512400 有色金属ETF南方）"
-      },
-      {
-        "sleeve": "satellite",
         "name": "煤炭",
-        "action": "OPEN",
-        "action_cn": "新开超配",
-        "side": "OVERWEIGHT",
-        "side_cn": "超配买入",
+        "action": "HOLD",
+        "action_cn": "持有（忽略重复开仓）",
+        "side": "HOLD",
+        "side_cn": "持有",
         "priority": "P1",
-        "entry": "T+1 开盘",
-        "exit": "收益≤-3%止损 / ≥4%止盈；否则 3–8 日（事件可提前）",
-        "hold_days": 8,
-        "stop_loss": -0.03,
-        "take_profit": 0.04,
-        "risk_rule_cn": "卫星篮子收益≤-3%止损，≥4%止盈",
-        "weight_target": 0.2996,
-        "weight_hint": "30%",
-        "weight_in_sat": 0.2996,
-        "why": "降温后5日超额显著为正",
-        "win_rate": 0.52,
-        "n": 339,
-        "score": 0.040882,
-        "observe_only": false,
-        "size_note": null,
-        "semantic": "相对超额偏好→绝对仓位研究指令；熊市仍可能绝对亏损",
+        "weight_target": 0.3123,
+        "weight_hint": "31%",
+        "why": "卫星持仓中，不重叠新开",
+        "days_held": 1,
+        "days_remaining": 7,
+        "entry": "—",
+        "exit": "约剩 7 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
         "sector": "煤炭",
         "etf_code": "515220",
         "etf_name": "煤炭ETF国泰",
@@ -258,28 +215,44 @@
       },
       {
         "sleeve": "satellite",
-        "name": "基础化工",
-        "action": "OPEN",
-        "action_cn": "新开超配",
-        "side": "OVERWEIGHT",
-        "side_cn": "超配买入",
+        "name": "有色金属",
+        "action": "HOLD",
+        "action_cn": "持有（忽略重复开仓）",
+        "side": "HOLD",
+        "side_cn": "持有",
         "priority": "P1",
-        "entry": "T+1 开盘",
-        "exit": "收益≤-3%止损 / ≥4%止盈；否则 3–8 日（事件可提前）",
-        "hold_days": 8,
-        "stop_loss": -0.03,
-        "take_profit": 0.04,
-        "risk_rule_cn": "卫星篮子收益≤-3%止损，≥4%止盈",
-        "weight_target": 0.1902,
-        "weight_hint": "19%",
-        "weight_in_sat": 0.1902,
-        "why": "降温后5日超额显著、胜率57%",
-        "win_rate": 0.57,
-        "n": 477,
-        "score": 0.02596,
-        "observe_only": false,
-        "size_note": null,
-        "semantic": "相对超额偏好→绝对仓位研究指令；熊市仍可能绝对亏损",
+        "weight_target": 0.3049,
+        "weight_hint": "30%",
+        "why": "卫星持仓中，不重叠新开",
+        "days_held": 1,
+        "days_remaining": 7,
+        "entry": "—",
+        "exit": "约剩 7 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+        "sector": "有色金属",
+        "etf_code": "512400",
+        "etf_name": "有色金属ETF南方",
+        "etf_label": "512400 有色金属ETF南方",
+        "etf_quality": "good",
+        "etf_quality_cn": "贴合",
+        "etf_note": "",
+        "etf_display": "有色金属 → 512400 有色金属ETF南方",
+        "instrument_display": "有色金属（512400 有色金属ETF南方）"
+      },
+      {
+        "sleeve": "satellite",
+        "name": "基础化工",
+        "action": "HOLD",
+        "action_cn": "持有（忽略重复开仓）",
+        "side": "HOLD",
+        "side_cn": "持有",
+        "priority": "P1",
+        "weight_target": 0.1551,
+        "weight_hint": "16%",
+        "why": "卫星持仓中，不重叠新开",
+        "days_held": 1,
+        "days_remaining": 7,
+        "entry": "—",
+        "exit": "约剩 7 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
         "sector": "基础化工",
         "etf_code": "516020",
         "etf_name": "化工ETF华宝",
@@ -293,27 +266,18 @@
       {
         "sleeve": "satellite",
         "name": "电力设备",
-        "action": "OPEN",
-        "action_cn": "新开超配",
-        "side": "OVERWEIGHT",
-        "side_cn": "超配买入",
+        "action": "HOLD",
+        "action_cn": "持有（忽略重复开仓）",
+        "side": "HOLD",
+        "side_cn": "持有",
         "priority": "P1",
-        "entry": "T+1 开盘",
-        "exit": "收益≤-3%止损 / ≥4%止盈；否则 3–8 日（事件可提前）",
-        "hold_days": 8,
-        "stop_loss": -0.03,
-        "take_profit": 0.04,
-        "risk_rule_cn": "卫星篮子收益≤-3%止损，≥4%止盈",
-        "weight_target": 0.136,
-        "weight_hint": "14%",
-        "weight_in_sat": 0.136,
-        "why": "降温后5日超额显著",
-        "win_rate": 0.53,
-        "n": 477,
-        "score": 0.018564,
-        "observe_only": false,
-        "size_note": null,
-        "semantic": "相对超额偏好→绝对仓位研究指令；熊市仍可能绝对亏损",
+        "weight_target": 0.1109,
+        "weight_hint": "11%",
+        "why": "卫星持仓中，不重叠新开",
+        "days_held": 1,
+        "days_remaining": 7,
+        "entry": "—",
+        "exit": "约剩 7 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
         "sector": "电力设备",
         "etf_code": "516850",
         "etf_name": "新能源ETF华夏",
@@ -323,6 +287,56 @@
         "etf_note": "电力设备≈新能源主题",
         "etf_display": "电力设备 → 516850 新能源ETF华夏",
         "instrument_display": "电力设备（516850 新能源ETF华夏）"
+      },
+      {
+        "sleeve": "satellite",
+        "name": "石油石化",
+        "action": "HOLD",
+        "action_cn": "持有（忽略重复开仓）",
+        "side": "HOLD",
+        "side_cn": "持有",
+        "priority": "P1",
+        "weight_target": 0.0612,
+        "weight_hint": "6%",
+        "why": "卫星持仓中，不重叠新开",
+        "days_held": 1,
+        "days_remaining": 7,
+        "entry": "—",
+        "exit": "约剩 7 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+        "sector": "石油石化",
+        "etf_code": "159697",
+        "etf_name": "石油ETF鹏华",
+        "etf_label": "159697 石油ETF鹏华",
+        "etf_quality": "proxy",
+        "etf_quality_cn": "主题代理",
+        "etf_note": "油气主题代理石化",
+        "etf_display": "石油石化 → 159697 石油ETF鹏华",
+        "instrument_display": "石油石化（159697 石油ETF鹏华）"
+      },
+      {
+        "sleeve": "satellite",
+        "name": "轻工制造",
+        "action": "HOLD",
+        "action_cn": "持有（忽略重复开仓）",
+        "side": "HOLD",
+        "side_cn": "持有",
+        "priority": "P1",
+        "weight_target": 0.0556,
+        "weight_hint": "6%",
+        "why": "卫星持仓中，不重叠新开",
+        "days_held": 1,
+        "days_remaining": 7,
+        "entry": "—",
+        "exit": "约剩 7 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+        "sector": "轻工制造",
+        "etf_code": "512430",
+        "etf_name": "家居家电ETF华泰柏瑞",
+        "etf_label": "512430 家居家电ETF华泰柏瑞",
+        "etf_quality": "proxy",
+        "etf_quality_cn": "主题代理",
+        "etf_note": "无纯正轻工ETF，用家居主题近似",
+        "etf_display": "轻工制造 → 512430 家居家电ETF华泰柏瑞",
+        "instrument_display": "轻工制造（512430 家居家电ETF华泰柏瑞）"
       },
       {
         "name": "计算机",
@@ -637,7 +651,7 @@
       "status": "卫星",
       "status_code": "SAT_ONLY",
       "headline": "组合 Flex v2：卫星仓",
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "execution_cn": "CORE严格条件且盘中连续稳定 → T日14:50尾盘执行；其余信号 → T+1开盘",
       "core_tail_policy": {
         "id": "CORE_STRICT_TAIL_V2",
@@ -2842,10 +2856,10 @@
         }
       },
       "market_state": {
-        "rt": 48.3,
-        "rt_d1": -13.900000000000006,
-        "rt_d5": -18.0,
-        "hs300_dd60": -0.1090557975093031,
+        "rt": 57.5,
+        "rt_d1": 1.0,
+        "rt_d5": -5.399999999999999,
+        "hs300_dd60": -0.1125880186447068,
         "model_confidence": 91.9,
         "regime_cn": "警戒"
       },
@@ -2856,14 +2870,14 @@
       "suppressed_avoid_conflicts": [],
       "merge_note_cn": "多阶段合并：FALLING_HARD；被门控压制：无",
       "position_state": {
-        "as_of": "2026-12-02",
+        "as_of": "2026-12-03",
         "mode": "aggressive",
         "core": {
           "status": "open",
           "entry_signal_date": "2026-11-25",
           "entry_date": "2026-11-26",
           "exit_due_date": "2026-12-02",
-          "days_held": 5,
+          "days_held": 6,
           "days_remaining": 0,
           "stage_id": "CSI300_CORE_BUY",
           "names": [
@@ -2878,15 +2892,29 @@
           "planned_hold_days": 5
         },
         "satellite": {
-          "status": "flat",
-          "entry_signal_date": null,
-          "entry_date": null,
-          "exit_due_date": null,
-          "days_held": 0,
-          "days_remaining": 0,
-          "stage_id": null,
-          "names": [],
-          "weights": {},
+          "status": "open",
+          "entry_signal_date": "2026-12-02",
+          "entry_date": "2026-12-03",
+          "exit_due_date": "2026-12-14",
+          "days_held": 1,
+          "days_remaining": 7,
+          "stage_id": "HIGH_COOLING",
+          "names": [
+            "煤炭",
+            "有色金属",
+            "基础化工",
+            "电力设备",
+            "石油石化",
+            "轻工制造"
+          ],
+          "weights": {
+            "煤炭": 0.3123,
+            "有色金属": 0.3049,
+            "基础化工": 0.1551,
+            "电力设备": 0.1109,
+            "石油石化": 0.0612,
+            "轻工制造": 0.0556
+          },
           "etf_code": null,
           "execution_mode": "T_PLUS_1_OPEN",
           "entry_price_type": "open",
@@ -4060,7 +4088,8 @@
                 "etf_code": "510300",
                 "weight_in_sleeve": 1.0
               }
-            ]
+            ],
+            "execution_blocked_code": "MISSING_EXECUTION_OPEN"
           }
         ],
         "cooldown_through": {
@@ -4068,40 +4097,50 @@
           "core": "2026-11-24"
         },
         "satellite_risk_check": {
-          "signal_id": "2026-11-24",
-          "entry_date": "2026-11-25",
+          "signal_id": "2026-12-02",
+          "entry_date": "2026-12-03",
           "members": [
-            {
-              "name": "有色金属",
-              "etf_code": "512400",
-              "etf_name": "有色金属ETF南方",
-              "weight_in_sleeve": 0.3741374137413741,
-              "portfolio_weight": null,
-              "entry_open": 1.22
-            },
             {
               "name": "煤炭",
               "etf_code": "515220",
               "etf_name": "煤炭ETF国泰",
-              "weight_in_sleeve": 0.2996299629962996,
-              "portfolio_weight": null,
-              "entry_open": 1.137
+              "weight_in_sleeve": 0.3123,
+              "portfolio_weight": null
+            },
+            {
+              "name": "有色金属",
+              "etf_code": "512400",
+              "etf_name": "有色金属ETF南方",
+              "weight_in_sleeve": 0.3049,
+              "portfolio_weight": null
             },
             {
               "name": "基础化工",
               "etf_code": "516020",
               "etf_name": "化工ETF华宝",
-              "weight_in_sleeve": 0.19021902190219023,
-              "portfolio_weight": null,
-              "entry_open": 0.678
+              "weight_in_sleeve": 0.1551,
+              "portfolio_weight": null
             },
             {
               "name": "电力设备",
               "etf_code": "516850",
               "etf_name": "新能源ETF华夏",
-              "weight_in_sleeve": 0.13601360136013602,
-              "portfolio_weight": null,
-              "entry_open": 0.675
+              "weight_in_sleeve": 0.1109,
+              "portfolio_weight": null
+            },
+            {
+              "name": "石油石化",
+              "etf_code": "159697",
+              "etf_name": "石油ETF鹏华",
+              "weight_in_sleeve": 0.0612,
+              "portfolio_weight": null
+            },
+            {
+              "name": "轻工制造",
+              "etf_code": "512430",
+              "etf_name": "家居家电ETF华泰柏瑞",
+              "weight_in_sleeve": 0.0556,
+              "portfolio_weight": null
             }
           ],
           "min_hold_days": 3,
@@ -4109,11 +4148,17 @@
           "take_profit": 0.04,
           "transaction_cost_bps_one_way": 1.0,
           "return_formula": "sum(weight * close / entry_open) / (1 + entry_cost_rate) - 1",
-          "status": "CLEAR",
-          "checked_through": "2026-11-27",
-          "latest_return": 0.03764809773573008,
-          "days_held": 3,
-          "reason_cn": "截至共同 EOD 尚未触发卫星止盈止损"
+          "status": "BLOCKED",
+          "blocked_code": "MISSING_ENTRY_OPEN",
+          "missing": [
+            "515220",
+            "512400",
+            "516020",
+            "516850",
+            "159697",
+            "512430"
+          ],
+          "reason_cn": "2026-12-03 入场开盘价不完整，不能判定首次止盈止损"
         }
       },
       "execution_events": [
@@ -5283,7 +5328,8 @@
               "etf_code": "510300",
               "weight_in_sleeve": 1.0
             }
-          ]
+          ],
+          "execution_blocked_code": "MISSING_EXECUTION_OPEN"
         }
       ],
       "cooldown_through": {
@@ -5291,18 +5337,18 @@
         "core": "2026-11-24"
       },
       "exit_plan": {
-        "as_of": "2026-12-02",
+        "as_of": "2026-12-03",
         "core": {
           "status": "open",
           "entry_signal_date": "2026-11-25",
           "entry_date": "2026-11-26",
-          "days_held": 5,
+          "days_held": 6,
           "hold_days": 5,
           "execution_mode": "T_PLUS_1_OPEN",
           "entry_price_type": "open",
           "triggered_close": {
             "close_code": "CORE_MAX_HOLD",
-            "why": "核心已持有 5 日 ≥ 5 日，必须平仓",
+            "why": "核心已持有 6 日 ≥ 5 日，必须平仓",
             "guaranteed": true
           },
           "max_signal_date": "2026-12-02",
@@ -5311,20 +5357,31 @@
           "days_to_max": 0
         },
         "satellite": {
-          "status": "flat",
-          "entry_signal_date": null,
-          "entry_date": null,
-          "days_held": 0,
-          "stage_id": null,
+          "status": "open",
+          "entry_signal_date": "2026-12-02",
+          "entry_date": "2026-12-03",
+          "days_held": 1,
+          "stage_id": "HIGH_COOLING",
           "rules": {
             "min_hold": 3,
             "default_hold": 5,
             "max_hold": 8,
-            "opposites": []
+            "opposites": [
+              "RISING_HARD"
+            ]
           },
           "triggered_close": null,
-          "paths": {},
-          "note_cn": "卫星篮子内标的按同一 sleeve 同日进出。MAX_HOLD 为确定性到期；EVENT_FLIP / DEFAULT_NO_STAGE 条件满足当天必进 close_list。"
+          "paths": {
+            "event_earliest_signal_date": "2026-12-07",
+            "default_signal_date": "2026-12-09",
+            "max_signal_date": "2026-12-14",
+            "max_exec_next_open": "2026-12-15",
+            "default_exec_next_open": "2026-12-10",
+            "event_exec_next_open": "2026-12-08"
+          },
+          "note_cn": "卫星篮子内标的按同一 sleeve 同日进出。MAX_HOLD 为确定性到期；EVENT_FLIP / DEFAULT_NO_STAGE 条件满足当天必进 close_list。",
+          "exit_due_date": "2026-12-14",
+          "days_to_max": 7
         },
         "guarantee_cn": "日更成功且 as_of=当日时：任一 close_code 触发必写入 close_list；执行台必须展示策略平仓提示（本机未点买也可看，点买后可记账平仓）。日更失败则页面不会刷新——需看 Actions。"
       },
@@ -5346,7 +5403,7 @@
           "entry_signal_date": "2026-11-25",
           "entry_date": "2026-11-26",
           "exit_due_date": "2026-12-02",
-          "days_held": 5,
+          "days_held": 6,
           "days_remaining": 0,
           "stage_id": "CSI300_CORE_BUY",
           "names": [
@@ -5366,9 +5423,9 @@
         "sleeve": "satellite",
         "name": "板块超配卫星",
         "active": true,
-        "status_cn": "新开",
+        "status_cn": "持有中",
         "tone": "buy",
-        "stage_id": "FALLING_HARD",
+        "stage_id": "HIGH_COOLING",
         "stage_cn": "降温（ΔRT_5≤-5）",
         "stage_ids": [
           "FALLING_HARD"
@@ -5657,159 +5714,36 @@
         "weight_target": 1.0,
         "observe_only": false,
         "position": {
-          "status": "flat",
-          "entry_signal_date": null,
-          "entry_date": null,
-          "exit_due_date": null,
-          "days_held": 0,
-          "days_remaining": 0,
-          "stage_id": null,
-          "names": [],
-          "weights": {},
+          "status": "open",
+          "entry_signal_date": "2026-12-02",
+          "entry_date": "2026-12-03",
+          "exit_due_date": "2026-12-14",
+          "days_held": 1,
+          "days_remaining": 7,
+          "stage_id": "HIGH_COOLING",
+          "names": [
+            "煤炭",
+            "有色金属",
+            "基础化工",
+            "电力设备",
+            "石油石化",
+            "轻工制造"
+          ],
+          "weights": {
+            "煤炭": 0.3123,
+            "有色金属": 0.3049,
+            "基础化工": 0.1551,
+            "电力设备": 0.1109,
+            "石油石化": 0.0612,
+            "轻工制造": 0.0556
+          },
           "etf_code": null,
           "execution_mode": "T_PLUS_1_OPEN",
           "entry_price_type": "open",
           "planned_hold_days": null
         }
       },
-      "buy_list": [
-        {
-          "sleeve": "satellite",
-          "name": "有色金属",
-          "action": "OPEN",
-          "action_cn": "新开超配",
-          "side": "OVERWEIGHT",
-          "side_cn": "超配买入",
-          "priority": "P1",
-          "entry": "T+1 开盘",
-          "exit": "收益≤-3%止损 / ≥4%止盈；否则 3–8 日（事件可提前）",
-          "hold_days": 8,
-          "stop_loss": -0.03,
-          "take_profit": 0.04,
-          "risk_rule_cn": "卫星篮子收益≤-3%止损，≥4%止盈",
-          "weight_target": 0.3741,
-          "weight_hint": "37%",
-          "weight_in_sat": 0.3741,
-          "why": "降温后5日超额显著为正",
-          "win_rate": 0.53,
-          "n": 477,
-          "score": 0.051047,
-          "observe_only": false,
-          "size_note": null,
-          "semantic": "相对超额偏好→绝对仓位研究指令；熊市仍可能绝对亏损",
-          "sector": "有色金属",
-          "etf_code": "512400",
-          "etf_name": "有色金属ETF南方",
-          "etf_label": "512400 有色金属ETF南方",
-          "etf_quality": "good",
-          "etf_quality_cn": "贴合",
-          "etf_note": "",
-          "etf_display": "有色金属 → 512400 有色金属ETF南方",
-          "instrument_display": "有色金属（512400 有色金属ETF南方）"
-        },
-        {
-          "sleeve": "satellite",
-          "name": "煤炭",
-          "action": "OPEN",
-          "action_cn": "新开超配",
-          "side": "OVERWEIGHT",
-          "side_cn": "超配买入",
-          "priority": "P1",
-          "entry": "T+1 开盘",
-          "exit": "收益≤-3%止损 / ≥4%止盈；否则 3–8 日（事件可提前）",
-          "hold_days": 8,
-          "stop_loss": -0.03,
-          "take_profit": 0.04,
-          "risk_rule_cn": "卫星篮子收益≤-3%止损，≥4%止盈",
-          "weight_target": 0.2996,
-          "weight_hint": "30%",
-          "weight_in_sat": 0.2996,
-          "why": "降温后5日超额显著为正",
-          "win_rate": 0.52,
-          "n": 339,
-          "score": 0.040882,
-          "observe_only": false,
-          "size_note": null,
-          "semantic": "相对超额偏好→绝对仓位研究指令；熊市仍可能绝对亏损",
-          "sector": "煤炭",
-          "etf_code": "515220",
-          "etf_name": "煤炭ETF国泰",
-          "etf_label": "515220 煤炭ETF国泰",
-          "etf_quality": "good",
-          "etf_quality_cn": "贴合",
-          "etf_note": "",
-          "etf_display": "煤炭 → 515220 煤炭ETF国泰",
-          "instrument_display": "煤炭（515220 煤炭ETF国泰）"
-        },
-        {
-          "sleeve": "satellite",
-          "name": "基础化工",
-          "action": "OPEN",
-          "action_cn": "新开超配",
-          "side": "OVERWEIGHT",
-          "side_cn": "超配买入",
-          "priority": "P1",
-          "entry": "T+1 开盘",
-          "exit": "收益≤-3%止损 / ≥4%止盈；否则 3–8 日（事件可提前）",
-          "hold_days": 8,
-          "stop_loss": -0.03,
-          "take_profit": 0.04,
-          "risk_rule_cn": "卫星篮子收益≤-3%止损，≥4%止盈",
-          "weight_target": 0.1902,
-          "weight_hint": "19%",
-          "weight_in_sat": 0.1902,
-          "why": "降温后5日超额显著、胜率57%",
-          "win_rate": 0.57,
-          "n": 477,
-          "score": 0.02596,
-          "observe_only": false,
-          "size_note": null,
-          "semantic": "相对超额偏好→绝对仓位研究指令；熊市仍可能绝对亏损",
-          "sector": "基础化工",
-          "etf_code": "516020",
-          "etf_name": "化工ETF华宝",
-          "etf_label": "516020 化工ETF华宝",
-          "etf_quality": "good",
-          "etf_quality_cn": "贴合",
-          "etf_note": "",
-          "etf_display": "基础化工 → 516020 化工ETF华宝",
-          "instrument_display": "基础化工（516020 化工ETF华宝）"
-        },
-        {
-          "sleeve": "satellite",
-          "name": "电力设备",
-          "action": "OPEN",
-          "action_cn": "新开超配",
-          "side": "OVERWEIGHT",
-          "side_cn": "超配买入",
-          "priority": "P1",
-          "entry": "T+1 开盘",
-          "exit": "收益≤-3%止损 / ≥4%止盈；否则 3–8 日（事件可提前）",
-          "hold_days": 8,
-          "stop_loss": -0.03,
-          "take_profit": 0.04,
-          "risk_rule_cn": "卫星篮子收益≤-3%止损，≥4%止盈",
-          "weight_target": 0.136,
-          "weight_hint": "14%",
-          "weight_in_sat": 0.136,
-          "why": "降温后5日超额显著",
-          "win_rate": 0.53,
-          "n": 477,
-          "score": 0.018564,
-          "observe_only": false,
-          "size_note": null,
-          "semantic": "相对超额偏好→绝对仓位研究指令；熊市仍可能绝对亏损",
-          "sector": "电力设备",
-          "etf_code": "516850",
-          "etf_name": "新能源ETF华夏",
-          "etf_label": "516850 新能源ETF华夏",
-          "etf_quality": "proxy",
-          "etf_quality_cn": "主题代理",
-          "etf_note": "电力设备≈新能源主题",
-          "etf_display": "电力设备 → 516850 新能源ETF华夏",
-          "instrument_display": "电力设备（516850 新能源ETF华夏）"
-        }
-      ],
+      "buy_list": [],
       "sell_list": [
         {
           "sleeve": "core",
@@ -5826,7 +5760,7 @@
           "why": "核心持有满 5 日，按对应入场路径卖出（CORE_MAX_HOLD 确定性路径）",
           "close_code": "CORE_MAX_HOLD",
           "guaranteed": true,
-          "days_held": 5,
+          "days_held": 6,
           "sector": "沪深300",
           "etf_code": "510300",
           "etf_name": "沪深300ETF华泰柏瑞",
@@ -5838,7 +5772,158 @@
           "instrument_display": "沪深300（510300 沪深300ETF华泰柏瑞）"
         }
       ],
-      "hold_list": [],
+      "hold_list": [
+        {
+          "sleeve": "satellite",
+          "name": "煤炭",
+          "action": "HOLD",
+          "action_cn": "持有（忽略重复开仓）",
+          "side": "HOLD",
+          "side_cn": "持有",
+          "priority": "P1",
+          "weight_target": 0.3123,
+          "weight_hint": "31%",
+          "why": "卫星持仓中，不重叠新开",
+          "days_held": 1,
+          "days_remaining": 7,
+          "entry": "—",
+          "exit": "约剩 7 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+          "sector": "煤炭",
+          "etf_code": "515220",
+          "etf_name": "煤炭ETF国泰",
+          "etf_label": "515220 煤炭ETF国泰",
+          "etf_quality": "good",
+          "etf_quality_cn": "贴合",
+          "etf_note": "",
+          "etf_display": "煤炭 → 515220 煤炭ETF国泰",
+          "instrument_display": "煤炭（515220 煤炭ETF国泰）"
+        },
+        {
+          "sleeve": "satellite",
+          "name": "有色金属",
+          "action": "HOLD",
+          "action_cn": "持有（忽略重复开仓）",
+          "side": "HOLD",
+          "side_cn": "持有",
+          "priority": "P1",
+          "weight_target": 0.3049,
+          "weight_hint": "30%",
+          "why": "卫星持仓中，不重叠新开",
+          "days_held": 1,
+          "days_remaining": 7,
+          "entry": "—",
+          "exit": "约剩 7 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+          "sector": "有色金属",
+          "etf_code": "512400",
+          "etf_name": "有色金属ETF南方",
+          "etf_label": "512400 有色金属ETF南方",
+          "etf_quality": "good",
+          "etf_quality_cn": "贴合",
+          "etf_note": "",
+          "etf_display": "有色金属 → 512400 有色金属ETF南方",
+          "instrument_display": "有色金属（512400 有色金属ETF南方）"
+        },
+        {
+          "sleeve": "satellite",
+          "name": "基础化工",
+          "action": "HOLD",
+          "action_cn": "持有（忽略重复开仓）",
+          "side": "HOLD",
+          "side_cn": "持有",
+          "priority": "P1",
+          "weight_target": 0.1551,
+          "weight_hint": "16%",
+          "why": "卫星持仓中，不重叠新开",
+          "days_held": 1,
+          "days_remaining": 7,
+          "entry": "—",
+          "exit": "约剩 7 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+          "sector": "基础化工",
+          "etf_code": "516020",
+          "etf_name": "化工ETF华宝",
+          "etf_label": "516020 化工ETF华宝",
+          "etf_quality": "good",
+          "etf_quality_cn": "贴合",
+          "etf_note": "",
+          "etf_display": "基础化工 → 516020 化工ETF华宝",
+          "instrument_display": "基础化工（516020 化工ETF华宝）"
+        },
+        {
+          "sleeve": "satellite",
+          "name": "电力设备",
+          "action": "HOLD",
+          "action_cn": "持有（忽略重复开仓）",
+          "side": "HOLD",
+          "side_cn": "持有",
+          "priority": "P1",
+          "weight_target": 0.1109,
+          "weight_hint": "11%",
+          "why": "卫星持仓中，不重叠新开",
+          "days_held": 1,
+          "days_remaining": 7,
+          "entry": "—",
+          "exit": "约剩 7 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+          "sector": "电力设备",
+          "etf_code": "516850",
+          "etf_name": "新能源ETF华夏",
+          "etf_label": "516850 新能源ETF华夏",
+          "etf_quality": "proxy",
+          "etf_quality_cn": "主题代理",
+          "etf_note": "电力设备≈新能源主题",
+          "etf_display": "电力设备 → 516850 新能源ETF华夏",
+          "instrument_display": "电力设备（516850 新能源ETF华夏）"
+        },
+        {
+          "sleeve": "satellite",
+          "name": "石油石化",
+          "action": "HOLD",
+          "action_cn": "持有（忽略重复开仓）",
+          "side": "HOLD",
+          "side_cn": "持有",
+          "priority": "P1",
+          "weight_target": 0.0612,
+          "weight_hint": "6%",
+          "why": "卫星持仓中，不重叠新开",
+          "days_held": 1,
+          "days_remaining": 7,
+          "entry": "—",
+          "exit": "约剩 7 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+          "sector": "石油石化",
+          "etf_code": "159697",
+          "etf_name": "石油ETF鹏华",
+          "etf_label": "159697 石油ETF鹏华",
+          "etf_quality": "proxy",
+          "etf_quality_cn": "主题代理",
+          "etf_note": "油气主题代理石化",
+          "etf_display": "石油石化 → 159697 石油ETF鹏华",
+          "instrument_display": "石油石化（159697 石油ETF鹏华）"
+        },
+        {
+          "sleeve": "satellite",
+          "name": "轻工制造",
+          "action": "HOLD",
+          "action_cn": "持有（忽略重复开仓）",
+          "side": "HOLD",
+          "side_cn": "持有",
+          "priority": "P1",
+          "weight_target": 0.0556,
+          "weight_hint": "6%",
+          "why": "卫星持仓中，不重叠新开",
+          "days_held": 1,
+          "days_remaining": 7,
+          "entry": "—",
+          "exit": "约剩 7 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+          "sector": "轻工制造",
+          "etf_code": "512430",
+          "etf_name": "家居家电ETF华泰柏瑞",
+          "etf_label": "512430 家居家电ETF华泰柏瑞",
+          "etf_quality": "proxy",
+          "etf_quality_cn": "主题代理",
+          "etf_note": "无纯正轻工ETF，用家居主题近似",
+          "etf_display": "轻工制造 → 512430 家居家电ETF华泰柏瑞",
+          "instrument_display": "轻工制造（512430 家居家电ETF华泰柏瑞）"
+        }
+      ],
       "avoid_list": [
         {
           "name": "计算机",
@@ -5983,7 +6068,7 @@
           "why": "核心持有满 5 日，按对应入场路径卖出（CORE_MAX_HOLD 确定性路径）",
           "close_code": "CORE_MAX_HOLD",
           "guaranteed": true,
-          "days_held": 5,
+          "days_held": 6,
           "sector": "沪深300",
           "etf_code": "510300",
           "etf_name": "沪深300ETF华泰柏瑞",
@@ -6011,7 +6096,7 @@
           "why": "核心持有满 5 日，按对应入场路径卖出（CORE_MAX_HOLD 确定性路径）",
           "close_code": "CORE_MAX_HOLD",
           "guaranteed": true,
-          "days_held": 5,
+          "days_held": 6,
           "sector": "沪深300",
           "etf_code": "510300",
           "etf_name": "沪深300ETF华泰柏瑞",
@@ -6021,74 +6106,6 @@
           "etf_note": "核心指数仓默认标的；备选 510310/159919",
           "etf_display": "沪深300 → 510300 沪深300ETF华泰柏瑞",
           "instrument_display": "沪深300（510300 沪深300ETF华泰柏瑞）"
-        },
-        {
-          "sleeve": "satellite",
-          "name": "有色金属",
-          "action": "OPEN",
-          "action_cn": "新开超配",
-          "side": "OVERWEIGHT",
-          "side_cn": "超配买入",
-          "priority": "P1",
-          "entry": "T+1 开盘",
-          "exit": "收益≤-3%止损 / ≥4%止盈；否则 3–8 日（事件可提前）",
-          "hold_days": 8,
-          "stop_loss": -0.03,
-          "take_profit": 0.04,
-          "risk_rule_cn": "卫星篮子收益≤-3%止损，≥4%止盈",
-          "weight_target": 0.3741,
-          "weight_hint": "37%",
-          "weight_in_sat": 0.3741,
-          "why": "降温后5日超额显著为正",
-          "win_rate": 0.53,
-          "n": 477,
-          "score": 0.051047,
-          "observe_only": false,
-          "size_note": null,
-          "semantic": "相对超额偏好→绝对仓位研究指令；熊市仍可能绝对亏损",
-          "sector": "有色金属",
-          "etf_code": "512400",
-          "etf_name": "有色金属ETF南方",
-          "etf_label": "512400 有色金属ETF南方",
-          "etf_quality": "good",
-          "etf_quality_cn": "贴合",
-          "etf_note": "",
-          "etf_display": "有色金属 → 512400 有色金属ETF南方",
-          "instrument_display": "有色金属（512400 有色金属ETF南方）"
-        },
-        {
-          "sleeve": "satellite",
-          "name": "煤炭",
-          "action": "OPEN",
-          "action_cn": "新开超配",
-          "side": "OVERWEIGHT",
-          "side_cn": "超配买入",
-          "priority": "P1",
-          "entry": "T+1 开盘",
-          "exit": "收益≤-3%止损 / ≥4%止盈；否则 3–8 日（事件可提前）",
-          "hold_days": 8,
-          "stop_loss": -0.03,
-          "take_profit": 0.04,
-          "risk_rule_cn": "卫星篮子收益≤-3%止损，≥4%止盈",
-          "weight_target": 0.2996,
-          "weight_hint": "30%",
-          "weight_in_sat": 0.2996,
-          "why": "降温后5日超额显著为正",
-          "win_rate": 0.52,
-          "n": 339,
-          "score": 0.040882,
-          "observe_only": false,
-          "size_note": null,
-          "semantic": "相对超额偏好→绝对仓位研究指令；熊市仍可能绝对亏损",
-          "sector": "煤炭",
-          "etf_code": "515220",
-          "etf_name": "煤炭ETF国泰",
-          "etf_label": "515220 煤炭ETF国泰",
-          "etf_quality": "good",
-          "etf_quality_cn": "贴合",
-          "etf_note": "",
-          "etf_display": "煤炭 → 515220 煤炭ETF国泰",
-          "instrument_display": "煤炭（515220 煤炭ETF国泰）"
         }
       ],
       "all_actions": [
@@ -6107,7 +6124,7 @@
           "why": "核心持有满 5 日，按对应入场路径卖出（CORE_MAX_HOLD 确定性路径）",
           "close_code": "CORE_MAX_HOLD",
           "guaranteed": true,
-          "days_held": 5,
+          "days_held": 6,
           "sector": "沪深300",
           "etf_code": "510300",
           "etf_name": "沪深300ETF华泰柏瑞",
@@ -6120,62 +6137,19 @@
         },
         {
           "sleeve": "satellite",
-          "name": "有色金属",
-          "action": "OPEN",
-          "action_cn": "新开超配",
-          "side": "OVERWEIGHT",
-          "side_cn": "超配买入",
-          "priority": "P1",
-          "entry": "T+1 开盘",
-          "exit": "收益≤-3%止损 / ≥4%止盈；否则 3–8 日（事件可提前）",
-          "hold_days": 8,
-          "stop_loss": -0.03,
-          "take_profit": 0.04,
-          "risk_rule_cn": "卫星篮子收益≤-3%止损，≥4%止盈",
-          "weight_target": 0.3741,
-          "weight_hint": "37%",
-          "weight_in_sat": 0.3741,
-          "why": "降温后5日超额显著为正",
-          "win_rate": 0.53,
-          "n": 477,
-          "score": 0.051047,
-          "observe_only": false,
-          "size_note": null,
-          "semantic": "相对超额偏好→绝对仓位研究指令；熊市仍可能绝对亏损",
-          "sector": "有色金属",
-          "etf_code": "512400",
-          "etf_name": "有色金属ETF南方",
-          "etf_label": "512400 有色金属ETF南方",
-          "etf_quality": "good",
-          "etf_quality_cn": "贴合",
-          "etf_note": "",
-          "etf_display": "有色金属 → 512400 有色金属ETF南方",
-          "instrument_display": "有色金属（512400 有色金属ETF南方）"
-        },
-        {
-          "sleeve": "satellite",
           "name": "煤炭",
-          "action": "OPEN",
-          "action_cn": "新开超配",
-          "side": "OVERWEIGHT",
-          "side_cn": "超配买入",
+          "action": "HOLD",
+          "action_cn": "持有（忽略重复开仓）",
+          "side": "HOLD",
+          "side_cn": "持有",
           "priority": "P1",
-          "entry": "T+1 开盘",
-          "exit": "收益≤-3%止损 / ≥4%止盈；否则 3–8 日（事件可提前）",
-          "hold_days": 8,
-          "stop_loss": -0.03,
-          "take_profit": 0.04,
-          "risk_rule_cn": "卫星篮子收益≤-3%止损，≥4%止盈",
-          "weight_target": 0.2996,
-          "weight_hint": "30%",
-          "weight_in_sat": 0.2996,
-          "why": "降温后5日超额显著为正",
-          "win_rate": 0.52,
-          "n": 339,
-          "score": 0.040882,
-          "observe_only": false,
-          "size_note": null,
-          "semantic": "相对超额偏好→绝对仓位研究指令；熊市仍可能绝对亏损",
+          "weight_target": 0.3123,
+          "weight_hint": "31%",
+          "why": "卫星持仓中，不重叠新开",
+          "days_held": 1,
+          "days_remaining": 7,
+          "entry": "—",
+          "exit": "约剩 7 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
           "sector": "煤炭",
           "etf_code": "515220",
           "etf_name": "煤炭ETF国泰",
@@ -6188,28 +6162,44 @@
         },
         {
           "sleeve": "satellite",
-          "name": "基础化工",
-          "action": "OPEN",
-          "action_cn": "新开超配",
-          "side": "OVERWEIGHT",
-          "side_cn": "超配买入",
+          "name": "有色金属",
+          "action": "HOLD",
+          "action_cn": "持有（忽略重复开仓）",
+          "side": "HOLD",
+          "side_cn": "持有",
           "priority": "P1",
-          "entry": "T+1 开盘",
-          "exit": "收益≤-3%止损 / ≥4%止盈；否则 3–8 日（事件可提前）",
-          "hold_days": 8,
-          "stop_loss": -0.03,
-          "take_profit": 0.04,
-          "risk_rule_cn": "卫星篮子收益≤-3%止损，≥4%止盈",
-          "weight_target": 0.1902,
-          "weight_hint": "19%",
-          "weight_in_sat": 0.1902,
-          "why": "降温后5日超额显著、胜率57%",
-          "win_rate": 0.57,
-          "n": 477,
-          "score": 0.02596,
-          "observe_only": false,
-          "size_note": null,
-          "semantic": "相对超额偏好→绝对仓位研究指令；熊市仍可能绝对亏损",
+          "weight_target": 0.3049,
+          "weight_hint": "30%",
+          "why": "卫星持仓中，不重叠新开",
+          "days_held": 1,
+          "days_remaining": 7,
+          "entry": "—",
+          "exit": "约剩 7 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+          "sector": "有色金属",
+          "etf_code": "512400",
+          "etf_name": "有色金属ETF南方",
+          "etf_label": "512400 有色金属ETF南方",
+          "etf_quality": "good",
+          "etf_quality_cn": "贴合",
+          "etf_note": "",
+          "etf_display": "有色金属 → 512400 有色金属ETF南方",
+          "instrument_display": "有色金属（512400 有色金属ETF南方）"
+        },
+        {
+          "sleeve": "satellite",
+          "name": "基础化工",
+          "action": "HOLD",
+          "action_cn": "持有（忽略重复开仓）",
+          "side": "HOLD",
+          "side_cn": "持有",
+          "priority": "P1",
+          "weight_target": 0.1551,
+          "weight_hint": "16%",
+          "why": "卫星持仓中，不重叠新开",
+          "days_held": 1,
+          "days_remaining": 7,
+          "entry": "—",
+          "exit": "约剩 7 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
           "sector": "基础化工",
           "etf_code": "516020",
           "etf_name": "化工ETF华宝",
@@ -6223,27 +6213,18 @@
         {
           "sleeve": "satellite",
           "name": "电力设备",
-          "action": "OPEN",
-          "action_cn": "新开超配",
-          "side": "OVERWEIGHT",
-          "side_cn": "超配买入",
+          "action": "HOLD",
+          "action_cn": "持有（忽略重复开仓）",
+          "side": "HOLD",
+          "side_cn": "持有",
           "priority": "P1",
-          "entry": "T+1 开盘",
-          "exit": "收益≤-3%止损 / ≥4%止盈；否则 3–8 日（事件可提前）",
-          "hold_days": 8,
-          "stop_loss": -0.03,
-          "take_profit": 0.04,
-          "risk_rule_cn": "卫星篮子收益≤-3%止损，≥4%止盈",
-          "weight_target": 0.136,
-          "weight_hint": "14%",
-          "weight_in_sat": 0.136,
-          "why": "降温后5日超额显著",
-          "win_rate": 0.53,
-          "n": 477,
-          "score": 0.018564,
-          "observe_only": false,
-          "size_note": null,
-          "semantic": "相对超额偏好→绝对仓位研究指令；熊市仍可能绝对亏损",
+          "weight_target": 0.1109,
+          "weight_hint": "11%",
+          "why": "卫星持仓中，不重叠新开",
+          "days_held": 1,
+          "days_remaining": 7,
+          "entry": "—",
+          "exit": "约剩 7 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
           "sector": "电力设备",
           "etf_code": "516850",
           "etf_name": "新能源ETF华夏",
@@ -6253,6 +6234,56 @@
           "etf_note": "电力设备≈新能源主题",
           "etf_display": "电力设备 → 516850 新能源ETF华夏",
           "instrument_display": "电力设备（516850 新能源ETF华夏）"
+        },
+        {
+          "sleeve": "satellite",
+          "name": "石油石化",
+          "action": "HOLD",
+          "action_cn": "持有（忽略重复开仓）",
+          "side": "HOLD",
+          "side_cn": "持有",
+          "priority": "P1",
+          "weight_target": 0.0612,
+          "weight_hint": "6%",
+          "why": "卫星持仓中，不重叠新开",
+          "days_held": 1,
+          "days_remaining": 7,
+          "entry": "—",
+          "exit": "约剩 7 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+          "sector": "石油石化",
+          "etf_code": "159697",
+          "etf_name": "石油ETF鹏华",
+          "etf_label": "159697 石油ETF鹏华",
+          "etf_quality": "proxy",
+          "etf_quality_cn": "主题代理",
+          "etf_note": "油气主题代理石化",
+          "etf_display": "石油石化 → 159697 石油ETF鹏华",
+          "instrument_display": "石油石化（159697 石油ETF鹏华）"
+        },
+        {
+          "sleeve": "satellite",
+          "name": "轻工制造",
+          "action": "HOLD",
+          "action_cn": "持有（忽略重复开仓）",
+          "side": "HOLD",
+          "side_cn": "持有",
+          "priority": "P1",
+          "weight_target": 0.0556,
+          "weight_hint": "6%",
+          "why": "卫星持仓中，不重叠新开",
+          "days_held": 1,
+          "days_remaining": 7,
+          "entry": "—",
+          "exit": "约剩 7 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+          "sector": "轻工制造",
+          "etf_code": "512430",
+          "etf_name": "家居家电ETF华泰柏瑞",
+          "etf_label": "512430 家居家电ETF华泰柏瑞",
+          "etf_quality": "proxy",
+          "etf_quality_cn": "主题代理",
+          "etf_note": "无纯正轻工ETF，用家居主题近似",
+          "etf_display": "轻工制造 → 512430 家居家电ETF华泰柏瑞",
+          "instrument_display": "轻工制造（512430 家居家电ETF华泰柏瑞）"
         },
         {
           "name": "计算机",
@@ -9090,16 +9121,18 @@
     "title": "Flex ETF daily marks (EOD)",
     "policy": "SIM_ENTRY_OPEN_MARK_CLOSE",
     "policy_cn": "模拟仓专业口径：入场价=入场日开盘价；盯市价=as_of收盘价；不做盘中轮询；与策略/回测日频一致。",
-    "as_of": "2026-12-02",
-    "start": "2026-08-04",
+    "as_of": "2026-12-03",
+    "start": "2026-08-05",
     "source": "AKSHARE_FUND_ETF_HIST_EM",
     "fetch_workers": 4,
     "not_broker_feed": true,
     "required_codes": [
+      "159697",
       "159928",
       "159998",
       "510300",
       "512400",
+      "512430",
       "512980",
       "515220",
       "516020",
@@ -9138,12 +9171,53 @@
     ],
     "code_count": 29,
     "missing_codes": [],
-    "stale_codes": [],
+    "stale_codes": [
+      "159697",
+      "159928",
+      "159998",
+      "510300",
+      "512400",
+      "512430",
+      "512980",
+      "515220",
+      "516020",
+      "516850"
+    ],
     "complete_as_of": "2026-12-02",
     "coverage_missing_codes": [],
-    "coverage_stale_codes": [],
+    "coverage_stale_codes": [
+      "159666",
+      "159697",
+      "159730",
+      "159745",
+      "159766",
+      "159886",
+      "159928",
+      "159995",
+      "159998",
+      "510300",
+      "512010",
+      "512200",
+      "512400",
+      "512430",
+      "512580",
+      "512660",
+      "512800",
+      "512880",
+      "512980",
+      "513180",
+      "515210",
+      "515220",
+      "515710",
+      "515880",
+      "516020",
+      "516110",
+      "516670",
+      "516850",
+      "560620"
+    ],
     "coverage_complete_as_of": "2026-12-02",
-    "quality": "OK",
+    "quality": "WARN_INCOMPLETE_AS_OF",
     "by_code": {
       "159666": {
         "etf_code": "159666",
@@ -10092,7 +10166,7 @@
           },
           "2026-12-02": {
             "open": 0.98,
-            "close": 0.977,
+            "close": 0.974,
             "high": 0.98,
             "low": 0.97
           }
@@ -10100,7 +10174,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "159697": {
         "etf_code": "159697",
@@ -11049,7 +11123,7 @@
           },
           "2026-12-02": {
             "open": 1.23,
-            "close": 1.228,
+            "close": 1.23,
             "high": 1.233,
             "low": 1.222
           }
@@ -11057,7 +11131,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "159730": {
         "etf_code": "159730",
@@ -12006,15 +12080,15 @@
           },
           "2026-12-02": {
             "open": 1.046,
-            "close": 1.05,
-            "high": 1.05,
+            "close": 1.048,
+            "high": 1.051,
             "low": 1.039
           }
         },
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "159745": {
         "etf_code": "159745",
@@ -12971,7 +13045,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "159766": {
         "etf_code": "159766",
@@ -13920,7 +13994,7 @@
           },
           "2026-12-02": {
             "open": 0.52,
-            "close": 0.522,
+            "close": 0.52,
             "high": 0.523,
             "low": 0.516
           }
@@ -13928,7 +14002,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "159886": {
         "etf_code": "159886",
@@ -14877,7 +14951,7 @@
           },
           "2026-12-02": {
             "open": 0.728,
-            "close": 0.721,
+            "close": 0.72,
             "high": 0.729,
             "low": 0.713
           }
@@ -14885,7 +14959,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "159928": {
         "etf_code": "159928",
@@ -15834,7 +15908,7 @@
           },
           "2026-12-02": {
             "open": 0.694,
-            "close": 0.705,
+            "close": 0.704,
             "high": 0.707,
             "low": 0.691
           }
@@ -15842,7 +15916,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "159995": {
         "etf_code": "159995",
@@ -16791,7 +16865,7 @@
           },
           "2026-12-02": {
             "open": 0.925,
-            "close": 0.941,
+            "close": 0.934,
             "high": 0.947,
             "low": 0.91
           }
@@ -16799,7 +16873,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "159998": {
         "etf_code": "159998",
@@ -17748,7 +17822,7 @@
           },
           "2026-12-02": {
             "open": 0.822,
-            "close": 0.854,
+            "close": 0.849,
             "high": 0.855,
             "low": 0.822
           }
@@ -17756,7 +17830,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "510300": {
         "etf_code": "510300",
@@ -18705,7 +18779,7 @@
           },
           "2026-12-02": {
             "open": 4.156,
-            "close": 4.158,
+            "close": 4.151,
             "high": 4.168,
             "low": 4.128
           }
@@ -18713,7 +18787,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "512010": {
         "etf_code": "512010",
@@ -19670,7 +19744,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "512200": {
         "etf_code": "512200",
@@ -20619,7 +20693,7 @@
           },
           "2026-12-02": {
             "open": 1.054,
-            "close": 1.065,
+            "close": 1.067,
             "high": 1.07,
             "low": 1.051
           }
@@ -20627,7 +20701,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "512400": {
         "etf_code": "512400",
@@ -21576,15 +21650,15 @@
           },
           "2026-12-02": {
             "open": 1.331,
-            "close": 1.329,
-            "high": 1.338,
+            "close": 1.333,
+            "high": 1.339,
             "low": 1.31
           }
         },
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "512430": {
         "etf_code": "512430",
@@ -22463,7 +22537,7 @@
         "bar_count": 145,
         "first": "2026-04-30",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "512580": {
         "etf_code": "512580",
@@ -23412,7 +23486,7 @@
           },
           "2026-12-02": {
             "open": 0.976,
-            "close": 0.973,
+            "close": 0.972,
             "high": 0.981,
             "low": 0.966
           }
@@ -23420,7 +23494,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "512660": {
         "etf_code": "512660",
@@ -24369,7 +24443,7 @@
           },
           "2026-12-02": {
             "open": 0.971,
-            "close": 0.986,
+            "close": 0.985,
             "high": 1.0,
             "low": 0.971
           }
@@ -24377,7 +24451,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "512800": {
         "etf_code": "512800",
@@ -25326,7 +25400,7 @@
           },
           "2026-12-02": {
             "open": 0.9,
-            "close": 0.902,
+            "close": 0.903,
             "high": 0.907,
             "low": 0.897
           }
@@ -25334,7 +25408,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "512880": {
         "etf_code": "512880",
@@ -26283,7 +26357,7 @@
           },
           "2026-12-02": {
             "open": 0.985,
-            "close": 0.981,
+            "close": 0.979,
             "high": 0.987,
             "low": 0.976
           }
@@ -26291,7 +26365,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "512980": {
         "etf_code": "512980",
@@ -27240,7 +27314,7 @@
           },
           "2026-12-02": {
             "open": 0.749,
-            "close": 0.758,
+            "close": 0.757,
             "high": 0.763,
             "low": 0.747
           }
@@ -27248,7 +27322,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "513180": {
         "etf_code": "513180",
@@ -28205,7 +28279,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "515210": {
         "etf_code": "515210",
@@ -29154,7 +29228,7 @@
           },
           "2026-12-02": {
             "open": 1.017,
-            "close": 1.014,
+            "close": 1.012,
             "high": 1.017,
             "low": 1.007
           }
@@ -29162,7 +29236,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "515220": {
         "etf_code": "515220",
@@ -30111,7 +30185,7 @@
           },
           "2026-12-02": {
             "open": 1.155,
-            "close": 1.148,
+            "close": 1.152,
             "high": 1.159,
             "low": 1.142
           }
@@ -30119,7 +30193,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "515710": {
         "etf_code": "515710",
@@ -31068,7 +31142,7 @@
           },
           "2026-12-02": {
             "open": 0.519,
-            "close": 0.526,
+            "close": 0.525,
             "high": 0.528,
             "low": 0.515
           }
@@ -31076,7 +31150,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "515880": {
         "etf_code": "515880",
@@ -32025,7 +32099,7 @@
           },
           "2026-12-02": {
             "open": 0.447,
-            "close": 0.454,
+            "close": 0.452,
             "high": 0.459,
             "low": 0.446
           }
@@ -32033,7 +32107,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "516020": {
         "etf_code": "516020",
@@ -32982,7 +33056,7 @@
           },
           "2026-12-02": {
             "open": 0.699,
-            "close": 0.696,
+            "close": 0.695,
             "high": 0.701,
             "low": 0.69
           }
@@ -32990,7 +33064,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "516110": {
         "etf_code": "516110",
@@ -33939,7 +34013,7 @@
           },
           "2026-12-02": {
             "open": 1.034,
-            "close": 1.016,
+            "close": 1.019,
             "high": 1.035,
             "low": 1.013
           }
@@ -33947,7 +34021,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "516670": {
         "etf_code": "516670",
@@ -34896,7 +34970,7 @@
           },
           "2026-12-02": {
             "open": 0.591,
-            "close": 0.589,
+            "close": 0.588,
             "high": 0.591,
             "low": 0.584
           }
@@ -34904,7 +34978,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "516850": {
         "etf_code": "516850",
@@ -35853,7 +35927,7 @@
           },
           "2026-12-02": {
             "open": 0.7,
-            "close": 0.694,
+            "close": 0.697,
             "high": 0.704,
             "low": 0.69
           }
@@ -35861,7 +35935,7 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       },
       "560620": {
         "etf_code": "560620",
@@ -36810,7 +36884,7 @@
           },
           "2026-12-02": {
             "open": 0.956,
-            "close": 0.958,
+            "close": 0.96,
             "high": 0.963,
             "low": 0.955
           }
@@ -36818,13 +36892,13 @@
         "bar_count": 158,
         "first": "2026-04-13",
         "last": "2026-12-02",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": false
       }
     },
-    "updated_at": "2026-12-02T08:24:23+00:00",
+    "updated_at": "2026-12-03T09:08:05+00:00",
     "published_bar_preservation": {
       "status": "used",
-      "candidate_as_of": "2026-12-02",
+      "candidate_as_of": "2026-12-03",
       "codes": [
         "159666",
         "159697",
@@ -36935,7 +37009,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "159697": [
           "2026-04-13",
@@ -37015,7 +37089,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "159730": [
           "2026-04-13",
@@ -37095,7 +37169,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "159745": [
           "2026-04-13",
@@ -37175,7 +37249,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "159766": [
           "2026-04-13",
@@ -37255,7 +37329,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "159886": [
           "2026-04-13",
@@ -37335,7 +37409,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "159928": [
           "2026-04-13",
@@ -37415,7 +37489,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "159995": [
           "2026-04-13",
@@ -37495,7 +37569,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "159998": [
           "2026-04-13",
@@ -37575,7 +37649,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "510300": [
           "2026-04-13",
@@ -37655,7 +37729,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "512010": [
           "2026-04-13",
@@ -37735,7 +37809,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "512200": [
           "2026-04-13",
@@ -37815,7 +37889,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "512400": [
           "2026-04-13",
@@ -37895,7 +37969,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "512430": [
           "2026-04-30",
@@ -37962,7 +38036,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "512580": [
           "2026-04-13",
@@ -38042,7 +38116,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "512660": [
           "2026-04-13",
@@ -38122,7 +38196,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "512800": [
           "2026-04-13",
@@ -38202,7 +38276,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "512880": [
           "2026-04-13",
@@ -38282,7 +38356,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "512980": [
           "2026-04-13",
@@ -38362,7 +38436,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "513180": [
           "2026-04-13",
@@ -38442,7 +38516,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "515210": [
           "2026-04-13",
@@ -38522,7 +38596,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "515220": [
           "2026-04-13",
@@ -38602,7 +38676,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "515710": [
           "2026-04-13",
@@ -38682,7 +38756,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "515880": [
           "2026-04-13",
@@ -38762,7 +38836,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "516020": [
           "2026-04-13",
@@ -38842,7 +38916,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "516110": [
           "2026-04-13",
@@ -38922,7 +38996,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "516670": [
           "2026-04-13",
@@ -39002,7 +39076,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "516850": [
           "2026-04-13",
@@ -39082,7 +39156,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ],
         "560620": [
           "2026-04-13",
@@ -39162,7 +39236,7 @@
           "2026-07-30",
           "2026-07-31",
           "2026-08-03",
-          "2026-12-02"
+          "2026-08-04"
         ]
       }
     }
@@ -39173,7 +39247,7 @@
     "authoritative": true,
     "coverage_from": "1990-12-19",
     "coverage_through": "2026-12-31",
-    "generated_for": "2026-12-02",
+    "generated_for": "2026-12-03",
     "dates": [
       "2016-12-05",
       "2016-12-06",
@@ -41632,7 +41706,7 @@
     "as_of": "2026-12-03",
     "marks_as_of": "2026-12-02",
     "status": "ACTION",
-    "headline_cn": "2026-12-03 有 2 项处于执行窗口的策略动作",
+    "headline_cn": "2026-12-03 有 1 项处于执行窗口的策略动作",
     "items": [
       {
         "event_type": "EXIT",
@@ -41676,6 +41750,7 @@
             "weight_in_sleeve": 1.0
           }
         ],
+        "execution_blocked_code": "MISSING_EXECUTION_OPEN",
         "action_cn": "策略离场",
         "title_cn": "策略离场",
         "execution_mode": "T_PLUS_1_OPEN",
@@ -41687,50 +41762,6 @@
             "weight_in_sleeve": 1.0
           }
         ]
-      },
-      {
-        "id": "2026-12-02:ENTRY:satellite:OPEN",
-        "event_type": "ENTRY",
-        "sleeve": "satellite",
-        "action_cn": "新开超配",
-        "title_cn": "卫星新开超配",
-        "signal_date": "2026-12-02",
-        "close_code": null,
-        "reason_cn": "降温后5日超额显著为正；降温后5日超额显著、胜率57%；降温后5日超额显著",
-        "instruments": [
-          {
-            "name": "有色金属",
-            "etf_code": "512400",
-            "etf_name": "有色金属ETF南方",
-            "weight_in_sleeve": null,
-            "portfolio_weight": 0.3741
-          },
-          {
-            "name": "煤炭",
-            "etf_code": "515220",
-            "etf_name": "煤炭ETF国泰",
-            "weight_in_sleeve": null,
-            "portfolio_weight": 0.2996
-          },
-          {
-            "name": "基础化工",
-            "etf_code": "516020",
-            "etf_name": "化工ETF华宝",
-            "weight_in_sleeve": null,
-            "portfolio_weight": 0.1902
-          },
-          {
-            "name": "电力设备",
-            "etf_code": "516850",
-            "etf_name": "新能源ETF华夏",
-            "weight_in_sleeve": null,
-            "portfolio_weight": 0.136
-          }
-        ],
-        "execution_mode": "T_PLUS_1_OPEN",
-        "execution_date": "2026-12-03",
-        "execution_window_cn": "下一交易日开盘",
-        "execution_status": "PENDING"
       }
     ],
     "execution_events": [
@@ -42900,68 +42931,55 @@
             "etf_code": "510300",
             "weight_in_sleeve": 1.0
           }
-        ]
+        ],
+        "execution_blocked_code": "MISSING_EXECUTION_OPEN"
       }
     ],
     "satellite_risk_event": {
-      "signal_id": "2026-11-17",
-      "entry_date": "2026-11-18",
+      "signal_id": "2026-12-02",
+      "entry_date": "2026-12-03",
       "members": [
         {
-          "name": "恒生科技",
-          "etf_code": "513180",
-          "etf_name": "恒生科技ETF华夏",
-          "weight_in_sleeve": 0.2415,
-          "portfolio_weight": null,
-          "entry_open": 0.469
+          "name": "煤炭",
+          "etf_code": "515220",
+          "etf_name": "煤炭ETF国泰",
+          "weight_in_sleeve": 0.3123,
+          "portfolio_weight": null
         },
         {
-          "name": "通信",
-          "etf_code": "515880",
-          "etf_name": "通信ETF国泰",
-          "weight_in_sleeve": 0.2179,
-          "portfolio_weight": null,
-          "entry_open": 0.382
+          "name": "有色金属",
+          "etf_code": "512400",
+          "etf_name": "有色金属ETF南方",
+          "weight_in_sleeve": 0.3049,
+          "portfolio_weight": null
         },
         {
-          "name": "机械设备",
-          "etf_code": "159886",
-          "etf_name": "机械ETF富国",
-          "weight_in_sleeve": 0.1199,
-          "portfolio_weight": null,
-          "entry_open": 0.726
+          "name": "基础化工",
+          "etf_code": "516020",
+          "etf_name": "化工ETF华宝",
+          "weight_in_sleeve": 0.1551,
+          "portfolio_weight": null
         },
         {
-          "name": "建筑材料",
-          "etf_code": "159745",
-          "etf_name": "建材ETF国泰",
-          "weight_in_sleeve": 0.1172,
-          "portfolio_weight": null,
-          "entry_open": 0.496
+          "name": "电力设备",
+          "etf_code": "516850",
+          "etf_name": "新能源ETF华夏",
+          "weight_in_sleeve": 0.1109,
+          "portfolio_weight": null
         },
         {
-          "name": "传媒",
-          "etf_code": "512980",
-          "etf_name": "传媒ETF广发",
-          "weight_in_sleeve": 0.1172,
-          "portfolio_weight": null,
-          "entry_open": 0.768
+          "name": "石油石化",
+          "etf_code": "159697",
+          "etf_name": "石油ETF鹏华",
+          "weight_in_sleeve": 0.0612,
+          "portfolio_weight": null
         },
         {
-          "name": "国防军工",
-          "etf_code": "512660",
-          "etf_name": "军工ETF国泰",
-          "weight_in_sleeve": 0.1029,
-          "portfolio_weight": null,
-          "entry_open": 0.962
-        },
-        {
-          "name": "商贸零售",
-          "etf_code": "159928",
-          "etf_name": "消费ETF汇添富",
-          "weight_in_sleeve": 0.0834,
-          "portfolio_weight": null,
-          "entry_open": 0.709
+          "name": "轻工制造",
+          "etf_code": "512430",
+          "etf_name": "家居家电ETF华泰柏瑞",
+          "weight_in_sleeve": 0.0556,
+          "portfolio_weight": null
         }
       ],
       "min_hold_days": 3,
@@ -42969,57 +42987,17 @@
       "take_profit": 0.04,
       "transaction_cost_bps_one_way": 1.0,
       "return_formula": "sum(weight * close / entry_open) / (1 + entry_cost_rate) - 1",
-      "status": "TRIGGERED",
-      "event_type": "STOP_LOSS",
-      "close_code": "LOCAL_STOP_LOSS",
-      "action_cn": "卫星篮子止损",
-      "trigger_date": "2026-11-20",
-      "execution_date": "2026-11-23",
-      "execution_status": "EXECUTED",
-      "execution_bar_complete": true,
-      "trigger_return": -0.053214012481633155,
-      "trigger_threshold": -0.03,
-      "days_held": 3,
-      "checked_through": "2026-11-20",
-      "reason_cn": "固定卫星篮子持有第 3 日 EOD 收益首次低于止损线",
-      "requires_open_marks": true,
-      "id": "satellite:2026-11-17:2026-11-18:2026-11-20:LOCAL_STOP_LOSS",
-      "sleeve": "satellite",
-      "signal_date": "2026-11-20",
-      "position": {
-        "status": "open",
-        "entry_signal_date": "2026-11-17",
-        "entry_date": "2026-11-18",
-        "exit_due_date": "2026-11-27",
-        "days_held": 3,
-        "days_remaining": 5,
-        "stage_id": "CSI300_CORE_BUY",
-        "names": [
-          "恒生科技",
-          "通信",
-          "机械设备",
-          "建筑材料",
-          "传媒",
-          "国防军工",
-          "商贸零售"
-        ],
-        "weights": {
-          "恒生科技": 0.2415,
-          "通信": 0.2179,
-          "机械设备": 0.1199,
-          "建筑材料": 0.1172,
-          "传媒": 0.1172,
-          "国防军工": 0.1029,
-          "商贸零售": 0.0834
-        },
-        "etf_code": null,
-        "execution_mode": "T_PLUS_1_OPEN",
-        "entry_price_type": "open",
-        "planned_hold_days": null
-      },
-      "reentry_policy": "NO_SIGNAL_ON_EXIT_SESSION_NEXT_SESSION_SIGNAL",
-      "event_id": "satellite:2026-11-17:2026-11-18:2026-11-20:LOCAL_STOP_LOSS",
-      "execution_basis": "ETF_OPEN_CONFIRMED"
+      "status": "BLOCKED",
+      "blocked_code": "MISSING_ENTRY_OPEN",
+      "missing": [
+        "515220",
+        "512400",
+        "516020",
+        "516850",
+        "159697",
+        "512430"
+      ],
+      "reason_cn": "2026-12-03 入场开盘价不完整，不能判定首次止盈止损"
     },
     "visibility_policy": {
       "policy_id": "SIGNAL_THROUGH_EXECUTION_SESSION",
@@ -43030,13 +43008,13 @@
     },
     "data_quality": {
       "report_as_of": "2026-12-03",
-      "strategy_as_of": "2026-12-02",
-      "strategy_publication_status": "OFFICIAL_PENDING",
-      "official_strategy_pending": true,
+      "strategy_as_of": "2026-12-03",
+      "strategy_publication_status": "CURRENT",
+      "official_strategy_pending": false,
       "strategy_provisional": false,
       "marks_as_of": "2026-12-02",
-      "marks_quality": "OK",
-      "risk_check_status": "TRIGGERED",
+      "marks_quality": "WARN_INCOMPLETE_AS_OF",
+      "risk_check_status": "BLOCKED",
       "complete": false
     },
     "provenance": {
