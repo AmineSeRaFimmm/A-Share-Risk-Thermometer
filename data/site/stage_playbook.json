@@ -155,19 +155,16 @@
     {
       "sleeve": "core",
       "name": "沪深300",
-      "action": "CLOSE",
-      "action_cn": "到期卖出",
-      "side": "CLOSE",
-      "side_cn": "卖出",
+      "action": "FLAT",
+      "action_cn": "观望/不新开",
+      "side": "FLAT",
+      "side_cn": "观望",
       "priority": "P0",
-      "entry": "下一交易日开盘",
-      "exit": "平仓",
       "weight_target": 0.0,
       "weight_hint": "0%",
-      "why": "核心持有满 5 日，按对应入场路径卖出（CORE_MAX_HOLD 确定性路径）",
-      "close_code": "CORE_MAX_HOLD",
-      "guaranteed": true,
-      "days_held": 6,
+      "why": "未同时满足 60≤RT<80 与 60日回撤≤-5%",
+      "entry": "—",
+      "exit": "—",
       "sector": "沪深300",
       "etf_code": "510300",
       "etf_name": "沪深300ETF华泰柏瑞",
@@ -638,9 +635,9 @@
   ],
   "flex_panel": {
     "version": "flex_v2",
-    "status": "卫星",
+    "status": "持有",
     "status_code": "SAT_ONLY",
-    "headline": "组合 Flex v2：卫星仓",
+    "headline": "组合 Flex v2：持仓管理（无新开）",
     "as_of": "2026-12-03",
     "execution_cn": "CORE严格条件且盘中连续稳定 → T日14:50尾盘执行；其余信号 → T+1开盘",
     "core_tail_policy": {
@@ -2863,23 +2860,19 @@
       "as_of": "2026-12-03",
       "mode": "aggressive",
       "core": {
-        "status": "open",
-        "entry_signal_date": "2026-11-25",
-        "entry_date": "2026-11-26",
-        "exit_due_date": "2026-12-02",
-        "days_held": 6,
+        "status": "flat",
+        "entry_signal_date": null,
+        "entry_date": null,
+        "exit_due_date": null,
+        "days_held": 0,
         "days_remaining": 0,
-        "stage_id": "CSI300_CORE_BUY",
-        "names": [
-          "沪深300"
-        ],
-        "weights": {
-          "沪深300": 1.0
-        },
-        "etf_code": "510300",
+        "stage_id": null,
+        "names": [],
+        "weights": {},
+        "etf_code": null,
         "execution_mode": "T_PLUS_1_OPEN",
         "entry_price_type": "open",
-        "planned_hold_days": 5
+        "planned_hold_days": null
       },
       "satellite": {
         "status": "open",
@@ -4047,8 +4040,8 @@
           "trigger_date": "2026-12-02",
           "signal_date": "2026-12-02",
           "execution_date": "2026-12-03",
-          "execution_status": "PENDING",
-          "execution_bar_complete": false,
+          "execution_status": "EXECUTED",
+          "execution_bar_complete": true,
           "position": {
             "status": "open",
             "entry_signal_date": "2026-11-25",
@@ -4079,12 +4072,12 @@
               "weight_in_sleeve": 1.0
             }
           ],
-          "execution_blocked_code": "MISSING_EXECUTION_OPEN"
+          "execution_basis": "ETF_OPEN_CONFIRMED"
         }
       ],
       "cooldown_through": {
         "satellite": "2026-12-01",
-        "core": "2026-11-24"
+        "core": "2026-12-03"
       },
       "satellite_risk_check": {
         "signal_id": "2026-12-02",
@@ -4095,42 +4088,48 @@
             "etf_code": "515220",
             "etf_name": "煤炭ETF国泰",
             "weight_in_sleeve": 0.3123,
-            "portfolio_weight": null
+            "portfolio_weight": null,
+            "entry_open": 1.152
           },
           {
             "name": "有色金属",
             "etf_code": "512400",
             "etf_name": "有色金属ETF南方",
             "weight_in_sleeve": 0.3049,
-            "portfolio_weight": null
+            "portfolio_weight": null,
+            "entry_open": 1.335
           },
           {
             "name": "基础化工",
             "etf_code": "516020",
             "etf_name": "化工ETF华宝",
             "weight_in_sleeve": 0.1551,
-            "portfolio_weight": null
+            "portfolio_weight": null,
+            "entry_open": 0.706
           },
           {
             "name": "电力设备",
             "etf_code": "516850",
             "etf_name": "新能源ETF华夏",
             "weight_in_sleeve": 0.1109,
-            "portfolio_weight": null
+            "portfolio_weight": null,
+            "entry_open": 0.693
           },
           {
             "name": "石油石化",
             "etf_code": "159697",
             "etf_name": "石油ETF鹏华",
             "weight_in_sleeve": 0.0612,
-            "portfolio_weight": null
+            "portfolio_weight": null,
+            "entry_open": 1.226
           },
           {
             "name": "轻工制造",
             "etf_code": "512430",
             "etf_name": "家居家电ETF华泰柏瑞",
             "weight_in_sleeve": 0.0556,
-            "portfolio_weight": null
+            "portfolio_weight": null,
+            "entry_open": 0.838
           }
         ],
         "min_hold_days": 3,
@@ -4138,17 +4137,11 @@
         "take_profit": 0.04,
         "transaction_cost_bps_one_way": 1.0,
         "return_formula": "sum(weight * close / entry_open) / (1 + entry_cost_rate) - 1",
-        "status": "BLOCKED",
-        "blocked_code": "MISSING_ENTRY_OPEN",
-        "missing": [
-          "515220",
-          "512400",
-          "516020",
-          "516850",
-          "159697",
-          "512430"
-        ],
-        "reason_cn": "2026-12-03 入场开盘价不完整，不能判定首次止盈止损"
+        "status": "CLEAR",
+        "checked_through": "2026-12-03",
+        "latest_return": -0.0010583109798971702,
+        "days_held": 1,
+        "reason_cn": "截至共同 EOD 尚未触发卫星止盈止损"
       }
     },
     "execution_events": [
@@ -5287,8 +5280,8 @@
         "trigger_date": "2026-12-02",
         "signal_date": "2026-12-02",
         "execution_date": "2026-12-03",
-        "execution_status": "PENDING",
-        "execution_bar_complete": false,
+        "execution_status": "EXECUTED",
+        "execution_bar_complete": true,
         "position": {
           "status": "open",
           "entry_signal_date": "2026-11-25",
@@ -5319,32 +5312,24 @@
             "weight_in_sleeve": 1.0
           }
         ],
-        "execution_blocked_code": "MISSING_EXECUTION_OPEN"
+        "execution_basis": "ETF_OPEN_CONFIRMED"
       }
     ],
     "cooldown_through": {
       "satellite": "2026-12-01",
-      "core": "2026-11-24"
+      "core": "2026-12-03"
     },
     "exit_plan": {
       "as_of": "2026-12-03",
       "core": {
-        "status": "open",
-        "entry_signal_date": "2026-11-25",
-        "entry_date": "2026-11-26",
-        "days_held": 6,
+        "status": "flat",
+        "entry_signal_date": null,
+        "entry_date": null,
+        "days_held": 0,
         "hold_days": 5,
         "execution_mode": "T_PLUS_1_OPEN",
         "entry_price_type": "open",
-        "triggered_close": {
-          "close_code": "CORE_MAX_HOLD",
-          "why": "核心已持有 6 日 ≥ 5 日，必须平仓",
-          "guaranteed": true
-        },
-        "max_signal_date": "2026-12-02",
-        "max_exec_next_open": "2026-12-03",
-        "exit_due_date": "2026-12-02",
-        "days_to_max": 0
+        "triggered_close": null
       },
       "satellite": {
         "status": "open",
@@ -5378,10 +5363,10 @@
     "core": {
       "sleeve": "core",
       "name": "沪深300 主策略",
-      "action": "CLOSE",
-      "action_cn": "到期卖出",
-      "tone": "sell",
-      "detail": "主策略持有期满，下一交易日开盘卖出。",
+      "action": "FLAT",
+      "action_cn": "观望/不新开",
+      "tone": "wait",
+      "detail": "未同时满足 60≤RT<80 与 60日回撤≤-5%。",
       "rule": "60≤RT<80 且 60日回撤≤-5%；持有5日",
       "active": false,
       "etf_code": "510300",
@@ -5389,23 +5374,19 @@
       "etf_label": "510300 沪深300ETF华泰柏瑞",
       "weight_target": 0.0,
       "position": {
-        "status": "open",
-        "entry_signal_date": "2026-11-25",
-        "entry_date": "2026-11-26",
-        "exit_due_date": "2026-12-02",
-        "days_held": 6,
+        "status": "flat",
+        "entry_signal_date": null,
+        "entry_date": null,
+        "exit_due_date": null,
+        "days_held": 0,
         "days_remaining": 0,
-        "stage_id": "CSI300_CORE_BUY",
-        "names": [
-          "沪深300"
-        ],
-        "weights": {
-          "沪深300": 1.0
-        },
-        "etf_code": "510300",
+        "stage_id": null,
+        "names": [],
+        "weights": {},
+        "etf_code": null,
         "execution_mode": "T_PLUS_1_OPEN",
         "entry_price_type": "open",
-        "planned_hold_days": 5
+        "planned_hold_days": null
       },
       "execution_mode": "T_PLUS_1_OPEN"
     },
@@ -5734,34 +5715,7 @@
       }
     },
     "buy_list": [],
-    "sell_list": [
-      {
-        "sleeve": "core",
-        "name": "沪深300",
-        "action": "CLOSE",
-        "action_cn": "到期卖出",
-        "side": "CLOSE",
-        "side_cn": "卖出",
-        "priority": "P0",
-        "entry": "下一交易日开盘",
-        "exit": "平仓",
-        "weight_target": 0.0,
-        "weight_hint": "0%",
-        "why": "核心持有满 5 日，按对应入场路径卖出（CORE_MAX_HOLD 确定性路径）",
-        "close_code": "CORE_MAX_HOLD",
-        "guaranteed": true,
-        "days_held": 6,
-        "sector": "沪深300",
-        "etf_code": "510300",
-        "etf_name": "沪深300ETF华泰柏瑞",
-        "etf_label": "510300 沪深300ETF华泰柏瑞",
-        "etf_quality": "good",
-        "etf_quality_cn": "贴合",
-        "etf_note": "核心指数仓默认标的；备选 510310/159919",
-        "etf_display": "沪深300 → 510300 沪深300ETF华泰柏瑞",
-        "instrument_display": "沪深300（510300 沪深300ETF华泰柏瑞）"
-      }
-    ],
+    "sell_list": [],
     "hold_list": [
       {
         "sleeve": "satellite",
@@ -6042,79 +5996,22 @@
         "instrument_display": "美容护理（159928 消费ETF汇添富）"
       }
     ],
-    "close_list": [
-      {
-        "sleeve": "core",
-        "name": "沪深300",
-        "action": "CLOSE",
-        "action_cn": "到期卖出",
-        "side": "CLOSE",
-        "side_cn": "卖出",
-        "priority": "P0",
-        "entry": "下一交易日开盘",
-        "exit": "平仓",
-        "weight_target": 0.0,
-        "weight_hint": "0%",
-        "why": "核心持有满 5 日，按对应入场路径卖出（CORE_MAX_HOLD 确定性路径）",
-        "close_code": "CORE_MAX_HOLD",
-        "guaranteed": true,
-        "days_held": 6,
-        "sector": "沪深300",
-        "etf_code": "510300",
-        "etf_name": "沪深300ETF华泰柏瑞",
-        "etf_label": "510300 沪深300ETF华泰柏瑞",
-        "etf_quality": "good",
-        "etf_quality_cn": "贴合",
-        "etf_note": "核心指数仓默认标的；备选 510310/159919",
-        "etf_display": "沪深300 → 510300 沪深300ETF华泰柏瑞",
-        "instrument_display": "沪深300（510300 沪深300ETF华泰柏瑞）"
-      }
-    ],
-    "minimal_actions": [
-      {
-        "sleeve": "core",
-        "name": "沪深300",
-        "action": "CLOSE",
-        "action_cn": "到期卖出",
-        "side": "CLOSE",
-        "side_cn": "卖出",
-        "priority": "P0",
-        "entry": "下一交易日开盘",
-        "exit": "平仓",
-        "weight_target": 0.0,
-        "weight_hint": "0%",
-        "why": "核心持有满 5 日，按对应入场路径卖出（CORE_MAX_HOLD 确定性路径）",
-        "close_code": "CORE_MAX_HOLD",
-        "guaranteed": true,
-        "days_held": 6,
-        "sector": "沪深300",
-        "etf_code": "510300",
-        "etf_name": "沪深300ETF华泰柏瑞",
-        "etf_label": "510300 沪深300ETF华泰柏瑞",
-        "etf_quality": "good",
-        "etf_quality_cn": "贴合",
-        "etf_note": "核心指数仓默认标的；备选 510310/159919",
-        "etf_display": "沪深300 → 510300 沪深300ETF华泰柏瑞",
-        "instrument_display": "沪深300（510300 沪深300ETF华泰柏瑞）"
-      }
-    ],
+    "close_list": [],
+    "minimal_actions": [],
     "all_actions": [
       {
         "sleeve": "core",
         "name": "沪深300",
-        "action": "CLOSE",
-        "action_cn": "到期卖出",
-        "side": "CLOSE",
-        "side_cn": "卖出",
+        "action": "FLAT",
+        "action_cn": "观望/不新开",
+        "side": "FLAT",
+        "side_cn": "观望",
         "priority": "P0",
-        "entry": "下一交易日开盘",
-        "exit": "平仓",
         "weight_target": 0.0,
         "weight_hint": "0%",
-        "why": "核心持有满 5 日，按对应入场路径卖出（CORE_MAX_HOLD 确定性路径）",
-        "close_code": "CORE_MAX_HOLD",
-        "guaranteed": true,
-        "days_held": 6,
+        "why": "未同时满足 60≤RT<80 与 60日回撤≤-5%",
+        "entry": "—",
+        "exit": "—",
         "sector": "沪深300",
         "etf_code": "510300",
         "etf_name": "沪深300ETF华泰柏瑞",

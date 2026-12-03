@@ -2,23 +2,19 @@
   "as_of": "2026-12-03",
   "mode": "aggressive",
   "core": {
-    "status": "open",
-    "entry_signal_date": "2026-11-25",
-    "entry_date": "2026-11-26",
-    "exit_due_date": "2026-12-02",
-    "days_held": 6,
+    "status": "flat",
+    "entry_signal_date": null,
+    "entry_date": null,
+    "exit_due_date": null,
+    "days_held": 0,
     "days_remaining": 0,
-    "stage_id": "CSI300_CORE_BUY",
-    "names": [
-      "沪深300"
-    ],
-    "weights": {
-      "沪深300": 1.0
-    },
-    "etf_code": "510300",
+    "stage_id": null,
+    "names": [],
+    "weights": {},
+    "etf_code": null,
     "execution_mode": "T_PLUS_1_OPEN",
     "entry_price_type": "open",
-    "planned_hold_days": 5
+    "planned_hold_days": null
   },
   "satellite": {
     "status": "open",
@@ -1186,8 +1182,8 @@
       "trigger_date": "2026-12-02",
       "signal_date": "2026-12-02",
       "execution_date": "2026-12-03",
-      "execution_status": "PENDING",
-      "execution_bar_complete": false,
+      "execution_status": "EXECUTED",
+      "execution_bar_complete": true,
       "position": {
         "status": "open",
         "entry_signal_date": "2026-11-25",
@@ -1218,12 +1214,12 @@
           "weight_in_sleeve": 1.0
         }
       ],
-      "execution_blocked_code": "MISSING_EXECUTION_OPEN"
+      "execution_basis": "ETF_OPEN_CONFIRMED"
     }
   ],
   "cooldown_through": {
     "satellite": "2026-12-01",
-    "core": "2026-11-24"
+    "core": "2026-12-03"
   },
   "satellite_risk_check": {
     "signal_id": "2026-12-02",
@@ -1234,42 +1230,48 @@
         "etf_code": "515220",
         "etf_name": "煤炭ETF国泰",
         "weight_in_sleeve": 0.3123,
-        "portfolio_weight": null
+        "portfolio_weight": null,
+        "entry_open": 1.152
       },
       {
         "name": "有色金属",
         "etf_code": "512400",
         "etf_name": "有色金属ETF南方",
         "weight_in_sleeve": 0.3049,
-        "portfolio_weight": null
+        "portfolio_weight": null,
+        "entry_open": 1.335
       },
       {
         "name": "基础化工",
         "etf_code": "516020",
         "etf_name": "化工ETF华宝",
         "weight_in_sleeve": 0.1551,
-        "portfolio_weight": null
+        "portfolio_weight": null,
+        "entry_open": 0.706
       },
       {
         "name": "电力设备",
         "etf_code": "516850",
         "etf_name": "新能源ETF华夏",
         "weight_in_sleeve": 0.1109,
-        "portfolio_weight": null
+        "portfolio_weight": null,
+        "entry_open": 0.693
       },
       {
         "name": "石油石化",
         "etf_code": "159697",
         "etf_name": "石油ETF鹏华",
         "weight_in_sleeve": 0.0612,
-        "portfolio_weight": null
+        "portfolio_weight": null,
+        "entry_open": 1.226
       },
       {
         "name": "轻工制造",
         "etf_code": "512430",
         "etf_name": "家居家电ETF华泰柏瑞",
         "weight_in_sleeve": 0.0556,
-        "portfolio_weight": null
+        "portfolio_weight": null,
+        "entry_open": 0.838
       }
     ],
     "min_hold_days": 3,
@@ -1277,16 +1279,10 @@
     "take_profit": 0.04,
     "transaction_cost_bps_one_way": 1.0,
     "return_formula": "sum(weight * close / entry_open) / (1 + entry_cost_rate) - 1",
-    "status": "BLOCKED",
-    "blocked_code": "MISSING_ENTRY_OPEN",
-    "missing": [
-      "515220",
-      "512400",
-      "516020",
-      "516850",
-      "159697",
-      "512430"
-    ],
-    "reason_cn": "2026-12-03 入场开盘价不完整，不能判定首次止盈止损"
+    "status": "CLEAR",
+    "checked_through": "2026-12-03",
+    "latest_return": -0.0010583109798971702,
+    "days_held": 1,
+    "reason_cn": "截至共同 EOD 尚未触发卫星止盈止损"
   }
 }
