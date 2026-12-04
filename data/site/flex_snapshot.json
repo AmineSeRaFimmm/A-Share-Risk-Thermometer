@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "revision": "d640a2fbbbb5e7b44877741b1078d7a8445d807cb1b999b80c5a3b7d0004ff3f",
-  "built_at": "2026-12-05T01:08:10+08:00",
+  "revision": "f8e581060f794ea7a0a01cb3d7876ddc704a9154767f80370b3410d64dea680e",
+  "built_at": "2026-12-05T02:20:58+08:00",
   "strategy_as_of": "2026-12-04",
   "marks_as_of": "2026-12-04",
   "marks_quality": "OK",
@@ -64,7 +64,7 @@
       "hs300_dd60": -0.1244220523385116,
       "regime": "HIGH_RISK",
       "regime_cn": "高风险",
-      "quality": "WARN_QVIX_MISSING",
+      "quality": "OK_CROSSCHECKED|WARN_QVIX_MISSING",
       "model_confidence": 86.5
     },
     "active_stage_ids": [
@@ -37578,7 +37578,7 @@
         "fresh_for_as_of": true
       }
     },
-    "updated_at": "2026-12-04T17:07:08+00:00",
+    "updated_at": "2026-12-04T18:20:58+00:00",
     "published_bar_preservation": {
       "status": "used",
       "candidate_as_of": "2026-12-04",

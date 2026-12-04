@@ -13,7 +13,7 @@
       "source": "OFFICIAL_CLOSE",
       "quote_time": "2026-12-04",
       "fetch_time": null,
-      "quality": "WARN_QVIX_MISSING"
+      "quality": "OK_CROSSCHECKED|WARN_QVIX_MISSING"
     },
     {
       "key": "avix_zscore_1y",
@@ -26,7 +26,7 @@
       "source": "OFFICIAL_CLOSE",
       "quote_time": "2026-12-04",
       "fetch_time": null,
-      "quality": "WARN_QVIX_MISSING"
+      "quality": "OK_CROSSCHECKED|WARN_QVIX_MISSING"
     },
     {
       "key": "avix_5d_change",
@@ -39,7 +39,7 @@
       "source": "OFFICIAL_CLOSE",
       "quote_time": "2026-12-04",
       "fetch_time": null,
-      "quality": "WARN_QVIX_MISSING"
+      "quality": "OK_CROSSCHECKED|WARN_QVIX_MISSING"
     },
     {
       "key": "qvix_confirmation",
@@ -65,7 +65,7 @@
       "source": "OFFICIAL_CLOSE",
       "quote_time": "2026-12-04",
       "fetch_time": null,
-      "quality": "WARN_QVIX_MISSING"
+      "quality": "OK_CROSSCHECKED|WARN_QVIX_MISSING"
     },
     {
       "key": "drawdown_pressure",
@@ -78,20 +78,20 @@
       "source": "OFFICIAL_CLOSE",
       "quote_time": "2026-12-04",
       "fetch_time": null,
-      "quality": "WARN_QVIX_MISSING"
+      "quality": "OK_CROSSCHECKED|WARN_QVIX_MISSING"
     },
     {
       "key": "market_breadth_pressure",
       "name": "市场宽度",
-      "score": 95.9239,
+      "score": 95.7009,
       "weight": 0.1,
-      "contribution": 9.5924,
+      "contribution": 9.5701,
       "observed": true,
       "raw_value": null,
       "source": "OFFICIAL_CLOSE",
       "quote_time": "2026-12-04",
       "fetch_time": null,
-      "quality": "WARN_QVIX_MISSING"
+      "quality": "OK_CROSSCHECKED|WARN_QVIX_MISSING"
     },
     {
       "key": "turnover_stress",
@@ -104,7 +104,7 @@
       "source": "OFFICIAL_CLOSE",
       "quote_time": "2026-12-04",
       "fetch_time": null,
-      "quality": "WARN_QVIX_MISSING"
+      "quality": "OK_CROSSCHECKED|WARN_QVIX_MISSING"
     }
   ]
 }
