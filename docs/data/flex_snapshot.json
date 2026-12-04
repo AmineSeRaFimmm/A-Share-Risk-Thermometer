@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "revision": "ebad5325b7a0a416d4dd27f6b7d15758fd494ffa00918e957d4ba2db238583e0",
-  "built_at": "2026-12-03T21:16:40+08:00",
+  "revision": "98f621f768377da8cfd9acfe2865945ed33caa8d0ec29856596c6b74e66a7a03",
+  "built_at": "2026-12-04T09:59:51+08:00",
   "strategy_as_of": "2026-12-03",
   "marks_as_of": "2026-12-03",
   "marks_quality": "OK",
-  "strategy_publication_status": "CURRENT",
-  "official_strategy_pending": false,
+  "strategy_publication_status": "OFFICIAL_PENDING",
+  "official_strategy_pending": true,
   "calendar_coverage_through": "2026-12-31",
   "stage_playbook": {
     "title": "风险温度分阶段交易指令（严格研究版）",
@@ -41733,67 +41733,11 @@
     "schema_version": 2,
     "strategy_id": "FLEX_AGGRESSIVE",
     "mode": "aggressive",
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "marks_as_of": "2026-12-03",
-    "status": "ACTION",
-    "headline_cn": "2026-12-03 有 1 项处于执行窗口的策略动作",
-    "items": [
-      {
-        "event_type": "EXIT",
-        "close_code": "CORE_MAX_HOLD",
-        "reason_cn": "Core holding period complete",
-        "days_held": 5,
-        "id": "core:2026-11-25:2026-11-26:2026-12-02:CORE_MAX_HOLD",
-        "sleeve": "core",
-        "trigger_date": "2026-12-02",
-        "signal_date": "2026-12-02",
-        "execution_date": "2026-12-03",
-        "execution_status": "EXECUTED",
-        "execution_bar_complete": true,
-        "position": {
-          "status": "open",
-          "entry_signal_date": "2026-11-25",
-          "entry_date": "2026-11-26",
-          "exit_due_date": "2026-12-02",
-          "days_held": 5,
-          "days_remaining": 0,
-          "stage_id": "CSI300_CORE_BUY",
-          "names": [
-            "沪深300"
-          ],
-          "weights": {
-            "沪深300": 1.0
-          },
-          "etf_code": "510300",
-          "execution_mode": "T_PLUS_1_OPEN",
-          "entry_price_type": "open",
-          "planned_hold_days": 5
-        },
-        "reentry_policy": "NO_SIGNAL_ON_EXIT_SESSION_NEXT_SESSION_SIGNAL",
-        "event_id": "core:2026-11-25:2026-11-26:2026-12-02:CORE_MAX_HOLD",
-        "signal_id": "2026-11-25",
-        "requires_open_marks": true,
-        "members": [
-          {
-            "name": "沪深300",
-            "etf_code": "510300",
-            "weight_in_sleeve": 1.0
-          }
-        ],
-        "execution_basis": "ETF_OPEN_CONFIRMED",
-        "action_cn": "策略离场",
-        "title_cn": "策略离场",
-        "execution_mode": "T_PLUS_1_OPEN",
-        "execution_window_cn": "下一交易日开盘整篮平仓",
-        "instruments": [
-          {
-            "name": "沪深300",
-            "etf_code": "510300",
-            "weight_in_sleeve": 1.0
-          }
-        ]
-      }
-    ],
+    "status": "OFFICIAL_PENDING",
+    "headline_cn": "2026-12-04 正式 Flex 策略待生成",
+    "items": [],
     "execution_events": [
       {
         "event_type": "EXIT",
@@ -43037,15 +42981,15 @@
       "label_cn": "信号交易日至执行交易日收盘"
     },
     "data_quality": {
-      "report_as_of": "2026-12-03",
+      "report_as_of": "2026-12-04",
       "strategy_as_of": "2026-12-03",
-      "strategy_publication_status": "CURRENT",
-      "official_strategy_pending": false,
+      "strategy_publication_status": "OFFICIAL_PENDING",
+      "official_strategy_pending": true,
       "strategy_provisional": false,
       "marks_as_of": "2026-12-03",
       "marks_quality": "OK",
       "risk_check_status": "CLEAR",
-      "complete": true
+      "complete": false
     },
     "provenance": {
       "source": "FLEX_ENGINE_ATOMIC_SNAPSHOT",
