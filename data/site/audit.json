@@ -29,8 +29,7 @@
     "missing_components": "QVIX"
   },
   "warnings": [
-    "OK_CROSSCHECKED",
     "WARN_QVIX_MISSING"
   ],
-  "last_successful_update": "2026-12-05T02:19:57+08:00"
+  "last_successful_update": "2026-12-05T03:03:20+08:00"
 }
