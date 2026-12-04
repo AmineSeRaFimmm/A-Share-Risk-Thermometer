@@ -49,11 +49,11 @@
       "return_5y": -0.6279,
       "benchmark_return_5y": -0.1907,
       "relative_return_5y": -0.4372,
-      "pe_ttm": 23.87,
-      "pb": 2.13,
-      "dividend_yield": 2.73,
-      "valuation_low_score": 0.4247,
-      "low_position_score": 94.58,
+      "pe_ttm": 23.4,
+      "pb": 2.08,
+      "dividend_yield": 2.79,
+      "valuation_low_score": 0.4301,
+      "low_position_score": 94.6068,
       "relationship_type": "关系偏弱或样本不足"
     },
     {
@@ -72,11 +72,11 @@
       "return_5y": -0.4987,
       "benchmark_return_5y": -0.1439,
       "relative_return_5y": -0.3549,
-      "pe_ttm": 6.78,
-      "pb": 0.74,
-      "dividend_yield": 2.23,
-      "valuation_low_score": 0.7366,
-      "low_position_score": 92.9779,
+      "pe_ttm": 6.75,
+      "pb": 0.73,
+      "dividend_yield": 2.26,
+      "valuation_low_score": 0.7419,
+      "low_position_score": 93.0048,
       "relationship_type": "高温回落修复观察"
     },
     {
@@ -95,11 +95,11 @@
       "return_5y": -0.5032,
       "benchmark_return_5y": -0.1439,
       "relative_return_5y": -0.3594,
-      "pe_ttm": 20.0,
-      "pb": 0.9,
-      "dividend_yield": 2.73,
-      "valuation_low_score": 0.6828,
-      "low_position_score": 87.3528,
+      "pe_ttm": 19.67,
+      "pb": 0.89,
+      "dividend_yield": 2.78,
+      "valuation_low_score": 0.6667,
+      "low_position_score": 87.2721,
       "relationship_type": "关系偏弱或样本不足"
     },
     {
@@ -118,35 +118,35 @@
       "return_5y": -0.4674,
       "benchmark_return_5y": -0.1439,
       "relative_return_5y": -0.3235,
-      "pe_ttm": 19.37,
-      "pb": 1.62,
-      "dividend_yield": 2.27,
-      "valuation_low_score": 0.5591,
-      "low_position_score": 85.5148,
+      "pe_ttm": 19.05,
+      "pb": 1.6,
+      "dividend_yield": 2.31,
+      "valuation_low_score": 0.5538,
+      "low_position_score": 85.4879,
       "relationship_type": "关系偏弱或样本不足"
     },
     {
-      "symbol": 801120.0,
-      "name": "食品饮料",
-      "current_close": 14759.85,
+      "symbol": 801210.0,
+      "name": "社会服务",
+      "current_close": 6694.44,
       "last_date": "2026-11-30",
       "sample_days": 6503.0,
-      "price_percentile_3y": 0.164,
-      "drawdown_3y": -0.3004,
-      "return_3y": -0.2662,
+      "price_percentile_3y": 0.1177,
+      "drawdown_3y": -0.3038,
+      "return_3y": -0.1964,
       "benchmark_return_3y": 0.1395,
-      "relative_return_3y": -0.4057,
-      "price_percentile_5y": 0.0984,
-      "drawdown_5y": -0.485,
-      "return_5y": -0.3406,
+      "relative_return_3y": -0.3359,
+      "price_percentile_5y": 0.0706,
+      "drawdown_5y": -0.4413,
+      "return_5y": -0.3616,
       "benchmark_return_5y": -0.1439,
-      "relative_return_5y": -0.1968,
-      "pe_ttm": 22.47,
-      "pb": 3.82,
-      "dividend_yield": 4.42,
-      "valuation_low_score": 0.4516,
-      "low_position_score": 79.521,
-      "relationship_type": "关系偏弱或样本不足"
+      "relative_return_5y": -0.2178,
+      "pe_ttm": 26.98,
+      "pb": 2.12,
+      "dividend_yield": 2.0,
+      "valuation_low_score": 0.2796,
+      "low_position_score": 79.4026,
+      "relationship_type": "高温回落修复观察"
     }
   ],
   "all_candidates": [
@@ -166,11 +166,11 @@
       "return_5y": -0.6279,
       "benchmark_return_5y": -0.1907,
       "relative_return_5y": -0.4372,
-      "pe_ttm": 23.87,
-      "pb": 2.13,
-      "dividend_yield": 2.73,
-      "valuation_low_score": 0.4247,
-      "low_position_score": 94.58
+      "pe_ttm": 23.4,
+      "pb": 2.08,
+      "dividend_yield": 2.79,
+      "valuation_low_score": 0.4301,
+      "low_position_score": 94.6068
     },
     {
       "symbol": 801180.0,
@@ -188,11 +188,11 @@
       "return_5y": -0.4987,
       "benchmark_return_5y": -0.1439,
       "relative_return_5y": -0.3549,
-      "pe_ttm": 6.78,
-      "pb": 0.74,
-      "dividend_yield": 2.23,
-      "valuation_low_score": 0.7366,
-      "low_position_score": 92.9779
+      "pe_ttm": 6.75,
+      "pb": 0.73,
+      "dividend_yield": 2.26,
+      "valuation_low_score": 0.7419,
+      "low_position_score": 93.0048
     },
     {
       "symbol": 801040.0,
@@ -210,11 +210,11 @@
       "return_5y": -0.5032,
       "benchmark_return_5y": -0.1439,
       "relative_return_5y": -0.3594,
-      "pe_ttm": 20.0,
-      "pb": 0.9,
-      "dividend_yield": 2.73,
-      "valuation_low_score": 0.6828,
-      "low_position_score": 87.3528
+      "pe_ttm": 19.67,
+      "pb": 0.89,
+      "dividend_yield": 2.78,
+      "valuation_low_score": 0.6667,
+      "low_position_score": 87.2721
     },
     {
       "symbol": 801200.0,
@@ -232,33 +232,11 @@
       "return_5y": -0.4674,
       "benchmark_return_5y": -0.1439,
       "relative_return_5y": -0.3235,
-      "pe_ttm": 19.37,
-      "pb": 1.62,
-      "dividend_yield": 2.27,
-      "valuation_low_score": 0.5591,
-      "low_position_score": 85.5148
-    },
-    {
-      "symbol": 801120.0,
-      "name": "食品饮料",
-      "current_close": 14759.85,
-      "last_date": "2026-11-30",
-      "sample_days": 6503.0,
-      "price_percentile_3y": 0.164,
-      "drawdown_3y": -0.3004,
-      "return_3y": -0.2662,
-      "benchmark_return_3y": 0.1395,
-      "relative_return_3y": -0.4057,
-      "price_percentile_5y": 0.0984,
-      "drawdown_5y": -0.485,
-      "return_5y": -0.3406,
-      "benchmark_return_5y": -0.1439,
-      "relative_return_5y": -0.1968,
-      "pe_ttm": 22.47,
-      "pb": 3.82,
-      "dividend_yield": 4.42,
-      "valuation_low_score": 0.4516,
-      "low_position_score": 79.521
+      "pe_ttm": 19.05,
+      "pb": 1.6,
+      "dividend_yield": 2.31,
+      "valuation_low_score": 0.5538,
+      "low_position_score": 85.4879
     },
     {
       "symbol": 801210.0,
@@ -276,11 +254,33 @@
       "return_5y": -0.3616,
       "benchmark_return_5y": -0.1439,
       "relative_return_5y": -0.2178,
-      "pe_ttm": 27.82,
-      "pb": 2.19,
-      "dividend_yield": 1.94,
+      "pe_ttm": 26.98,
+      "pb": 2.12,
+      "dividend_yield": 2.0,
       "valuation_low_score": 0.2796,
       "low_position_score": 79.4026
+    },
+    {
+      "symbol": 801120.0,
+      "name": "食品饮料",
+      "current_close": 14759.85,
+      "last_date": "2026-11-30",
+      "sample_days": 6503.0,
+      "price_percentile_3y": 0.164,
+      "drawdown_3y": -0.3004,
+      "return_3y": -0.2662,
+      "benchmark_return_3y": 0.1395,
+      "relative_return_3y": -0.4057,
+      "price_percentile_5y": 0.0984,
+      "drawdown_5y": -0.485,
+      "return_5y": -0.3406,
+      "benchmark_return_5y": -0.1439,
+      "relative_return_5y": -0.1968,
+      "pe_ttm": 22.83,
+      "pb": 3.88,
+      "dividend_yield": 4.36,
+      "valuation_low_score": 0.4086,
+      "low_position_score": 79.306
     },
     {
       "symbol": 801140.0,
@@ -298,11 +298,11 @@
       "return_5y": -0.3161,
       "benchmark_return_5y": -0.1439,
       "relative_return_5y": -0.1722,
-      "pe_ttm": 21.16,
-      "pb": 1.8,
-      "dividend_yield": 3.02,
-      "valuation_low_score": 0.5484,
-      "low_position_score": 76.0047
+      "pe_ttm": 20.64,
+      "pb": 1.76,
+      "dividend_yield": 3.1,
+      "valuation_low_score": 0.5538,
+      "low_position_score": 76.0316
     },
     {
       "symbol": 801730.0,
@@ -320,9 +320,9 @@
       "return_5y": -0.4368,
       "benchmark_return_5y": -0.1439,
       "relative_return_5y": -0.2929,
-      "pe_ttm": 20.17,
-      "pb": 2.33,
-      "dividend_yield": 1.83,
+      "pe_ttm": 19.42,
+      "pb": 2.24,
+      "dividend_yield": 1.9,
       "valuation_low_score": 0.3548,
       "low_position_score": 74.3814
     },
@@ -342,9 +342,9 @@
       "return_5y": -0.2013,
       "benchmark_return_5y": -0.1439,
       "relative_return_5y": -0.0574,
-      "pe_ttm": 10.6,
-      "pb": 0.57,
-      "dividend_yield": 3.58,
+      "pe_ttm": 10.43,
+      "pb": 0.56,
+      "dividend_yield": 3.64,
       "valuation_low_score": 0.8817,
       "low_position_score": 73.9242
     },
@@ -364,33 +364,11 @@
       "return_5y": -0.4114,
       "benchmark_return_5y": -0.1439,
       "relative_return_5y": -0.2675,
-      "pe_ttm": 23.53,
-      "pb": 1.6,
-      "dividend_yield": 3.4,
-      "valuation_low_score": 0.5699,
-      "low_position_score": 67.8957
-    },
-    {
-      "symbol": 801150.0,
-      "name": "医药生物",
-      "current_close": 7278.39,
-      "last_date": "2026-11-30",
-      "sample_days": 6503.0,
-      "price_percentile_3y": 0.2262,
-      "drawdown_3y": -0.2193,
-      "return_3y": -0.1207,
-      "benchmark_return_3y": 0.1395,
-      "relative_return_3y": -0.2602,
-      "price_percentile_5y": 0.1357,
-      "drawdown_5y": -0.3693,
-      "return_5y": -0.3298,
-      "benchmark_return_5y": -0.1439,
-      "relative_return_5y": -0.1859,
-      "pe_ttm": 25.52,
-      "pb": 2.54,
-      "dividend_yield": 1.82,
-      "valuation_low_score": 0.2097,
-      "low_position_score": 67.8402
+      "pe_ttm": 22.26,
+      "pb": 1.51,
+      "dividend_yield": 3.54,
+      "valuation_low_score": 0.6183,
+      "low_position_score": 68.1376
     },
     {
       "symbol": 801970.0,
@@ -408,11 +386,33 @@
       "return_5y": -0.2917,
       "benchmark_return_5y": -0.1907,
       "relative_return_5y": -0.101,
-      "pe_ttm": 16.04,
-      "pb": 1.21,
-      "dividend_yield": 2.36,
-      "valuation_low_score": 0.6452,
-      "low_position_score": 67.8205
+      "pe_ttm": 15.57,
+      "pb": 1.17,
+      "dividend_yield": 2.43,
+      "valuation_low_score": 0.6613,
+      "low_position_score": 67.9012
+    },
+    {
+      "symbol": 801150.0,
+      "name": "医药生物",
+      "current_close": 7278.39,
+      "last_date": "2026-11-30",
+      "sample_days": 6503.0,
+      "price_percentile_3y": 0.2262,
+      "drawdown_3y": -0.2193,
+      "return_3y": -0.1207,
+      "benchmark_return_3y": 0.1395,
+      "relative_return_3y": -0.2602,
+      "price_percentile_5y": 0.1357,
+      "drawdown_5y": -0.3693,
+      "return_5y": -0.3298,
+      "benchmark_return_5y": -0.1439,
+      "relative_return_5y": -0.1859,
+      "pe_ttm": 25.32,
+      "pb": 2.52,
+      "dividend_yield": 1.84,
+      "valuation_low_score": 0.1935,
+      "low_position_score": 67.7595
     }
   ],
   "metrics": [
@@ -449,6 +449,21 @@
     {
       "window": "1Y",
       "horizon": "10D",
+      "symbol": "801210",
+      "name": "社会服务",
+      "sample_size": 242,
+      "start_date": "2025-11-14",
+      "end_date": "2026-11-16",
+      "corr_temp_fwd_return": 0.0817,
+      "corr_temp_fwd_excess": 0.0738,
+      "corr_delta_temp_fwd_excess": 0.0267,
+      "avg_fwd_return": -0.0118,
+      "avg_fwd_excess": -0.0069,
+      "win_rate_excess": 0.3512
+    },
+    {
+      "window": "1Y",
+      "horizon": "10D",
       "symbol": "801980",
       "name": "美容护理",
       "sample_size": 242,
@@ -475,21 +490,6 @@
       "avg_fwd_return": -0.0127,
       "avg_fwd_excess": -0.0079,
       "win_rate_excess": 0.3926
-    },
-    {
-      "window": "1Y",
-      "horizon": "10D",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "sample_size": 242,
-      "start_date": "2025-11-14",
-      "end_date": "2026-11-16",
-      "corr_temp_fwd_return": 0.1871,
-      "corr_temp_fwd_excess": 0.1156,
-      "corr_delta_temp_fwd_excess": 0.0219,
-      "avg_fwd_return": -0.0057,
-      "avg_fwd_excess": -0.0008,
-      "win_rate_excess": 0.4587
     },
     {
       "window": "1Y",
@@ -524,6 +524,21 @@
     {
       "window": "1Y",
       "horizon": "20D",
+      "symbol": "801210",
+      "name": "社会服务",
+      "sample_size": 232,
+      "start_date": "2025-11-14",
+      "end_date": "2026-11-02",
+      "corr_temp_fwd_return": 0.0527,
+      "corr_temp_fwd_excess": 0.072,
+      "corr_delta_temp_fwd_excess": -0.0048,
+      "avg_fwd_return": -0.0219,
+      "avg_fwd_excess": -0.0121,
+      "win_rate_excess": 0.4009
+    },
+    {
+      "window": "1Y",
+      "horizon": "20D",
       "symbol": "801980",
       "name": "美容护理",
       "sample_size": 232,
@@ -550,21 +565,6 @@
       "avg_fwd_return": -0.0234,
       "avg_fwd_excess": -0.0136,
       "win_rate_excess": 0.4741
-    },
-    {
-      "window": "1Y",
-      "horizon": "20D",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "sample_size": 232,
-      "start_date": "2025-11-14",
-      "end_date": "2026-11-02",
-      "corr_temp_fwd_return": 0.1964,
-      "corr_temp_fwd_excess": 0.1372,
-      "corr_delta_temp_fwd_excess": 0.0045,
-      "avg_fwd_return": -0.0108,
-      "avg_fwd_excess": -0.001,
-      "win_rate_excess": 0.4483
     },
     {
       "window": "1Y",
@@ -599,6 +599,21 @@
     {
       "window": "1Y",
       "horizon": "5D",
+      "symbol": "801210",
+      "name": "社会服务",
+      "sample_size": 247,
+      "start_date": "2025-11-14",
+      "end_date": "2026-11-23",
+      "corr_temp_fwd_return": 0.1175,
+      "corr_temp_fwd_excess": 0.0764,
+      "corr_delta_temp_fwd_excess": 0.005,
+      "avg_fwd_return": -0.0061,
+      "avg_fwd_excess": -0.0036,
+      "win_rate_excess": 0.4211
+    },
+    {
+      "window": "1Y",
+      "horizon": "5D",
       "symbol": "801980",
       "name": "美容护理",
       "sample_size": 247,
@@ -625,21 +640,6 @@
       "avg_fwd_return": -0.007,
       "avg_fwd_excess": -0.0045,
       "win_rate_excess": 0.4089
-    },
-    {
-      "window": "1Y",
-      "horizon": "5D",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "sample_size": 247,
-      "start_date": "2025-11-14",
-      "end_date": "2026-11-23",
-      "corr_temp_fwd_return": 0.189,
-      "corr_temp_fwd_excess": 0.0917,
-      "corr_delta_temp_fwd_excess": -0.0001,
-      "avg_fwd_return": -0.003,
-      "avg_fwd_excess": -0.0005,
-      "win_rate_excess": 0.417
     },
     {
       "window": "2Y",
@@ -674,6 +674,21 @@
     {
       "window": "2Y",
       "horizon": "10D",
+      "symbol": "801210",
+      "name": "社会服务",
+      "sample_size": 494,
+      "start_date": "2024-11-01",
+      "end_date": "2026-11-16",
+      "corr_temp_fwd_return": -0.0052,
+      "corr_temp_fwd_excess": 0.0074,
+      "corr_delta_temp_fwd_excess": 0.0551,
+      "avg_fwd_return": -0.0048,
+      "avg_fwd_excess": -0.0049,
+      "win_rate_excess": 0.4413
+    },
+    {
+      "window": "2Y",
+      "horizon": "10D",
       "symbol": "801980",
       "name": "美容护理",
       "sample_size": 494,
@@ -700,21 +715,6 @@
       "avg_fwd_return": -0.0023,
       "avg_fwd_excess": -0.0024,
       "win_rate_excess": 0.4413
-    },
-    {
-      "window": "2Y",
-      "horizon": "10D",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "sample_size": 494,
-      "start_date": "2024-11-01",
-      "end_date": "2026-11-16",
-      "corr_temp_fwd_return": 0.0845,
-      "corr_temp_fwd_excess": 0.0821,
-      "corr_delta_temp_fwd_excess": 0.0129,
-      "avg_fwd_return": -0.0043,
-      "avg_fwd_excess": -0.0043,
-      "win_rate_excess": 0.4069
     },
     {
       "window": "2Y",
@@ -749,6 +749,21 @@
     {
       "window": "2Y",
       "horizon": "20D",
+      "symbol": "801210",
+      "name": "社会服务",
+      "sample_size": 484,
+      "start_date": "2024-11-01",
+      "end_date": "2026-11-02",
+      "corr_temp_fwd_return": -0.0741,
+      "corr_temp_fwd_excess": -0.0017,
+      "corr_delta_temp_fwd_excess": 0.014,
+      "avg_fwd_return": -0.0079,
+      "avg_fwd_excess": -0.0091,
+      "win_rate_excess": 0.4587
+    },
+    {
+      "window": "2Y",
+      "horizon": "20D",
       "symbol": "801980",
       "name": "美容护理",
       "sample_size": 484,
@@ -775,21 +790,6 @@
       "avg_fwd_return": -0.0027,
       "avg_fwd_excess": -0.0039,
       "win_rate_excess": 0.4959
-    },
-    {
-      "window": "2Y",
-      "horizon": "20D",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "sample_size": 484,
-      "start_date": "2024-11-01",
-      "end_date": "2026-11-02",
-      "corr_temp_fwd_return": 0.0929,
-      "corr_temp_fwd_excess": 0.1398,
-      "corr_delta_temp_fwd_excess": -0.0023,
-      "avg_fwd_return": -0.008,
-      "avg_fwd_excess": -0.0092,
-      "win_rate_excess": 0.3698
     },
     {
       "window": "2Y",
@@ -824,6 +824,21 @@
     {
       "window": "2Y",
       "horizon": "5D",
+      "symbol": "801210",
+      "name": "社会服务",
+      "sample_size": 499,
+      "start_date": "2024-11-01",
+      "end_date": "2026-11-23",
+      "corr_temp_fwd_return": 0.0739,
+      "corr_temp_fwd_excess": 0.047,
+      "corr_delta_temp_fwd_excess": 0.0576,
+      "avg_fwd_return": -0.0022,
+      "avg_fwd_excess": -0.0025,
+      "win_rate_excess": 0.479
+    },
+    {
+      "window": "2Y",
+      "horizon": "5D",
       "symbol": "801980",
       "name": "美容护理",
       "sample_size": 499,
@@ -850,21 +865,6 @@
       "avg_fwd_return": -0.0012,
       "avg_fwd_excess": -0.0014,
       "win_rate_excess": 0.4389
-    },
-    {
-      "window": "2Y",
-      "horizon": "5D",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "sample_size": 499,
-      "start_date": "2024-11-01",
-      "end_date": "2026-11-23",
-      "corr_temp_fwd_return": 0.1168,
-      "corr_temp_fwd_excess": 0.0602,
-      "corr_delta_temp_fwd_excess": -0.0013,
-      "avg_fwd_return": -0.002,
-      "avg_fwd_excess": -0.0022,
-      "win_rate_excess": 0.3968
     }
   ],
   "buckets": [
@@ -901,49 +901,6 @@
           "sample_size": 10,
           "avg_excess": -0.0103,
           "win_rate": 0.5
-        },
-        {
-          "bucket": "恐慌",
-          "range": "90-100",
-          "sample_size": 0,
-          "avg_excess": null,
-          "win_rate": null
-        }
-      ]
-    },
-    {
-      "window": "1Y",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "metric": "fwd_excess_20d",
-      "buckets": [
-        {
-          "bucket": "低温",
-          "range": "0-40",
-          "sample_size": 54,
-          "avg_excess": -0.0121,
-          "win_rate": 0.3519
-        },
-        {
-          "bucket": "正常",
-          "range": "40-60",
-          "sample_size": 106,
-          "avg_excess": -0.0113,
-          "win_rate": 0.4151
-        },
-        {
-          "bucket": "警戒",
-          "range": "60-75",
-          "sample_size": 62,
-          "avg_excess": 0.0268,
-          "win_rate": 0.5968
-        },
-        {
-          "bucket": "高风险",
-          "range": "75-90",
-          "sample_size": 10,
-          "avg_excess": -0.005,
-          "win_rate": 0.4
         },
         {
           "bucket": "恐慌",
@@ -1042,6 +999,49 @@
     },
     {
       "window": "1Y",
+      "symbol": "801210",
+      "name": "社会服务",
+      "metric": "fwd_excess_20d",
+      "buckets": [
+        {
+          "bucket": "低温",
+          "range": "0-40",
+          "sample_size": 54,
+          "avg_excess": -0.007,
+          "win_rate": 0.3519
+        },
+        {
+          "bucket": "正常",
+          "range": "40-60",
+          "sample_size": 106,
+          "avg_excess": -0.0226,
+          "win_rate": 0.3774
+        },
+        {
+          "bucket": "警戒",
+          "range": "60-75",
+          "sample_size": 62,
+          "avg_excess": -0.0058,
+          "win_rate": 0.4355
+        },
+        {
+          "bucket": "高风险",
+          "range": "75-90",
+          "sample_size": 10,
+          "avg_excess": 0.0324,
+          "win_rate": 0.7
+        },
+        {
+          "bucket": "恐慌",
+          "range": "90-100",
+          "sample_size": 0,
+          "avg_excess": null,
+          "win_rate": null
+        }
+      ]
+    },
+    {
+      "window": "1Y",
       "symbol": "801980",
       "name": "美容护理",
       "metric": "fwd_excess_20d",
@@ -1128,49 +1128,6 @@
     },
     {
       "window": "2Y",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "metric": "fwd_excess_20d",
-      "buckets": [
-        {
-          "bucket": "低温",
-          "range": "0-40",
-          "sample_size": 138,
-          "avg_excess": -0.0195,
-          "win_rate": 0.2681
-        },
-        {
-          "bucket": "正常",
-          "range": "40-60",
-          "sample_size": 228,
-          "avg_excess": -0.0125,
-          "win_rate": 0.3728
-        },
-        {
-          "bucket": "警戒",
-          "range": "60-75",
-          "sample_size": 106,
-          "avg_excess": 0.0107,
-          "win_rate": 0.4906
-        },
-        {
-          "bucket": "高风险",
-          "range": "75-90",
-          "sample_size": 12,
-          "avg_excess": -0.0055,
-          "win_rate": 0.4167
-        },
-        {
-          "bucket": "恐慌",
-          "range": "90-100",
-          "sample_size": 0,
-          "avg_excess": null,
-          "win_rate": null
-        }
-      ]
-    },
-    {
-      "window": "2Y",
       "symbol": "801180",
       "name": "房地产",
       "metric": "fwd_excess_20d",
@@ -1245,6 +1202,49 @@
           "sample_size": 12,
           "avg_excess": 0.0081,
           "win_rate": 0.5833
+        },
+        {
+          "bucket": "恐慌",
+          "range": "90-100",
+          "sample_size": 0,
+          "avg_excess": null,
+          "win_rate": null
+        }
+      ]
+    },
+    {
+      "window": "2Y",
+      "symbol": "801210",
+      "name": "社会服务",
+      "metric": "fwd_excess_20d",
+      "buckets": [
+        {
+          "bucket": "低温",
+          "range": "0-40",
+          "sample_size": 138,
+          "avg_excess": -0.0033,
+          "win_rate": 0.442
+        },
+        {
+          "bucket": "正常",
+          "range": "40-60",
+          "sample_size": 228,
+          "avg_excess": -0.0162,
+          "win_rate": 0.4474
+        },
+        {
+          "bucket": "警戒",
+          "range": "60-75",
+          "sample_size": 106,
+          "avg_excess": -0.0059,
+          "win_rate": 0.4717
+        },
+        {
+          "bucket": "高风险",
+          "range": "75-90",
+          "sample_size": 12,
+          "avg_excess": 0.0289,
+          "win_rate": 0.75
         },
         {
           "bucket": "恐慌",
@@ -1388,96 +1388,6 @@
       "horizon": "20D",
       "sample_size": 53,
       "avg_fwd_excess": -0.025,
-      "win_rate": 0.3962
-    },
-    {
-      "window": "1Y",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "signal": "high_temp",
-      "horizon": "5D",
-      "sample_size": 11,
-      "avg_fwd_excess": 0.0005,
-      "win_rate": 0.4545
-    },
-    {
-      "window": "1Y",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "signal": "high_temp_falling_5d",
-      "horizon": "5D",
-      "sample_size": 1,
-      "avg_fwd_excess": -0.0061,
-      "win_rate": 0.0
-    },
-    {
-      "window": "1Y",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "signal": "risk_pullback_after_high",
-      "horizon": "5D",
-      "sample_size": 67,
-      "avg_fwd_excess": 0.003,
-      "win_rate": 0.4925
-    },
-    {
-      "window": "1Y",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "signal": "high_temp",
-      "horizon": "10D",
-      "sample_size": 11,
-      "avg_fwd_excess": 0.0188,
-      "win_rate": 0.7273
-    },
-    {
-      "window": "1Y",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "signal": "high_temp_falling_5d",
-      "horizon": "10D",
-      "sample_size": 1,
-      "avg_fwd_excess": 0.0196,
-      "win_rate": 1.0
-    },
-    {
-      "window": "1Y",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "signal": "risk_pullback_after_high",
-      "horizon": "10D",
-      "sample_size": 62,
-      "avg_fwd_excess": -0.0006,
-      "win_rate": 0.5
-    },
-    {
-      "window": "1Y",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "signal": "high_temp",
-      "horizon": "20D",
-      "sample_size": 10,
-      "avg_fwd_excess": -0.005,
-      "win_rate": 0.4
-    },
-    {
-      "window": "1Y",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "signal": "high_temp_falling_5d",
-      "horizon": "20D",
-      "sample_size": 0,
-      "avg_fwd_excess": null,
-      "win_rate": null
-    },
-    {
-      "window": "1Y",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "signal": "risk_pullback_after_high",
-      "horizon": "20D",
-      "sample_size": 53,
-      "avg_fwd_excess": -0.0188,
       "win_rate": 0.3962
     },
     {
@@ -1662,6 +1572,96 @@
     },
     {
       "window": "1Y",
+      "symbol": "801210",
+      "name": "社会服务",
+      "signal": "high_temp",
+      "horizon": "5D",
+      "sample_size": 11,
+      "avg_fwd_excess": 0.0155,
+      "win_rate": 0.7273
+    },
+    {
+      "window": "1Y",
+      "symbol": "801210",
+      "name": "社会服务",
+      "signal": "high_temp_falling_5d",
+      "horizon": "5D",
+      "sample_size": 1,
+      "avg_fwd_excess": -0.0082,
+      "win_rate": 0.0
+    },
+    {
+      "window": "1Y",
+      "symbol": "801210",
+      "name": "社会服务",
+      "signal": "risk_pullback_after_high",
+      "horizon": "5D",
+      "sample_size": 67,
+      "avg_fwd_excess": 0.0039,
+      "win_rate": 0.5522
+    },
+    {
+      "window": "1Y",
+      "symbol": "801210",
+      "name": "社会服务",
+      "signal": "high_temp",
+      "horizon": "10D",
+      "sample_size": 11,
+      "avg_fwd_excess": 0.0315,
+      "win_rate": 0.9091
+    },
+    {
+      "window": "1Y",
+      "symbol": "801210",
+      "name": "社会服务",
+      "signal": "high_temp_falling_5d",
+      "horizon": "10D",
+      "sample_size": 1,
+      "avg_fwd_excess": -0.0765,
+      "win_rate": 0.0
+    },
+    {
+      "window": "1Y",
+      "symbol": "801210",
+      "name": "社会服务",
+      "signal": "risk_pullback_after_high",
+      "horizon": "10D",
+      "sample_size": 62,
+      "avg_fwd_excess": 0.006,
+      "win_rate": 0.4677
+    },
+    {
+      "window": "1Y",
+      "symbol": "801210",
+      "name": "社会服务",
+      "signal": "high_temp",
+      "horizon": "20D",
+      "sample_size": 10,
+      "avg_fwd_excess": 0.0324,
+      "win_rate": 0.7
+    },
+    {
+      "window": "1Y",
+      "symbol": "801210",
+      "name": "社会服务",
+      "signal": "high_temp_falling_5d",
+      "horizon": "20D",
+      "sample_size": 0,
+      "avg_fwd_excess": null,
+      "win_rate": null
+    },
+    {
+      "window": "1Y",
+      "symbol": "801210",
+      "name": "社会服务",
+      "signal": "risk_pullback_after_high",
+      "horizon": "20D",
+      "sample_size": 53,
+      "avg_fwd_excess": 0.0048,
+      "win_rate": 0.5472
+    },
+    {
+      "window": "1Y",
       "symbol": "801980",
       "name": "美容护理",
       "signal": "high_temp",
@@ -1842,96 +1842,6 @@
     },
     {
       "window": "2Y",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "signal": "high_temp",
-      "horizon": "5D",
-      "sample_size": 13,
-      "avg_fwd_excess": 0.0015,
-      "win_rate": 0.4615
-    },
-    {
-      "window": "2Y",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "signal": "high_temp_falling_5d",
-      "horizon": "5D",
-      "sample_size": 1,
-      "avg_fwd_excess": -0.0061,
-      "win_rate": 0.0
-    },
-    {
-      "window": "2Y",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "signal": "risk_pullback_after_high",
-      "horizon": "5D",
-      "sample_size": 106,
-      "avg_fwd_excess": 0.0004,
-      "win_rate": 0.4245
-    },
-    {
-      "window": "2Y",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "signal": "high_temp",
-      "horizon": "10D",
-      "sample_size": 13,
-      "avg_fwd_excess": 0.0162,
-      "win_rate": 0.6923
-    },
-    {
-      "window": "2Y",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "signal": "high_temp_falling_5d",
-      "horizon": "10D",
-      "sample_size": 1,
-      "avg_fwd_excess": 0.0196,
-      "win_rate": 1.0
-    },
-    {
-      "window": "2Y",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "signal": "risk_pullback_after_high",
-      "horizon": "10D",
-      "sample_size": 101,
-      "avg_fwd_excess": -0.0031,
-      "win_rate": 0.4554
-    },
-    {
-      "window": "2Y",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "signal": "high_temp",
-      "horizon": "20D",
-      "sample_size": 12,
-      "avg_fwd_excess": -0.0055,
-      "win_rate": 0.4167
-    },
-    {
-      "window": "2Y",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "signal": "high_temp_falling_5d",
-      "horizon": "20D",
-      "sample_size": 0,
-      "avg_fwd_excess": null,
-      "win_rate": null
-    },
-    {
-      "window": "2Y",
-      "symbol": "801120",
-      "name": "食品饮料",
-      "signal": "risk_pullback_after_high",
-      "horizon": "20D",
-      "sample_size": 92,
-      "avg_fwd_excess": -0.0155,
-      "win_rate": 0.3696
-    },
-    {
-      "window": "2Y",
       "symbol": "801180",
       "name": "房地产",
       "signal": "high_temp",
@@ -2109,6 +2019,96 @@
       "sample_size": 92,
       "avg_fwd_excess": 0.0212,
       "win_rate": 0.5761
+    },
+    {
+      "window": "2Y",
+      "symbol": "801210",
+      "name": "社会服务",
+      "signal": "high_temp",
+      "horizon": "5D",
+      "sample_size": 13,
+      "avg_fwd_excess": 0.0183,
+      "win_rate": 0.7692
+    },
+    {
+      "window": "2Y",
+      "symbol": "801210",
+      "name": "社会服务",
+      "signal": "high_temp_falling_5d",
+      "horizon": "5D",
+      "sample_size": 1,
+      "avg_fwd_excess": -0.0082,
+      "win_rate": 0.0
+    },
+    {
+      "window": "2Y",
+      "symbol": "801210",
+      "name": "社会服务",
+      "signal": "risk_pullback_after_high",
+      "horizon": "5D",
+      "sample_size": 106,
+      "avg_fwd_excess": 0.002,
+      "win_rate": 0.5189
+    },
+    {
+      "window": "2Y",
+      "symbol": "801210",
+      "name": "社会服务",
+      "signal": "high_temp",
+      "horizon": "10D",
+      "sample_size": 13,
+      "avg_fwd_excess": 0.0315,
+      "win_rate": 0.9231
+    },
+    {
+      "window": "2Y",
+      "symbol": "801210",
+      "name": "社会服务",
+      "signal": "high_temp_falling_5d",
+      "horizon": "10D",
+      "sample_size": 1,
+      "avg_fwd_excess": -0.0765,
+      "win_rate": 0.0
+    },
+    {
+      "window": "2Y",
+      "symbol": "801210",
+      "name": "社会服务",
+      "signal": "risk_pullback_after_high",
+      "horizon": "10D",
+      "sample_size": 101,
+      "avg_fwd_excess": 0.0026,
+      "win_rate": 0.4356
+    },
+    {
+      "window": "2Y",
+      "symbol": "801210",
+      "name": "社会服务",
+      "signal": "high_temp",
+      "horizon": "20D",
+      "sample_size": 12,
+      "avg_fwd_excess": 0.0289,
+      "win_rate": 0.75
+    },
+    {
+      "window": "2Y",
+      "symbol": "801210",
+      "name": "社会服务",
+      "signal": "high_temp_falling_5d",
+      "horizon": "20D",
+      "sample_size": 0,
+      "avg_fwd_excess": null,
+      "win_rate": null
+    },
+    {
+      "window": "2Y",
+      "symbol": "801210",
+      "name": "社会服务",
+      "signal": "risk_pullback_after_high",
+      "horizon": "20D",
+      "sample_size": 92,
+      "avg_fwd_excess": 0.0021,
+      "win_rate": 0.4891
     },
     {
       "window": "2Y",

@@ -1,2 +1,2 @@
 trade_date,event,quality,time
-2026-12-03,update_daily_qvix_refresh,WARN_QVIX_REALTIME_PROXY,2026-12-03T20:36:27+08:00
+2026-12-04,bootstrap_history,WARN_QVIX_MISSING,2026-12-05T00:26:44+08:00
