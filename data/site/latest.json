@@ -1,6 +1,6 @@
 {
   "trade_date": "2026-12-09",
-  "update_time": "2026-12-09T03:51:14+08:00",
+  "update_time": "2026-12-09T04:32:42+08:00",
   "risk_temperature": 68.2,
   "regime": "HIGH_RISK",
   "regime_cn": "高风险",
@@ -66,7 +66,7 @@
     "risk_temperature": 57.3,
     "regime": "CAUTION",
     "regime_cn": "警戒",
-    "quality": "OK_CROSSCHECKED|WARN_QVIX_MISSING",
+    "quality": "WARN_QVIX_MISSING",
     "temperature_mode": "OFFICIAL_CLOSE",
     "temperature_mode_cn": "收盘正式",
     "is_final": true,
@@ -85,7 +85,7 @@
       "breadth_pressure": 8.0333,
       "breadth_source": "PARSE_EM_A_SPOT",
       "breadth_mode": "STOCK_A",
-      "breadth_quality": "OK_CROSSCHECKED"
+      "breadth_quality": "OK"
     },
     "avix_clean": 19.5802,
     "qvix_close": null,
@@ -115,14 +115,14 @@
     "official_risk_temperature": 57.3,
     "realtime_avix": 19.8693,
     "realtime_avix_quality": null,
-    "realtime_valuation_time": "2026-12-09T03:50:54+08:00",
+    "realtime_valuation_time": "2026-12-09T04:32:24+08:00",
     "qvix_close": 20.73,
     "qvix_source": "AKSHARE_300ETF_MIN_QVIX_PROXY",
     "qvix_quote_time": "2026-12-09T15:00:57+08:00",
     "qvix_delay_minutes": 0.0,
     "realtime_index_source": "EASTMONEY_INDEX_QUOTE_RT",
     "realtime_index_quote_time": null,
-    "realtime_index_fetch_time": "2026-12-09T03:50:58+08:00",
+    "realtime_index_fetch_time": "2026-12-09T04:32:28+08:00",
     "realtime_index_symbols": "sh000001,sh000300",
     "method": "盘中估算 from realtime volatility and index factors; official close history remains separate",
     "active": true
