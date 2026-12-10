@@ -1219,6 +1219,84 @@
         }
       ],
       "execution_basis": "ETF_OPEN_CONFIRMED"
+    },
+    {
+      "event_type": "EXIT",
+      "close_code": "DEFAULT_NO_STAGE",
+      "reason_cn": "卫星已持有 5 日 ≥ 默认 5 日，且当日无 high/observe 阶段，按默认路径平仓",
+      "days_held": 5,
+      "id": "satellite:2026-12-02:2026-12-03:2026-12-09:DEFAULT_NO_STAGE",
+      "sleeve": "satellite",
+      "trigger_date": "2026-12-09",
+      "signal_date": "2026-12-09",
+      "execution_date": "2026-12-10",
+      "execution_status": "PENDING",
+      "execution_bar_complete": false,
+      "position": {
+        "status": "open",
+        "entry_signal_date": "2026-12-02",
+        "entry_date": "2026-12-03",
+        "exit_due_date": "2026-12-14",
+        "days_held": 5,
+        "days_remaining": 3,
+        "stage_id": "HIGH_COOLING",
+        "names": [
+          "煤炭",
+          "有色金属",
+          "基础化工",
+          "电力设备",
+          "石油石化",
+          "轻工制造"
+        ],
+        "weights": {
+          "煤炭": 0.3123,
+          "有色金属": 0.3049,
+          "基础化工": 0.1551,
+          "电力设备": 0.1109,
+          "石油石化": 0.0612,
+          "轻工制造": 0.0556
+        },
+        "etf_code": null,
+        "execution_mode": "T_PLUS_1_OPEN",
+        "entry_price_type": "open",
+        "planned_hold_days": null
+      },
+      "reentry_policy": "NO_SIGNAL_ON_EXIT_SESSION_NEXT_SESSION_SIGNAL",
+      "event_id": "satellite:2026-12-02:2026-12-03:2026-12-09:DEFAULT_NO_STAGE",
+      "signal_id": "2026-12-02",
+      "requires_open_marks": true,
+      "members": [
+        {
+          "name": "煤炭",
+          "etf_code": "515220",
+          "weight_in_sleeve": 0.3123
+        },
+        {
+          "name": "有色金属",
+          "etf_code": "512400",
+          "weight_in_sleeve": 0.3049
+        },
+        {
+          "name": "基础化工",
+          "etf_code": "516020",
+          "weight_in_sleeve": 0.1551
+        },
+        {
+          "name": "电力设备",
+          "etf_code": "516850",
+          "weight_in_sleeve": 0.1109
+        },
+        {
+          "name": "石油石化",
+          "etf_code": "159697",
+          "weight_in_sleeve": 0.0612
+        },
+        {
+          "name": "轻工制造",
+          "etf_code": "512430",
+          "weight_in_sleeve": 0.0556
+        }
+      ]
     }
   ],
   "cooldown_through": {
