@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "mode": "aggressive",
   "core": {
     "status": "open",
     "entry_signal_date": "2026-12-04",
     "entry_date": "2026-12-07",
     "exit_due_date": "2026-12-11",
-    "days_held": 3,
-    "days_remaining": 2,
+    "days_held": 4,
+    "days_remaining": 1,
     "stage_id": "CSI300_CORE_BUY",
     "names": [
       "沪深300"
@@ -21,29 +21,15 @@
     "planned_hold_days": 5
   },
   "satellite": {
-    "status": "open",
-    "entry_signal_date": "2026-12-02",
-    "entry_date": "2026-12-03",
-    "exit_due_date": "2026-12-14",
-    "days_held": 5,
-    "days_remaining": 3,
-    "stage_id": "HIGH_COOLING",
-    "names": [
-      "煤炭",
-      "有色金属",
-      "基础化工",
-      "电力设备",
-      "石油石化",
-      "轻工制造"
-    ],
-    "weights": {
-      "煤炭": 0.3123,
-      "有色金属": 0.3049,
-      "基础化工": 0.1551,
-      "电力设备": 0.1109,
-      "石油石化": 0.0612,
-      "轻工制造": 0.0556
-    },
+    "status": "flat",
+    "entry_signal_date": null,
+    "entry_date": null,
+    "exit_due_date": null,
+    "days_held": 0,
+    "days_remaining": 0,
+    "stage_id": null,
+    "names": [],
+    "weights": {},
     "etf_code": null,
     "execution_mode": "T_PLUS_1_OPEN",
     "entry_price_type": "open",
@@ -1230,8 +1216,8 @@
       "trigger_date": "2026-12-09",
       "signal_date": "2026-12-09",
       "execution_date": "2026-12-10",
-      "execution_status": "PENDING",
-      "execution_bar_complete": false,
+      "execution_status": "EXECUTED",
+      "execution_bar_complete": true,
       "position": {
         "status": "open",
         "entry_signal_date": "2026-12-02",
@@ -1296,11 +1282,12 @@
           "etf_code": "512430",
           "weight_in_sleeve": 0.0556
         }
-      ]
+      ],
+      "execution_basis": "ETF_OPEN_CONFIRMED"
     }
   ],
   "cooldown_through": {
-    "satellite": "2026-12-01",
+    "satellite": "2026-12-10",
     "core": "2026-12-03"
   },
   "satellite_risk_check": {

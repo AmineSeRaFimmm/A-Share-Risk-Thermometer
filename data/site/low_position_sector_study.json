@@ -49,11 +49,11 @@
       "return_5y": -0.6307,
       "benchmark_return_5y": -0.2143,
       "relative_return_5y": -0.4164,
-      "pe_ttm": 24.44,
-      "pb": 2.18,
-      "dividend_yield": 2.67,
-      "valuation_low_score": 0.3763,
-      "low_position_score": 94.0448,
+      "pe_ttm": 25.34,
+      "pb": 2.26,
+      "dividend_yield": 2.58,
+      "valuation_low_score": 0.371,
+      "low_position_score": 94.0179,
       "relationship_type": "关系偏弱或样本不足"
     },
     {
@@ -72,9 +72,9 @@
       "return_5y": -0.5209,
       "benchmark_return_5y": -0.2,
       "relative_return_5y": -0.3209,
-      "pe_ttm": 6.8,
-      "pb": 0.74,
-      "dividend_yield": 2.21,
+      "pe_ttm": 6.94,
+      "pb": 0.75,
+      "dividend_yield": 2.17,
       "valuation_low_score": 0.7312,
       "low_position_score": 92.2974,
       "relationship_type": "高温回落修复观察"
@@ -95,11 +95,11 @@
       "return_5y": -0.5319,
       "benchmark_return_5y": -0.2,
       "relative_return_5y": -0.3319,
-      "pe_ttm": 19.93,
-      "pb": 0.9,
+      "pe_ttm": 19.96,
+      "pb": 0.89,
       "dividend_yield": 2.74,
-      "valuation_low_score": 0.6774,
-      "low_position_score": 88.3871,
+      "valuation_low_score": 0.6935,
+      "low_position_score": 88.4677,
       "relationship_type": "关系偏弱或样本不足"
     },
     {
@@ -118,35 +118,35 @@
       "return_5y": -0.4975,
       "benchmark_return_5y": -0.2,
       "relative_return_5y": -0.2975,
-      "pe_ttm": 19.44,
-      "pb": 1.63,
-      "dividend_yield": 2.27,
-      "valuation_low_score": 0.543,
-      "low_position_score": 85.5342,
+      "pe_ttm": 20.0,
+      "pb": 1.68,
+      "dividend_yield": 2.21,
+      "valuation_low_score": 0.5161,
+      "low_position_score": 85.3998,
       "relationship_type": "关系偏弱或样本不足"
     },
     {
-      "symbol": 801210.0,
-      "name": "社会服务",
-      "current_close": 6520.24,
+      "symbol": 801730.0,
+      "name": "电力设备",
+      "current_close": 6501.01,
       "last_date": "2026-12-07",
-      "sample_days": 6508.0,
-      "price_percentile_3y": 0.0939,
-      "drawdown_3y": -0.3219,
-      "return_3y": -0.211,
+      "sample_days": 3094.0,
+      "price_percentile_3y": 0.1865,
+      "drawdown_3y": -0.4678,
+      "return_3y": -0.0735,
       "benchmark_return_3y": 0.1397,
-      "relative_return_3y": -0.3507,
-      "price_percentile_5y": 0.0563,
-      "drawdown_5y": -0.4559,
-      "return_5y": -0.4222,
+      "relative_return_3y": -0.2133,
+      "price_percentile_5y": 0.1119,
+      "drawdown_5y": -0.5299,
+      "return_5y": -0.4679,
       "benchmark_return_5y": -0.2,
-      "relative_return_5y": -0.2221,
-      "pe_ttm": 28.01,
-      "pb": 2.2,
-      "dividend_yield": 1.94,
-      "valuation_low_score": 0.2688,
-      "low_position_score": 81.4356,
-      "relationship_type": "高温回落修复观察"
+      "relative_return_5y": -0.2678,
+      "pe_ttm": 19.56,
+      "pb": 2.26,
+      "dividend_yield": 1.88,
+      "valuation_low_score": 0.414,
+      "low_position_score": 81.468,
+      "relationship_type": "高温受损观察"
     }
   ],
   "all_candidates": [
@@ -166,11 +166,11 @@
       "return_5y": -0.6307,
       "benchmark_return_5y": -0.2143,
       "relative_return_5y": -0.4164,
-      "pe_ttm": 24.44,
-      "pb": 2.18,
-      "dividend_yield": 2.67,
-      "valuation_low_score": 0.3763,
-      "low_position_score": 94.0448
+      "pe_ttm": 25.34,
+      "pb": 2.26,
+      "dividend_yield": 2.58,
+      "valuation_low_score": 0.371,
+      "low_position_score": 94.0179
     },
     {
       "symbol": 801180.0,
@@ -188,9 +188,9 @@
       "return_5y": -0.5209,
       "benchmark_return_5y": -0.2,
       "relative_return_5y": -0.3209,
-      "pe_ttm": 6.8,
-      "pb": 0.74,
-      "dividend_yield": 2.21,
+      "pe_ttm": 6.94,
+      "pb": 0.75,
+      "dividend_yield": 2.17,
       "valuation_low_score": 0.7312,
       "low_position_score": 92.2974
     },
@@ -210,11 +210,11 @@
       "return_5y": -0.5319,
       "benchmark_return_5y": -0.2,
       "relative_return_5y": -0.3319,
-      "pe_ttm": 19.93,
-      "pb": 0.9,
+      "pe_ttm": 19.96,
+      "pb": 0.89,
       "dividend_yield": 2.74,
-      "valuation_low_score": 0.6774,
-      "low_position_score": 88.3871
+      "valuation_low_score": 0.6935,
+      "low_position_score": 88.4677
     },
     {
       "symbol": 801200.0,
@@ -232,33 +232,11 @@
       "return_5y": -0.4975,
       "benchmark_return_5y": -0.2,
       "relative_return_5y": -0.2975,
-      "pe_ttm": 19.44,
-      "pb": 1.63,
-      "dividend_yield": 2.27,
-      "valuation_low_score": 0.543,
-      "low_position_score": 85.5342
-    },
-    {
-      "symbol": 801210.0,
-      "name": "社会服务",
-      "current_close": 6520.24,
-      "last_date": "2026-12-07",
-      "sample_days": 6508.0,
-      "price_percentile_3y": 0.0939,
-      "drawdown_3y": -0.3219,
-      "return_3y": -0.211,
-      "benchmark_return_3y": 0.1397,
-      "relative_return_3y": -0.3507,
-      "price_percentile_5y": 0.0563,
-      "drawdown_5y": -0.4559,
-      "return_5y": -0.4222,
-      "benchmark_return_5y": -0.2,
-      "relative_return_5y": -0.2221,
-      "pe_ttm": 28.01,
-      "pb": 2.2,
-      "dividend_yield": 1.94,
-      "valuation_low_score": 0.2688,
-      "low_position_score": 81.4356
+      "pe_ttm": 20.0,
+      "pb": 1.68,
+      "dividend_yield": 2.21,
+      "valuation_low_score": 0.5161,
+      "low_position_score": 85.3998
     },
     {
       "symbol": 801730.0,
@@ -276,11 +254,33 @@
       "return_5y": -0.4679,
       "benchmark_return_5y": -0.2,
       "relative_return_5y": -0.2678,
-      "pe_ttm": 19.32,
-      "pb": 2.23,
-      "dividend_yield": 1.9,
-      "valuation_low_score": 0.3871,
-      "low_position_score": 81.3336
+      "pe_ttm": 19.56,
+      "pb": 2.26,
+      "dividend_yield": 1.88,
+      "valuation_low_score": 0.414,
+      "low_position_score": 81.468
+    },
+    {
+      "symbol": 801210.0,
+      "name": "社会服务",
+      "current_close": 6520.24,
+      "last_date": "2026-12-07",
+      "sample_days": 6508.0,
+      "price_percentile_3y": 0.0939,
+      "drawdown_3y": -0.3219,
+      "return_3y": -0.211,
+      "benchmark_return_3y": 0.1397,
+      "relative_return_3y": -0.3507,
+      "price_percentile_5y": 0.0563,
+      "drawdown_5y": -0.4559,
+      "return_5y": -0.4222,
+      "benchmark_return_5y": -0.2,
+      "relative_return_5y": -0.2221,
+      "pe_ttm": 29.0,
+      "pb": 2.28,
+      "dividend_yield": 1.87,
+      "valuation_low_score": 0.2473,
+      "low_position_score": 81.3281
     },
     {
       "symbol": 801140.0,
@@ -298,9 +298,9 @@
       "return_5y": -0.3538,
       "benchmark_return_5y": -0.2,
       "relative_return_5y": -0.1538,
-      "pe_ttm": 21.22,
-      "pb": 1.81,
-      "dividend_yield": 3.03,
+      "pe_ttm": 21.59,
+      "pb": 1.84,
+      "dividend_yield": 2.98,
       "valuation_low_score": 0.5484,
       "low_position_score": 78.2846
     },
@@ -320,9 +320,9 @@
       "return_5y": -0.2738,
       "benchmark_return_5y": -0.2,
       "relative_return_5y": -0.0737,
-      "pe_ttm": 10.67,
-      "pb": 0.57,
-      "dividend_yield": 3.55,
+      "pe_ttm": 10.73,
+      "pb": 0.58,
+      "dividend_yield": 3.53,
       "valuation_low_score": 0.8817,
       "low_position_score": 77.4566
     },
@@ -342,9 +342,9 @@
       "return_5y": -0.342,
       "benchmark_return_5y": -0.2,
       "relative_return_5y": -0.1419,
-      "pe_ttm": 23.29,
-      "pb": 3.96,
-      "dividend_yield": 4.27,
+      "pe_ttm": 23.64,
+      "pb": 4.02,
+      "dividend_yield": 4.2,
       "valuation_low_score": 0.4086,
       "low_position_score": 73.5325
     },
@@ -364,11 +364,11 @@
       "return_5y": -0.3167,
       "benchmark_return_5y": -0.2143,
       "relative_return_5y": -0.1023,
-      "pe_ttm": 15.75,
-      "pb": 1.18,
-      "dividend_yield": 2.41,
-      "valuation_low_score": 0.6667,
-      "low_position_score": 72.6694
+      "pe_ttm": 15.88,
+      "pb": 1.2,
+      "dividend_yield": 2.39,
+      "valuation_low_score": 0.6559,
+      "low_position_score": 72.6156
     },
     {
       "symbol": 801710.0,
@@ -386,11 +386,11 @@
       "return_5y": -0.4573,
       "benchmark_return_5y": -0.2,
       "relative_return_5y": -0.2573,
-      "pe_ttm": 22.32,
-      "pb": 1.52,
-      "dividend_yield": 3.47,
-      "valuation_low_score": 0.6022,
-      "low_position_score": 70.8595
+      "pe_ttm": 22.87,
+      "pb": 1.54,
+      "dividend_yield": 3.39,
+      "valuation_low_score": 0.5914,
+      "low_position_score": 70.8057
     },
     {
       "symbol": 801150.0,
@@ -408,9 +408,9 @@
       "return_5y": -0.3658,
       "benchmark_return_5y": -0.2,
       "relative_return_5y": -0.1658,
-      "pe_ttm": 25.64,
-      "pb": 2.55,
-      "dividend_yield": 1.81,
+      "pe_ttm": 25.9,
+      "pb": 2.57,
+      "dividend_yield": 1.79,
       "valuation_low_score": 0.1989,
       "low_position_score": 70.3364
     }
@@ -449,17 +449,17 @@
     {
       "window": "1Y",
       "horizon": "10D",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "sample_size": 242,
       "start_date": "2025-11-21",
       "end_date": "2026-11-23",
-      "corr_temp_fwd_return": 0.0964,
-      "corr_temp_fwd_excess": 0.0778,
-      "corr_delta_temp_fwd_excess": 0.0223,
-      "avg_fwd_return": -0.0113,
-      "avg_fwd_excess": -0.007,
-      "win_rate_excess": 0.3471
+      "corr_temp_fwd_return": -0.1395,
+      "corr_temp_fwd_excess": -0.2259,
+      "corr_delta_temp_fwd_excess": 0.0073,
+      "avg_fwd_return": -0.0143,
+      "avg_fwd_excess": -0.01,
+      "win_rate_excess": 0.4504
     },
     {
       "window": "1Y",
@@ -524,16 +524,16 @@
     {
       "window": "1Y",
       "horizon": "20D",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "sample_size": 232,
       "start_date": "2025-11-21",
       "end_date": "2026-11-09",
-      "corr_temp_fwd_return": 0.0431,
-      "corr_temp_fwd_excess": 0.0583,
-      "corr_delta_temp_fwd_excess": -0.0082,
-      "avg_fwd_return": -0.0224,
-      "avg_fwd_excess": -0.0126,
+      "corr_temp_fwd_return": -0.2696,
+      "corr_temp_fwd_excess": -0.3744,
+      "corr_delta_temp_fwd_excess": 0.0034,
+      "avg_fwd_return": -0.0278,
+      "avg_fwd_excess": -0.0181,
       "win_rate_excess": 0.3966
     },
     {
@@ -599,17 +599,17 @@
     {
       "window": "1Y",
       "horizon": "5D",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "sample_size": 247,
       "start_date": "2025-11-21",
       "end_date": "2026-11-30",
-      "corr_temp_fwd_return": 0.1261,
-      "corr_temp_fwd_excess": 0.0897,
-      "corr_delta_temp_fwd_excess": 0.0088,
-      "avg_fwd_return": -0.005,
-      "avg_fwd_excess": -0.0033,
-      "win_rate_excess": 0.4291
+      "corr_temp_fwd_return": -0.0565,
+      "corr_temp_fwd_excess": -0.1375,
+      "corr_delta_temp_fwd_excess": 0.0229,
+      "avg_fwd_return": -0.0067,
+      "avg_fwd_excess": -0.0049,
+      "win_rate_excess": 0.4453
     },
     {
       "window": "1Y",
@@ -674,17 +674,17 @@
     {
       "window": "2Y",
       "horizon": "10D",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "sample_size": 494,
       "start_date": "2024-11-08",
       "end_date": "2026-11-23",
-      "corr_temp_fwd_return": 0.0023,
-      "corr_temp_fwd_excess": 0.0074,
-      "corr_delta_temp_fwd_excess": 0.0512,
-      "avg_fwd_return": -0.0045,
-      "avg_fwd_excess": -0.0048,
-      "win_rate_excess": 0.4453
+      "corr_temp_fwd_return": -0.0896,
+      "corr_temp_fwd_excess": -0.1249,
+      "corr_delta_temp_fwd_excess": 0.0143,
+      "avg_fwd_return": -0.0015,
+      "avg_fwd_excess": -0.0018,
+      "win_rate_excess": 0.4919
     },
     {
       "window": "2Y",
@@ -749,17 +749,17 @@
     {
       "window": "2Y",
       "horizon": "20D",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "sample_size": 484,
       "start_date": "2024-11-08",
       "end_date": "2026-11-09",
-      "corr_temp_fwd_return": -0.0898,
-      "corr_temp_fwd_excess": -0.0232,
-      "corr_delta_temp_fwd_excess": 0.0149,
-      "avg_fwd_return": -0.0085,
-      "avg_fwd_excess": -0.0098,
-      "win_rate_excess": 0.4483
+      "corr_temp_fwd_return": -0.207,
+      "corr_temp_fwd_excess": -0.2383,
+      "corr_delta_temp_fwd_excess": 0.0213,
+      "avg_fwd_return": -0.0008,
+      "avg_fwd_excess": -0.0021,
+      "win_rate_excess": 0.5083
     },
     {
       "window": "2Y",
@@ -824,17 +824,17 @@
     {
       "window": "2Y",
       "horizon": "5D",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "sample_size": 499,
       "start_date": "2024-11-08",
       "end_date": "2026-11-30",
-      "corr_temp_fwd_return": 0.064,
-      "corr_temp_fwd_excess": 0.0467,
-      "corr_delta_temp_fwd_excess": 0.0613,
-      "avg_fwd_return": -0.0022,
-      "avg_fwd_excess": -0.0024,
-      "win_rate_excess": 0.479
+      "corr_temp_fwd_return": -0.0467,
+      "corr_temp_fwd_excess": -0.0987,
+      "corr_delta_temp_fwd_excess": 0.0098,
+      "avg_fwd_return": -0.0009,
+      "avg_fwd_excess": -0.001,
+      "win_rate_excess": 0.485
     },
     {
       "window": "2Y",
@@ -999,37 +999,37 @@
     },
     {
       "window": "1Y",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "metric": "fwd_excess_20d",
       "buckets": [
         {
           "bucket": "低温",
           "range": "0-40",
           "sample_size": 54,
-          "avg_excess": -0.007,
-          "win_rate": 0.3519
+          "avg_excess": 0.0163,
+          "win_rate": 0.7778
         },
         {
           "bucket": "正常",
           "range": "40-60",
           "sample_size": 101,
-          "avg_excess": -0.0231,
-          "win_rate": 0.3861
+          "avg_excess": -0.0206,
+          "win_rate": 0.297
         },
         {
           "bucket": "警戒",
           "range": "60-75",
           "sample_size": 66,
-          "avg_excess": -0.0073,
-          "win_rate": 0.4091
+          "avg_excess": -0.0444,
+          "win_rate": 0.2121
         },
         {
           "bucket": "高风险",
           "range": "75-90",
           "sample_size": 11,
-          "avg_excess": 0.0245,
-          "win_rate": 0.6364
+          "avg_excess": -0.0055,
+          "win_rate": 0.5455
         },
         {
           "bucket": "恐慌",
@@ -1214,37 +1214,37 @@
     },
     {
       "window": "2Y",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "metric": "fwd_excess_20d",
       "buckets": [
         {
           "bucket": "低温",
           "range": "0-40",
           "sample_size": 138,
-          "avg_excess": -0.0033,
-          "win_rate": 0.442
+          "avg_excess": 0.012,
+          "win_rate": 0.6812
         },
         {
           "bucket": "正常",
           "range": "40-60",
           "sample_size": 228,
-          "avg_excess": -0.0162,
-          "win_rate": 0.4474
+          "avg_excess": 0.0028,
+          "win_rate": 0.4956
         },
         {
           "bucket": "警戒",
           "range": "60-75",
           "sample_size": 106,
-          "avg_excess": -0.0085,
-          "win_rate": 0.434
+          "avg_excess": -0.0311,
+          "win_rate": 0.3019
         },
         {
           "bucket": "高风险",
           "range": "75-90",
           "sample_size": 12,
-          "avg_excess": 0.0228,
-          "win_rate": 0.6667
+          "avg_excess": -0.0019,
+          "win_rate": 0.5833
         },
         {
           "bucket": "恐慌",
@@ -1572,93 +1572,93 @@
     },
     {
       "window": "1Y",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "signal": "high_temp",
       "horizon": "5D",
       "sample_size": 12,
-      "avg_fwd_excess": 0.0148,
-      "win_rate": 0.75
+      "avg_fwd_excess": 0.0143,
+      "win_rate": 0.6667
     },
     {
       "window": "1Y",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "signal": "high_temp_falling_5d",
       "horizon": "5D",
       "sample_size": 1,
-      "avg_fwd_excess": -0.0082,
+      "avg_fwd_excess": -0.0451,
       "win_rate": 0.0
     },
     {
       "window": "1Y",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "signal": "risk_pullback_after_high",
       "horizon": "5D",
       "sample_size": 71,
-      "avg_fwd_excess": 0.005,
-      "win_rate": 0.5775
+      "avg_fwd_excess": -0.0058,
+      "win_rate": 0.4225
     },
     {
       "window": "1Y",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "signal": "high_temp",
       "horizon": "10D",
       "sample_size": 11,
-      "avg_fwd_excess": 0.0315,
-      "win_rate": 0.9091
+      "avg_fwd_excess": 0.0167,
+      "win_rate": 0.8182
     },
     {
       "window": "1Y",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "signal": "high_temp_falling_5d",
       "horizon": "10D",
       "sample_size": 1,
-      "avg_fwd_excess": -0.0765,
+      "avg_fwd_excess": -0.1087,
       "win_rate": 0.0
     },
     {
       "window": "1Y",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "signal": "risk_pullback_after_high",
       "horizon": "10D",
       "sample_size": 67,
-      "avg_fwd_excess": 0.0056,
-      "win_rate": 0.4776
+      "avg_fwd_excess": -0.0118,
+      "win_rate": 0.4179
     },
     {
       "window": "1Y",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "signal": "high_temp",
       "horizon": "20D",
       "sample_size": 11,
-      "avg_fwd_excess": 0.0245,
-      "win_rate": 0.6364
+      "avg_fwd_excess": -0.0055,
+      "win_rate": 0.5455
     },
     {
       "window": "1Y",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "signal": "high_temp_falling_5d",
       "horizon": "20D",
       "sample_size": 1,
-      "avg_fwd_excess": -0.0537,
+      "avg_fwd_excess": -0.123,
       "win_rate": 0.0
     },
     {
       "window": "1Y",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "signal": "risk_pullback_after_high",
       "horizon": "20D",
       "sample_size": 57,
-      "avg_fwd_excess": 0.0023,
-      "win_rate": 0.5088
+      "avg_fwd_excess": -0.0231,
+      "win_rate": 0.3158
     },
     {
       "window": "1Y",
@@ -2022,93 +2022,93 @@
     },
     {
       "window": "2Y",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "signal": "high_temp",
       "horizon": "5D",
       "sample_size": 13,
-      "avg_fwd_excess": 0.0183,
-      "win_rate": 0.7692
+      "avg_fwd_excess": 0.0137,
+      "win_rate": 0.6923
     },
     {
       "window": "2Y",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "signal": "high_temp_falling_5d",
       "horizon": "5D",
       "sample_size": 1,
-      "avg_fwd_excess": -0.0082,
+      "avg_fwd_excess": -0.0451,
       "win_rate": 0.0
     },
     {
       "window": "2Y",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "signal": "risk_pullback_after_high",
       "horizon": "5D",
       "sample_size": 105,
-      "avg_fwd_excess": 0.0022,
-      "win_rate": 0.5143
+      "avg_fwd_excess": -0.002,
+      "win_rate": 0.4762
     },
     {
       "window": "2Y",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "signal": "high_temp",
       "horizon": "10D",
       "sample_size": 12,
-      "avg_fwd_excess": 0.0328,
-      "win_rate": 0.9167
+      "avg_fwd_excess": 0.0159,
+      "win_rate": 0.8333
     },
     {
       "window": "2Y",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "signal": "high_temp_falling_5d",
       "horizon": "10D",
       "sample_size": 1,
-      "avg_fwd_excess": -0.0765,
+      "avg_fwd_excess": -0.1087,
       "win_rate": 0.0
     },
     {
       "window": "2Y",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "signal": "risk_pullback_after_high",
       "horizon": "10D",
       "sample_size": 101,
-      "avg_fwd_excess": 0.0027,
-      "win_rate": 0.4554
+      "avg_fwd_excess": -0.0044,
+      "win_rate": 0.505
     },
     {
       "window": "2Y",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "signal": "high_temp",
       "horizon": "20D",
       "sample_size": 12,
-      "avg_fwd_excess": 0.0228,
-      "win_rate": 0.6667
+      "avg_fwd_excess": -0.0019,
+      "win_rate": 0.5833
     },
     {
       "window": "2Y",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "signal": "high_temp_falling_5d",
       "horizon": "20D",
       "sample_size": 1,
-      "avg_fwd_excess": -0.0537,
+      "avg_fwd_excess": -0.123,
       "win_rate": 0.0
     },
     {
       "window": "2Y",
-      "symbol": "801210",
-      "name": "社会服务",
+      "symbol": "801730",
+      "name": "电力设备",
       "signal": "risk_pullback_after_high",
       "horizon": "20D",
       "sample_size": 91,
-      "avg_fwd_excess": -0.0011,
-      "win_rate": 0.4396
+      "avg_fwd_excess": -0.0141,
+      "win_rate": 0.3956
     },
     {
       "window": "2Y",
