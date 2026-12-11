@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "revision": "9a83eb044e27e303eb67e8823f16798c0ac38d4a478974b1092d75d59abfeb72",
-  "built_at": "2026-12-10T08:57:20+08:00",
+  "revision": "252e367e1e5bfc2df5ae04f4e2bcd71828a5e87e9ca98a5c10e7acfe5348409c",
+  "built_at": "2026-12-11T08:05:47+08:00",
   "strategy_as_of": "2026-12-09",
   "marks_as_of": "2026-12-09",
   "marks_quality": "OK",
@@ -42073,126 +42073,11 @@
     "schema_version": 2,
     "strategy_id": "FLEX_AGGRESSIVE",
     "mode": "aggressive",
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "marks_as_of": "2026-12-09",
-    "status": "ACTION",
-    "headline_cn": "2026-12-10 有 1 项处于执行窗口的策略动作",
-    "items": [
-      {
-        "event_type": "EXIT",
-        "close_code": "DEFAULT_NO_STAGE",
-        "reason_cn": "卫星已持有 5 日 ≥ 默认 5 日，且当日无 high/observe 阶段，按默认路径平仓",
-        "days_held": 5,
-        "id": "satellite:2026-12-02:2026-12-03:2026-12-09:DEFAULT_NO_STAGE",
-        "sleeve": "satellite",
-        "trigger_date": "2026-12-09",
-        "signal_date": "2026-12-09",
-        "execution_date": "2026-12-10",
-        "execution_status": "PENDING",
-        "execution_bar_complete": false,
-        "position": {
-          "status": "open",
-          "entry_signal_date": "2026-12-02",
-          "entry_date": "2026-12-03",
-          "exit_due_date": "2026-12-14",
-          "days_held": 5,
-          "days_remaining": 3,
-          "stage_id": "HIGH_COOLING",
-          "names": [
-            "煤炭",
-            "有色金属",
-            "基础化工",
-            "电力设备",
-            "石油石化",
-            "轻工制造"
-          ],
-          "weights": {
-            "煤炭": 0.3123,
-            "有色金属": 0.3049,
-            "基础化工": 0.1551,
-            "电力设备": 0.1109,
-            "石油石化": 0.0612,
-            "轻工制造": 0.0556
-          },
-          "etf_code": null,
-          "execution_mode": "T_PLUS_1_OPEN",
-          "entry_price_type": "open",
-          "planned_hold_days": null
-        },
-        "reentry_policy": "NO_SIGNAL_ON_EXIT_SESSION_NEXT_SESSION_SIGNAL",
-        "event_id": "satellite:2026-12-02:2026-12-03:2026-12-09:DEFAULT_NO_STAGE",
-        "signal_id": "2026-12-02",
-        "requires_open_marks": true,
-        "members": [
-          {
-            "name": "煤炭",
-            "etf_code": "515220",
-            "weight_in_sleeve": 0.3123
-          },
-          {
-            "name": "有色金属",
-            "etf_code": "512400",
-            "weight_in_sleeve": 0.3049
-          },
-          {
-            "name": "基础化工",
-            "etf_code": "516020",
-            "weight_in_sleeve": 0.1551
-          },
-          {
-            "name": "电力设备",
-            "etf_code": "516850",
-            "weight_in_sleeve": 0.1109
-          },
-          {
-            "name": "石油石化",
-            "etf_code": "159697",
-            "weight_in_sleeve": 0.0612
-          },
-          {
-            "name": "轻工制造",
-            "etf_code": "512430",
-            "weight_in_sleeve": 0.0556
-          }
-        ],
-        "action_cn": "策略离场",
-        "title_cn": "策略离场",
-        "execution_mode": "T_PLUS_1_OPEN",
-        "execution_window_cn": "下一交易日开盘整篮平仓",
-        "instruments": [
-          {
-            "name": "煤炭",
-            "etf_code": "515220",
-            "weight_in_sleeve": 0.3123
-          },
-          {
-            "name": "有色金属",
-            "etf_code": "512400",
-            "weight_in_sleeve": 0.3049
-          },
-          {
-            "name": "基础化工",
-            "etf_code": "516020",
-            "weight_in_sleeve": 0.1551
-          },
-          {
-            "name": "电力设备",
-            "etf_code": "516850",
-            "weight_in_sleeve": 0.1109
-          },
-          {
-            "name": "石油石化",
-            "etf_code": "159697",
-            "weight_in_sleeve": 0.0612
-          },
-          {
-            "name": "轻工制造",
-            "etf_code": "512430",
-            "weight_in_sleeve": 0.0556
-          }
-        ]
-      }
-    ],
+    "status": "OFFICIAL_PENDING",
+    "headline_cn": "2026-12-11 正式 Flex 策略待生成",
+    "items": [],
     "execution_events": [
       {
         "event_type": "EXIT",
@@ -43514,7 +43399,7 @@
       "label_cn": "信号交易日至执行交易日收盘"
     },
     "data_quality": {
-      "report_as_of": "2026-12-10",
+      "report_as_of": "2026-12-11",
       "strategy_as_of": "2026-12-09",
       "strategy_publication_status": "OFFICIAL_PENDING",
       "official_strategy_pending": true,
