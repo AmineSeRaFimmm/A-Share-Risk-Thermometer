@@ -1,10 +1,10 @@
 {
-  "build_time": "2026-12-11T11:01:23+08:00",
-  "etf_marks_as_of": "2026-12-10",
-  "etf_marks_quality": "WARN_INCOMPLETE_AS_OF",
-  "etf_marks_revision": "2026-12-10|WARN_INCOMPLETE_AS_OF",
-  "flex_snapshot_revision": "f0874337352ee1475947650453f3cec5da9d108ae8d688348c63f08e75c6b00f",
+  "build_time": "2026-12-11T11:31:01+08:00",
+  "etf_marks_as_of": "2026-12-11",
+  "etf_marks_quality": "OK",
+  "etf_marks_revision": "2026-12-11|OK",
+  "flex_snapshot_revision": "503a8dfc0bdb28f93feef95b4cc585deeecab854b36933ea828373cd1bf87015",
   "flex_snapshot_strategy_as_of": "2026-12-11",
-  "flex_snapshot_marks_as_of": "2026-12-10",
+  "flex_snapshot_marks_as_of": "2026-12-11",
   "revision_reason": "SITE_BUILD"
 }
