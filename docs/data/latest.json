@@ -1,18 +1,18 @@
 {
   "trade_date": "2026-12-11",
-  "update_time": "2026-12-12T09:36:02+08:00",
-  "risk_temperature": 54.4,
+  "update_time": "2026-12-12T10:49:31+08:00",
+  "risk_temperature": 52.6,
   "regime": "CAUTION",
   "regime_cn": "警戒",
   "quality": "WARN_QVIX_MISSING",
   "model_confidence": {
-    "score": 86.5,
+    "score": 88.0,
     "coverage_score": 88.0,
-    "data_quality_score": 98.3,
+    "data_quality_score": 100.0,
     "grade": "MEDIUM",
     "missing_components": "QVIX"
   },
-  "model_confidence_label": "86.5 / 中",
+  "model_confidence_label": "88.0 / 中",
   "temperature_mode": "OFFICIAL_CLOSE",
   "temperature_mode_cn": "收盘正式",
   "is_final": true,
@@ -23,19 +23,19 @@
     "qvix_confirmation": 50.0,
     "realized_vol": 75.9921,
     "drawdown_pressure": 94.5207,
-    "breadth_pressure": 44.1329,
+    "breadth_pressure": 26.7688,
     "turnover_stress": 32.0963
   },
   "market": {
     "hs300_close": 3989.751,
     "hs300_ret_1d": null,
     "hs300_drawdown_60d": -0.1221,
-    "advancing_ratio": 0.523,
-    "decline_ratio": 0.4462,
-    "big_down_ratio": 0.0427,
-    "limit_down_ratio": 0.0043,
-    "breadth_pressure": 44.1329,
-    "breadth_source": "PARSE_EM_ZDFENBU",
+    "advancing_ratio": 0.5237,
+    "decline_ratio": 0.444,
+    "big_down_ratio": 0.0021,
+    "limit_down_ratio": 0.0021,
+    "breadth_pressure": 26.7688,
+    "breadth_source": "PARSE_SOHU_ZDT",
     "breadth_secondary_source": null,
     "breadth_source_agreement": null,
     "breadth_source_score_delta": null,
@@ -63,7 +63,7 @@
   "official_close": {
     "trade_date": "2026-12-11",
     "update_time": "2026-12-11T15:00:00+08:00",
-    "risk_temperature": 54.4,
+    "risk_temperature": 52.6,
     "regime": "CAUTION",
     "regime_cn": "警戒",
     "quality": "WARN_QVIX_MISSING",
@@ -77,13 +77,13 @@
       "qvix_confirmation": 50.0,
       "realized_vol": 75.9921,
       "drawdown_pressure": 94.5207,
-      "breadth_pressure": 44.1329,
+      "breadth_pressure": 26.7688,
       "turnover_stress": 32.0963
     },
     "market": {
       "hs300_drawdown_60d": -0.1221,
-      "breadth_pressure": 44.1329,
-      "breadth_source": "PARSE_EM_ZDFENBU",
+      "breadth_pressure": 26.7688,
+      "breadth_source": "PARSE_SOHU_ZDT",
       "breadth_mode": "STOCK_A",
       "breadth_quality": "OK"
     },
@@ -98,21 +98,21 @@
     "qvix_secondary_close": null,
     "qvix_source_agreement": null,
     "model_confidence": {
-      "score": 86.5,
+      "score": 88.0,
       "coverage_score": 88.0,
-      "data_quality_score": 98.3,
+      "data_quality_score": 100.0,
       "grade": "MEDIUM",
       "missing_components": "QVIX"
     }
   },
   "nowcast": {
     "active": false,
-    "official_risk_temperature": 54.4,
+    "official_risk_temperature": 52.6,
     "reason_cn": "已有正式收盘，优先官方 AVIX"
   },
   "interpretation": {
-    "headline": "市场风险温度 54.4，处于警戒",
-    "summary": "回撤压力、实现波动率、QVIX确认是当前风险温度的主要驱动；多因子合成后给出 54.4/100。",
+    "headline": "市场风险温度 52.6，处于警戒",
+    "summary": "回撤压力、实现波动率、QVIX确认是当前风险温度的主要驱动；多因子合成后给出 52.6/100。",
     "posture": "降低追高倾向",
     "do_not_interpret_as": "这不是买卖建议，也不是官方波动率指数。"
   }

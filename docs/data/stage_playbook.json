@@ -46,16 +46,16 @@
   },
   "market_state": {
     "trade_date": "2026-12-11",
-    "rt": 54.4,
+    "rt": 52.6,
     "prev_rt": 53.2,
-    "rt_d1": 1.1999999999999957,
-    "rt_d5": -11.199999999999996,
+    "rt_d1": -0.6000000000000014,
+    "rt_d5": -12.999999999999993,
     "rt_rollmax_10": 67.5,
     "hs300_dd60": -0.1220874147447468,
     "regime": "CAUTION",
     "regime_cn": "警戒",
     "quality": "WARN_QVIX_MISSING",
-    "model_confidence": 86.5
+    "model_confidence": 88.0
   },
   "active_stage_ids": [
     "FALLING_HARD"
@@ -2832,11 +2832,11 @@
       }
     },
     "market_state": {
-      "rt": 54.4,
-      "rt_d1": 1.1999999999999957,
-      "rt_d5": -11.199999999999996,
+      "rt": 52.6,
+      "rt_d1": -0.6000000000000014,
+      "rt_d5": -12.999999999999993,
       "hs300_dd60": -0.1220874147447468,
-      "model_confidence": 86.5,
+      "model_confidence": 88.0,
       "regime_cn": "警戒"
     },
     "active_stages": [
