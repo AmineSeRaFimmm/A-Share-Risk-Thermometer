@@ -22,14 +22,14 @@
     "reason_cn": "盘中 nowcast 未激活；正式收盘优先官方 AVIX"
   },
   "model_confidence": {
-    "score": 88.0,
+    "score": 86.5,
     "coverage_score": 88.0,
-    "data_quality_score": 100.0,
+    "data_quality_score": 98.3,
     "grade": "MEDIUM",
     "missing_components": "QVIX"
   },
   "warnings": [
     "WARN_QVIX_MISSING"
   ],
-  "last_successful_update": "2026-12-12T10:49:31+08:00"
+  "last_successful_update": "2026-12-12T11:21:54+08:00"
 }

@@ -200,19 +200,19 @@
     {
       "sampled_at": "2026-12-11T15:00:00+08:00",
       "time": "15:00",
-      "risk_temperature": 52.6,
+      "risk_temperature": 53.5,
       "temperature_mode": "OFFICIAL_CLOSE",
       "temperature_mode_cn": "收盘正式",
       "is_final": true,
       "quality": "WARN_QVIX_MISSING",
-      "model_confidence": 88.0,
+      "model_confidence": 86.5,
       "model_coverage_score": 88.0,
-      "model_data_quality_score": 100.0,
+      "model_data_quality_score": 98.3,
       "model_missing_components": "QVIX",
       "hs300_drawdown_60d": -0.1221,
       "breadth_mode": "STOCK_A",
       "breadth_quality": "OK",
-      "breadth_source": "PARSE_SOHU_ZDT",
+      "breadth_source": "PARSE_EM_A_SPOT",
       "breadth_observed": true,
       "plot_eligible": true,
       "core_tail_status": "FINAL",
@@ -372,11 +372,11 @@
         "intraday_mode"
       ],
       "values": {
-        "risk_temperature": 52.6,
+        "risk_temperature": 53.5,
         "hs300_drawdown_60d": -0.1221,
-        "model_confidence": 88.0,
+        "model_confidence": 86.5,
         "model_coverage_score": 88.0,
-        "model_data_quality_score": 100.0,
+        "model_data_quality_score": 98.3,
         "model_missing_components": "QVIX",
         "disallowed_missing_components": "QVIX",
         "breadth_mode": "STOCK_A",
@@ -384,11 +384,11 @@
         "temperature_mode": "OFFICIAL_CLOSE"
       },
       "model_coverage_score": 88.0,
-      "model_data_quality_score": 100.0,
+      "model_data_quality_score": 98.3,
       "model_missing_components": "QVIX",
       "breadth_mode": "STOCK_A",
       "breadth_quality": "OK",
-      "breadth_source": "PARSE_SOHU_ZDT"
+      "breadth_source": "PARSE_EM_A_SPOT"
     },
     "policy": {
       "id": "CORE_STRICT_TAIL_V2",
