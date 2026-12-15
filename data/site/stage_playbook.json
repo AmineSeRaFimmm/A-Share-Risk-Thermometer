@@ -48,12 +48,12 @@
   },
   "market_state": {
     "trade_date": "2026-12-15",
-    "rt": 51.9,
+    "rt": 47.5,
     "prev_rt": 50.6,
-    "rt_d1": 1.2999999999999972,
-    "rt_d5": -5.399999999999999,
+    "rt_d1": -3.1000000000000014,
+    "rt_d5": -9.799999999999997,
     "rt_rollmax_10": 67.5,
-    "hs300_dd60": -0.12145831481313585,
+    "hs300_dd60": -0.12174084867539137,
     "regime": "CAUTION",
     "regime_cn": "警戒",
     "quality": "WARN_QVIX_MISSING|WARN_ROLLOVER_SINGLE_TERM_30D|NOWCAST_BRIDGE",
@@ -2795,10 +2795,10 @@
       }
     },
     "market_state": {
-      "rt": 51.9,
-      "rt_d1": 1.2999999999999972,
-      "rt_d5": -5.399999999999999,
-      "hs300_dd60": -0.12145831481313585,
+      "rt": 47.5,
+      "rt_d1": -3.1000000000000014,
+      "rt_d5": -9.799999999999997,
+      "hs300_dd60": -0.12174084867539137,
       "model_confidence": 83.0,
       "regime_cn": "警戒"
     },
@@ -4193,9 +4193,9 @@
         "transaction_cost_bps_one_way": 1.0,
         "return_formula": "sum(weight * close / entry_open) / (1 + entry_cost_rate) - 1",
         "status": "CLEAR",
-        "checked_through": "2026-12-14",
-        "latest_return": 0.010514906377818933,
-        "days_held": 1,
+        "checked_through": "2026-12-15",
+        "latest_return": 0.012950438174773371,
+        "days_held": 2,
         "reason_cn": "截至共同 EOD 尚未触发卫星止盈止损"
       }
     },

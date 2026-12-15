@@ -1,12 +1,12 @@
 {
   "status": "ok",
   "trade_date": "2026-12-15",
-  "sample_count": 7,
-  "eligible_count": 6,
+  "sample_count": 8,
+  "eligible_count": 7,
   "excluded_count": 1,
   "has_final": false,
   "first_sample_at": "2026-12-15T09:24:18+08:00",
-  "last_sample_at": "2026-12-15T15:05:54+08:00",
+  "last_sample_at": "2026-12-15T15:45:57+08:00",
   "rows": [
     {
       "sampled_at": "2026-12-15T09:24:18+08:00",
@@ -203,6 +203,41 @@
       "core_tail_degraded": false,
       "core_tail_actionable_at_sample": false,
       "core_tail_uncertainty": null
+    },
+    {
+      "sampled_at": "2026-12-15T15:45:57+08:00",
+      "time": "15:45",
+      "risk_temperature": 47.5,
+      "temperature_mode": "NOWCAST",
+      "temperature_mode_cn": "盘中估算",
+      "is_final": false,
+      "quality": "OK_NOWCAST|WARN_NOT_BRACKET_30D|WARN_QVIX_MISSING|WARN_ROLLOVER_SINGLE_TERM_30D",
+      "model_confidence": 83.0,
+      "model_coverage_score": 88.0,
+      "model_data_quality_score": 94.3,
+      "model_missing_components": "QVIX",
+      "hs300_drawdown_60d": -0.1202,
+      "breadth_mode": "STOCK_A",
+      "breadth_quality": "OK",
+      "breadth_source": "PARSE_SOHU_ZDT",
+      "breadth_observed": true,
+      "plot_eligible": true,
+      "core_tail_status": "INACTIVE",
+      "core_tail_status_cn": "缺失数据取极端范围后仍不满足买入条件",
+      "core_tail_sample_state": "DEGRADED_FAIL",
+      "core_tail_sample_state_cn": "缺失数据下仍稳健不通过",
+      "core_tail_consecutive_samples": 0,
+      "core_tail_stable": false,
+      "core_tail_degraded": false,
+      "core_tail_actionable_at_sample": false,
+      "core_tail_uncertainty": {
+        "groups": [
+          "QVIX"
+        ],
+        "weight": 0.12,
+        "risk_temperature_lower": 41.5,
+        "risk_temperature_upper": 53.5
+      }
     }
   ],
   "available_dates": [
@@ -299,76 +334,83 @@
     "2026-12-15"
   ],
   "core_tail_signal": {
-    "status": "DATA_WAIT",
-    "status_cn": "本次数据无法量化，已跳过（数据质量不足/非盘中估算）",
+    "status": "INACTIVE",
+    "status_cn": "缺失数据取极端范围后仍不满足买入条件",
     "trade_date": "2026-12-15",
     "candidate": false,
     "stable": false,
     "actionable": false,
     "consecutive_samples": 0,
     "stability_span_minutes": 0,
-    "invalid_samples_skipped": 7,
+    "invalid_samples_skipped": 0,
     "degraded_samples_in_streak": 0,
     "degraded": false,
     "degraded_uncertainty": null,
-    "latest_sample_state": "INVALID",
-    "latest_sample_state_cn": "数据结构无效",
-    "last_sample_at": "2026-12-15T15:05:54+08:00",
-    "valid_until": "2026-12-15T15:20:54+08:00",
+    "latest_sample_state": "DEGRADED_FAIL",
+    "latest_sample_state_cn": "缺失数据下仍稳健不通过",
+    "last_sample_at": "2026-12-15T15:45:57+08:00",
+    "valid_until": "2026-12-15T16:00:57+08:00",
     "conditions": {
-      "state": "INVALID",
+      "state": "DEGRADED_FAIL",
       "eligible": false,
-      "definitive_fail": false,
-      "skip_without_reset": true,
-      "degraded": false,
-      "decision_basis": "UNBOUNDED_INVALID",
-      "uncertainty": null,
+      "definitive_fail": true,
+      "skip_without_reset": false,
+      "degraded": true,
+      "decision_basis": "BOUNDED_DEGRADATION",
+      "uncertainty": {
+        "groups": [
+          "QVIX"
+        ],
+        "weight": 0.12,
+        "risk_temperature_lower": 41.5,
+        "risk_temperature_upper": 53.5
+      },
       "data_valid": false,
       "conditions_pass": false,
       "checks": {
         "risk_temperature": false,
         "hs300_drawdown_60d": true,
         "confidence_present": true,
-        "coverage": true,
-        "data_quality": false,
-        "allowed_degradations": true,
+        "coverage": false,
+        "data_quality": true,
+        "allowed_degradations": false,
         "stock_breadth": true,
-        "intraday_mode": false
+        "intraday_mode": true
       },
       "quality_checks": {
         "confidence_present": true,
-        "coverage": true,
-        "data_quality": false,
-        "allowed_degradations": true,
+        "coverage": false,
+        "data_quality": true,
+        "allowed_degradations": false,
         "stock_breadth": true,
-        "intraday_mode": false
+        "intraday_mode": true
       },
       "strategy_checks": {
         "risk_temperature": false,
         "hs300_drawdown_60d": true
       },
       "invalid_reasons": [
-        "data_quality",
-        "intraday_mode"
+        "coverage",
+        "allowed_degradations"
       ],
       "values": {
-        "risk_temperature": 51.9,
-        "hs300_drawdown_60d": -0.1217,
-        "model_confidence": 77.8,
-        "model_coverage_score": 100.0,
-        "model_data_quality_score": 77.8,
-        "model_missing_components": "QVIX_PROXY",
-        "disallowed_missing_components": "",
+        "risk_temperature": 47.5,
+        "hs300_drawdown_60d": -0.1202,
+        "model_confidence": 83.0,
+        "model_coverage_score": 88.0,
+        "model_data_quality_score": 94.3,
+        "model_missing_components": "QVIX",
+        "disallowed_missing_components": "QVIX",
         "breadth_mode": "STOCK_A",
         "breadth_quality": "OK",
-        "temperature_mode": "CLOSE_PENDING"
+        "temperature_mode": "NOWCAST"
       },
-      "model_coverage_score": 100.0,
-      "model_data_quality_score": 77.8,
-      "model_missing_components": "QVIX_PROXY",
+      "model_coverage_score": 88.0,
+      "model_data_quality_score": 94.3,
+      "model_missing_components": "QVIX",
       "breadth_mode": "STOCK_A",
       "breadth_quality": "OK",
-      "breadth_source": "PARSE_EM_ZDFENBU"
+      "breadth_source": "PARSE_SOHU_ZDT"
     },
     "policy": {
       "id": "CORE_STRICT_TAIL_V2",
