@@ -1,21 +1,5 @@
 [
   {
-    "date": "2023-03-28",
-    "risk_temperature": 23.4,
-    "regime": "NORMAL",
-    "avix_clean": 15.6392,
-    "qvix": 16.73,
-    "qvix_source": "OPTBBS_PARSE_300INDEX_QVIX",
-    "qvix_quality": "OK",
-    "qvix_is_proxy": false,
-    "qvix_replica": 15.7012,
-    "qvix_replica_quality": "OK_REPLICA_ROLLING_MEDIAN_BASIS",
-    "hs300_close": 3999.515,
-    "drawdown_pressure": 35.5056,
-    "breadth_pressure": 50.0,
-    "model_confidence": 100.0
-  },
-  {
     "date": "2023-03-29",
     "risk_temperature": 26.2,
     "regime": "NORMAL",
@@ -14398,5 +14382,21 @@
     "drawdown_pressure": 94.5207,
     "breadth_pressure": 35.3257,
     "model_confidence": 86.5
+  },
+  {
+    "date": "2026-12-14",
+    "risk_temperature": 50.6,
+    "regime": "CAUTION",
+    "avix_clean": 18.6531,
+    "qvix": null,
+    "qvix_source": null,
+    "qvix_quality": "WARN_QVIX_MISSING",
+    "qvix_is_proxy": false,
+    "qvix_replica": 18.6378,
+    "qvix_replica_quality": "OK_REPLICA_ROLLING_MEDIAN_BASIS",
+    "hs300_close": 3998.255,
+    "drawdown_pressure": 94.256,
+    "breadth_pressure": 20.4138,
+    "model_confidence": 83.0
   }
 ]

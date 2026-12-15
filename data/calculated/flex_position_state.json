@@ -1,26 +1,7 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-15",
   "mode": "aggressive",
   "core": {
-    "status": "open",
-    "entry_signal_date": "2026-12-04",
-    "entry_date": "2026-12-07",
-    "exit_due_date": "2026-12-11",
-    "days_held": 5,
-    "days_remaining": 0,
-    "stage_id": "CSI300_CORE_BUY",
-    "names": [
-      "沪深300"
-    ],
-    "weights": {
-      "沪深300": 1.0
-    },
-    "etf_code": "510300",
-    "execution_mode": "T_PLUS_1_OPEN",
-    "entry_price_type": "open",
-    "planned_hold_days": 5
-  },
-  "satellite": {
     "status": "flat",
     "entry_signal_date": null,
     "entry_date": null,
@@ -30,6 +11,31 @@
     "stage_id": null,
     "names": [],
     "weights": {},
+    "etf_code": null,
+    "execution_mode": "T_PLUS_1_OPEN",
+    "entry_price_type": "open",
+    "planned_hold_days": null
+  },
+  "satellite": {
+    "status": "open",
+    "entry_signal_date": "2026-12-11",
+    "entry_date": "2026-12-14",
+    "exit_due_date": "2026-12-23",
+    "days_held": 2,
+    "days_remaining": 6,
+    "stage_id": "FALLING_HARD",
+    "names": [
+      "有色金属",
+      "煤炭",
+      "基础化工",
+      "电力设备"
+    ],
+    "weights": {
+      "有色金属": 0.3741,
+      "煤炭": 0.2996,
+      "基础化工": 0.1902,
+      "电力设备": 0.136
+    },
     "etf_code": null,
     "execution_mode": "T_PLUS_1_OPEN",
     "entry_price_type": "open",
@@ -1295,8 +1301,8 @@
       "trigger_date": "2026-12-11",
       "signal_date": "2026-12-11",
       "execution_date": "2026-12-14",
-      "execution_status": "PENDING",
-      "execution_bar_complete": false,
+      "execution_status": "EXECUTED",
+      "execution_bar_complete": true,
       "position": {
         "status": "open",
         "entry_signal_date": "2026-12-04",
@@ -1326,64 +1332,49 @@
           "etf_code": "510300",
           "weight_in_sleeve": 1.0
         }
-      ]
+      ],
+      "execution_basis": "ETF_OPEN_CONFIRMED"
     }
   ],
   "cooldown_through": {
     "satellite": "2026-12-10",
-    "core": "2026-12-03"
+    "core": "2026-12-14"
   },
   "satellite_risk_check": {
-    "signal_id": "2026-12-02",
-    "entry_date": "2026-12-03",
+    "signal_id": "2026-12-11",
+    "entry_date": "2026-12-14",
     "members": [
-      {
-        "name": "煤炭",
-        "etf_code": "515220",
-        "etf_name": "煤炭ETF国泰",
-        "weight_in_sleeve": 0.3123,
-        "portfolio_weight": null,
-        "entry_open": 1.152
-      },
       {
         "name": "有色金属",
         "etf_code": "512400",
         "etf_name": "有色金属ETF南方",
-        "weight_in_sleeve": 0.3049,
+        "weight_in_sleeve": 0.3741374137413741,
         "portfolio_weight": null,
-        "entry_open": 1.335
+        "entry_open": 1.321
+      },
+      {
+        "name": "煤炭",
+        "etf_code": "515220",
+        "etf_name": "煤炭ETF国泰",
+        "weight_in_sleeve": 0.2996299629962996,
+        "portfolio_weight": null,
+        "entry_open": 1.172
       },
       {
         "name": "基础化工",
         "etf_code": "516020",
         "etf_name": "化工ETF华宝",
-        "weight_in_sleeve": 0.1551,
+        "weight_in_sleeve": 0.19021902190219023,
         "portfolio_weight": null,
-        "entry_open": 0.706
+        "entry_open": 0.697
       },
       {
         "name": "电力设备",
         "etf_code": "516850",
         "etf_name": "新能源ETF华夏",
-        "weight_in_sleeve": 0.1109,
+        "weight_in_sleeve": 0.13601360136013602,
         "portfolio_weight": null,
-        "entry_open": 0.693
-      },
-      {
-        "name": "石油石化",
-        "etf_code": "159697",
-        "etf_name": "石油ETF鹏华",
-        "weight_in_sleeve": 0.0612,
-        "portfolio_weight": null,
-        "entry_open": 1.226
-      },
-      {
-        "name": "轻工制造",
-        "etf_code": "512430",
-        "etf_name": "家居家电ETF华泰柏瑞",
-        "weight_in_sleeve": 0.0556,
-        "portfolio_weight": null,
-        "entry_open": 0.838
+        "entry_open": 0.673
       }
     ],
     "min_hold_days": 3,
@@ -1392,9 +1383,9 @@
     "transaction_cost_bps_one_way": 1.0,
     "return_formula": "sum(weight * close / entry_open) / (1 + entry_cost_rate) - 1",
     "status": "CLEAR",
-    "checked_through": "2026-12-09",
-    "latest_return": -0.003964925043279166,
-    "days_held": 5,
+    "checked_through": "2026-12-14",
+    "latest_return": 0.010514906377818933,
+    "days_held": 1,
     "reason_cn": "截至共同 EOD 尚未触发卫星止盈止损"
   }
 }

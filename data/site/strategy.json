@@ -1,16 +1,16 @@
 {
   "status": "ready",
   "latest": {
-    "trade_date": "2026-12-11",
+    "trade_date": "2026-12-14",
     "execution_trade_date": null,
     "execution_sse_open": null,
-    "avix": 18.6732,
-    "sse_open": 3616.703,
-    "sse_close": 3629.098,
-    "sse_ret1": -0.0065,
-    "sse_ret10": 0.0063,
-    "sse_ma5": 3631.4186,
-    "sse_ma10": 3643.5273,
+    "avix": 18.6531,
+    "sse_open": 3630.064,
+    "sse_close": 3632.585,
+    "sse_ret1": 0.001,
+    "sse_ret10": -0.0114,
+    "sse_ma5": 3637.8114,
+    "sse_ma10": 3639.3366,
     "s3_signal": false,
     "s4_signal": false,
     "s3_s4_signal": false,
@@ -23,7 +23,7 @@
     "s3_sell_reason": "",
     "s4_sell_reason": "",
     "s3_s4_sell_reason": "",
-    "signal_quality": "OK"
+    "signal_quality": "WARN_ROLLOVER_SINGLE_TERM_30D"
   },
   "recent_buy": [
     {

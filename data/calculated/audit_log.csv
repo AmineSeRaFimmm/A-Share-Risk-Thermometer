@@ -1,2 +1,2 @@
 trade_date,event,quality,time
-2026-12-11,update_daily_qvix_refresh,WARN_QVIX_MISSING,2026-12-12T11:21:23+08:00
+2026-12-14,bootstrap_history,WARN_QVIX_MISSING|WARN_ROLLOVER_SINGLE_TERM_30D,2026-12-15T11:41:44+08:00
