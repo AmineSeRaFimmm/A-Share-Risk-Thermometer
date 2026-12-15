@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "revision": "4086a4eeddef630480fe12afdbe0ea90473259ea67aaba8d1fd3682ba1cfe3d2",
-  "built_at": "2026-12-15T15:06:50+08:00",
+  "revision": "2666e4fa45decd8786e34569530a3058f7d68e68b4fada6bf4d34ee29e54a43d",
+  "built_at": "2026-12-15T15:10:53+08:00",
   "strategy_as_of": "2026-12-15",
-  "marks_as_of": "2026-12-14",
-  "marks_quality": "WARN_INCOMPLETE_AS_OF",
+  "marks_as_of": "2026-12-15",
+  "marks_quality": "OK_FINAL_QUOTE_PENDING_DAILY_CONFIRMATION",
   "strategy_publication_status": "OFFICIAL_PENDING",
   "official_strategy_pending": true,
   "calendar_coverage_through": "2026-12-31",
@@ -4203,9 +4203,9 @@
           "transaction_cost_bps_one_way": 1.0,
           "return_formula": "sum(weight * close / entry_open) / (1 + entry_cost_rate) - 1",
           "status": "CLEAR",
-          "checked_through": "2026-12-14",
-          "latest_return": 0.010514906377818933,
-          "days_held": 1,
+          "checked_through": "2026-12-15",
+          "latest_return": 0.012950438174773371,
+          "days_held": 2,
           "reason_cn": "截至共同 EOD 尚未触发卫星止盈止损"
         }
       },
@@ -9095,7 +9095,7 @@
     "as_of": "2026-12-15",
     "start": "2026-08-17",
     "source": "AKSHARE_FUND_ETF_HIST_EM",
-    "fetch_workers": 4,
+    "fetch_workers": 1,
     "not_broker_feed": true,
     "required_codes": [
       "159928",
@@ -9140,29 +9140,16 @@
     ],
     "code_count": 29,
     "missing_codes": [],
-    "stale_codes": [
-      "512980",
-      "515220",
-      "516020"
-    ],
-    "complete_as_of": "2026-12-14",
+    "stale_codes": [],
+    "complete_as_of": "2026-12-15",
     "coverage_missing_codes": [],
     "coverage_stale_codes": [
       "512580",
-      "512660",
-      "512800",
-      "512880",
-      "512980",
-      "513180",
-      "515210",
-      "515220",
-      "515710",
       "515880",
-      "516020",
       "516110"
     ],
     "coverage_complete_as_of": "2026-12-14",
-    "quality": "WARN_INCOMPLETE_AS_OF",
+    "quality": "OK_FINAL_QUOTE_PENDING_DAILY_CONFIRMATION",
     "by_code": {
       "159666": {
         "etf_code": "159666",
@@ -16239,7 +16226,10 @@
         "bar_count": 167,
         "first": "2026-04-13",
         "last": "2026-12-15",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": true,
+        "bar_sources": {
+          "2026-12-15": "TENCENT_ETF_FINAL_QUOTE"
+        }
       },
       "159995": {
         "etf_code": "159995",
@@ -18261,7 +18251,10 @@
         "bar_count": 167,
         "first": "2026-04-13",
         "last": "2026-12-15",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": true,
+        "bar_sources": {
+          "2026-12-15": "TENCENT_ETF_FINAL_QUOTE"
+        }
       },
       "510300": {
         "etf_code": "510300",
@@ -19272,7 +19265,10 @@
         "bar_count": 167,
         "first": "2026-04-13",
         "last": "2026-12-15",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": true,
+        "bar_sources": {
+          "2026-12-15": "TENCENT_ETF_FINAL_QUOTE"
+        }
       },
       "512010": {
         "etf_code": "512010",
@@ -22305,7 +22301,10 @@
         "bar_count": 167,
         "first": "2026-04-13",
         "last": "2026-12-15",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": true,
+        "bar_sources": {
+          "2026-12-15": "TENCENT_ETF_FINAL_QUOTE"
+        }
       },
       "512430": {
         "etf_code": "512430",
@@ -25243,12 +25242,18 @@
             "close": 0.961,
             "high": 0.975,
             "low": 0.952
+          },
+          "2026-12-15": {
+            "open": 0.954,
+            "close": 0.955,
+            "high": 0.961,
+            "low": 0.948
           }
         },
-        "bar_count": 166,
+        "bar_count": 167,
         "first": "2026-04-13",
-        "last": "2026-12-14",
-        "fresh_for_as_of": false
+        "last": "2026-12-15",
+        "fresh_for_as_of": true
       },
       "512800": {
         "etf_code": "512800",
@@ -26248,12 +26253,18 @@
             "close": 0.896,
             "high": 0.903,
             "low": 0.888
+          },
+          "2026-12-15": {
+            "open": 0.895,
+            "close": 0.892,
+            "high": 0.9,
+            "low": 0.891
           }
         },
-        "bar_count": 166,
+        "bar_count": 167,
         "first": "2026-04-13",
-        "last": "2026-12-14",
-        "fresh_for_as_of": false
+        "last": "2026-12-15",
+        "fresh_for_as_of": true
       },
       "512880": {
         "etf_code": "512880",
@@ -27253,12 +27264,18 @@
             "close": 0.969,
             "high": 0.975,
             "low": 0.966
+          },
+          "2026-12-15": {
+            "open": 0.966,
+            "close": 0.964,
+            "high": 0.969,
+            "low": 0.961
           }
         },
-        "bar_count": 166,
+        "bar_count": 167,
         "first": "2026-04-13",
-        "last": "2026-12-14",
-        "fresh_for_as_of": false
+        "last": "2026-12-15",
+        "fresh_for_as_of": true
       },
       "512980": {
         "etf_code": "512980",
@@ -28258,12 +28275,21 @@
             "close": 0.76,
             "high": 0.785,
             "low": 0.753
+          },
+          "2026-12-15": {
+            "open": 0.753,
+            "close": 0.752,
+            "high": 0.762,
+            "low": 0.749
           }
         },
-        "bar_count": 166,
+        "bar_count": 167,
         "first": "2026-04-13",
-        "last": "2026-12-14",
-        "fresh_for_as_of": false
+        "last": "2026-12-15",
+        "fresh_for_as_of": true,
+        "bar_sources": {
+          "2026-12-15": "TENCENT_ETF_FINAL_QUOTE"
+        }
       },
       "513180": {
         "etf_code": "513180",
@@ -29263,12 +29289,18 @@
             "close": 0.453,
             "high": 0.456,
             "low": 0.448
+          },
+          "2026-12-15": {
+            "open": 0.447,
+            "close": 0.448,
+            "high": 0.451,
+            "low": 0.446
           }
         },
-        "bar_count": 166,
+        "bar_count": 167,
         "first": "2026-04-13",
-        "last": "2026-12-14",
-        "fresh_for_as_of": false
+        "last": "2026-12-15",
+        "fresh_for_as_of": true
       },
       "515210": {
         "etf_code": "515210",
@@ -30268,12 +30300,18 @@
             "close": 1.03,
             "high": 1.034,
             "low": 1.012
+          },
+          "2026-12-15": {
+            "open": 1.024,
+            "close": 1.025,
+            "high": 1.03,
+            "low": 1.016
           }
         },
-        "bar_count": 166,
+        "bar_count": 167,
         "first": "2026-04-13",
-        "last": "2026-12-14",
-        "fresh_for_as_of": false
+        "last": "2026-12-15",
+        "fresh_for_as_of": true
       },
       "515220": {
         "etf_code": "515220",
@@ -31273,12 +31311,21 @@
             "close": 1.193,
             "high": 1.201,
             "low": 1.169
+          },
+          "2026-12-15": {
+            "open": 1.195,
+            "close": 1.2,
+            "high": 1.209,
+            "low": 1.186
           }
         },
-        "bar_count": 166,
+        "bar_count": 167,
         "first": "2026-04-13",
-        "last": "2026-12-14",
-        "fresh_for_as_of": false
+        "last": "2026-12-15",
+        "fresh_for_as_of": true,
+        "bar_sources": {
+          "2026-12-15": "TENCENT_ETF_FINAL_QUOTE"
+        }
       },
       "515710": {
         "etf_code": "515710",
@@ -32278,12 +32325,18 @@
             "close": 0.562,
             "high": 0.568,
             "low": 0.554
+          },
+          "2026-12-15": {
+            "open": 0.562,
+            "close": 0.557,
+            "high": 0.566,
+            "low": 0.554
           }
         },
-        "bar_count": 166,
+        "bar_count": 167,
         "first": "2026-04-13",
-        "last": "2026-12-14",
-        "fresh_for_as_of": false
+        "last": "2026-12-15",
+        "fresh_for_as_of": true
       },
       "515880": {
         "etf_code": "515880",
@@ -34288,12 +34341,21 @@
             "close": 0.706,
             "high": 0.715,
             "low": 0.697
+          },
+          "2026-12-15": {
+            "open": 0.701,
+            "close": 0.71,
+            "high": 0.712,
+            "low": 0.699
           }
         },
-        "bar_count": 166,
+        "bar_count": 167,
         "first": "2026-04-13",
-        "last": "2026-12-14",
-        "fresh_for_as_of": false
+        "last": "2026-12-15",
+        "fresh_for_as_of": true,
+        "bar_sources": {
+          "2026-12-15": "TENCENT_ETF_FINAL_QUOTE"
+        }
       },
       "516110": {
         "etf_code": "516110",
@@ -37312,15 +37374,18 @@
           },
           "2026-12-15": {
             "open": 0.674,
-            "close": 0.677,
-            "high": 0.678,
+            "close": 0.679,
+            "high": 0.68,
             "low": 0.669
           }
         },
         "bar_count": 167,
         "first": "2026-04-13",
         "last": "2026-12-15",
-        "fresh_for_as_of": true
+        "fresh_for_as_of": true,
+        "bar_sources": {
+          "2026-12-15": "TENCENT_ETF_FINAL_QUOTE"
+        }
       },
       "560620": {
         "etf_code": "560620",
@@ -38334,7 +38399,47 @@
         "fresh_for_as_of": true
       }
     },
-    "updated_at": "2026-12-15T07:06:50+00:00",
+    "updated_at": "2026-12-15T07:10:53+00:00",
+    "eod_completion_source": "PRESERVED_POST_CLOSE_FINAL_QUOTE",
+    "final_quote_fallback": {
+      "trade_date": "2026-12-15",
+      "status": "complete",
+      "code_count": 8,
+      "quotes": {
+        "159928": {
+          "source": "TENCENT_ETF_FINAL_QUOTE",
+          "quote_time": "2026-12-15T15:10:45+08:00"
+        },
+        "159998": {
+          "source": "TENCENT_ETF_FINAL_QUOTE",
+          "quote_time": "2026-12-15T15:10:15+08:00"
+        },
+        "510300": {
+          "source": "TENCENT_ETF_FINAL_QUOTE",
+          "quote_time": "2026-12-15T15:10:47+08:00"
+        },
+        "512400": {
+          "source": "TENCENT_ETF_FINAL_QUOTE",
+          "quote_time": "2026-12-15T15:10:47+08:00"
+        },
+        "512980": {
+          "source": "TENCENT_ETF_FINAL_QUOTE",
+          "quote_time": "2026-12-15T15:10:49+08:00"
+        },
+        "515220": {
+          "source": "TENCENT_ETF_FINAL_QUOTE",
+          "quote_time": "2026-12-15T15:10:48+08:00"
+        },
+        "516020": {
+          "source": "TENCENT_ETF_FINAL_QUOTE",
+          "quote_time": "2026-12-15T15:10:39+08:00"
+        },
+        "516850": {
+          "source": "TENCENT_ETF_FINAL_QUOTE",
+          "quote_time": "2026-12-15T15:10:32+08:00"
+        }
+      }
+    },
     "published_bar_preservation": {
       "status": "used",
       "candidate_as_of": "2026-12-15",
@@ -39343,7 +39448,8 @@
           "2026-08-11",
           "2026-08-12",
           "2026-08-13",
-          "2026-08-14"
+          "2026-08-14",
+          "2026-12-15"
         ],
         "512200": [
           "2026-04-13",
@@ -39595,7 +39701,8 @@
           "2026-08-11",
           "2026-08-12",
           "2026-08-13",
-          "2026-08-14"
+          "2026-08-14",
+          "2026-12-15"
         ],
         "512580": [
           "2026-04-13",
@@ -40828,8 +40935,7 @@
           "2026-08-11",
           "2026-08-12",
           "2026-08-13",
-          "2026-08-14",
-          "2026-12-15"
+          "2026-08-14"
         ],
         "560620": [
           "2026-04-13",
@@ -43376,7 +43482,7 @@
     "strategy_id": "FLEX_AGGRESSIVE",
     "mode": "aggressive",
     "as_of": "2026-12-15",
-    "marks_as_of": "2026-12-14",
+    "marks_as_of": "2026-12-15",
     "status": "OFFICIAL_PENDING",
     "headline_cn": "2026-12-15 正式 Flex 策略待生成",
     "items": [],
@@ -44717,9 +44823,9 @@
       "transaction_cost_bps_one_way": 1.0,
       "return_formula": "sum(weight * close / entry_open) / (1 + entry_cost_rate) - 1",
       "status": "CLEAR",
-      "checked_through": "2026-12-14",
-      "latest_return": 0.010514906377818933,
-      "days_held": 1,
+      "checked_through": "2026-12-15",
+      "latest_return": 0.012950438174773371,
+      "days_held": 2,
       "reason_cn": "截至共同 EOD 尚未触发卫星止盈止损"
     },
     "visibility_policy": {
@@ -44735,8 +44841,8 @@
       "strategy_publication_status": "OFFICIAL_PENDING",
       "official_strategy_pending": true,
       "strategy_provisional": true,
-      "marks_as_of": "2026-12-14",
-      "marks_quality": "WARN_INCOMPLETE_AS_OF",
+      "marks_as_of": "2026-12-15",
+      "marks_quality": "OK_FINAL_QUOTE_PENDING_DAILY_CONFIRMATION",
       "risk_check_status": "CLEAR",
       "complete": false
     },
