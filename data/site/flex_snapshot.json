@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "revision": "eb7cebec23be7efaf854f4f9668e869dfbbe85cd38a08093bf388d46a8e9d250",
-  "built_at": "2026-12-12T11:24:17+08:00",
+  "revision": "fdbb043d2a53f7208dd9ba65bce0666ecffa9100acb32c9d29baac590cb55dc4",
+  "built_at": "2026-12-15T09:24:19+08:00",
   "strategy_as_of": "2026-12-11",
   "marks_as_of": "2026-12-11",
   "marks_quality": "OK",
-  "strategy_publication_status": "CURRENT",
-  "official_strategy_pending": false,
+  "strategy_publication_status": "OFFICIAL_PENDING",
+  "official_strategy_pending": true,
   "calendar_coverage_through": "2026-12-31",
   "stage_playbook": {
     "title": "风险温度分阶段交易指令（严格研究版）",
@@ -43276,110 +43276,11 @@
     "schema_version": 2,
     "strategy_id": "FLEX_AGGRESSIVE",
     "mode": "aggressive",
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-15",
     "marks_as_of": "2026-12-11",
-    "status": "ACTION",
-    "headline_cn": "2026-12-11 有 2 项处于执行窗口的策略动作",
-    "items": [
-      {
-        "event_type": "EXIT",
-        "close_code": "CORE_MAX_HOLD",
-        "reason_cn": "Core holding period complete",
-        "days_held": 5,
-        "id": "core:2026-12-04:2026-12-07:2026-12-11:CORE_MAX_HOLD",
-        "sleeve": "core",
-        "trigger_date": "2026-12-11",
-        "signal_date": "2026-12-11",
-        "execution_date": "2026-12-14",
-        "execution_status": "PENDING",
-        "execution_bar_complete": false,
-        "position": {
-          "status": "open",
-          "entry_signal_date": "2026-12-04",
-          "entry_date": "2026-12-07",
-          "exit_due_date": "2026-12-11",
-          "days_held": 5,
-          "days_remaining": 0,
-          "stage_id": "CSI300_CORE_BUY",
-          "names": [
-            "沪深300"
-          ],
-          "weights": {
-            "沪深300": 1.0
-          },
-          "etf_code": "510300",
-          "execution_mode": "T_PLUS_1_OPEN",
-          "entry_price_type": "open",
-          "planned_hold_days": 5
-        },
-        "reentry_policy": "NO_SIGNAL_ON_EXIT_SESSION_NEXT_SESSION_SIGNAL",
-        "event_id": "core:2026-12-04:2026-12-07:2026-12-11:CORE_MAX_HOLD",
-        "signal_id": "2026-12-04",
-        "requires_open_marks": true,
-        "members": [
-          {
-            "name": "沪深300",
-            "etf_code": "510300",
-            "weight_in_sleeve": 1.0
-          }
-        ],
-        "action_cn": "策略离场",
-        "title_cn": "策略离场",
-        "execution_mode": "T_PLUS_1_OPEN",
-        "execution_window_cn": "下一交易日开盘整篮平仓",
-        "instruments": [
-          {
-            "name": "沪深300",
-            "etf_code": "510300",
-            "weight_in_sleeve": 1.0
-          }
-        ]
-      },
-      {
-        "id": "2026-12-11:ENTRY:satellite:OPEN",
-        "event_type": "ENTRY",
-        "sleeve": "satellite",
-        "action_cn": "新开超配",
-        "title_cn": "卫星新开超配",
-        "signal_date": "2026-12-11",
-        "close_code": null,
-        "reason_cn": "降温后5日超额显著为正；降温后5日超额显著、胜率57%；降温后5日超额显著",
-        "instruments": [
-          {
-            "name": "有色金属",
-            "etf_code": "512400",
-            "etf_name": "有色金属ETF南方",
-            "weight_in_sleeve": null,
-            "portfolio_weight": 0.3741
-          },
-          {
-            "name": "煤炭",
-            "etf_code": "515220",
-            "etf_name": "煤炭ETF国泰",
-            "weight_in_sleeve": null,
-            "portfolio_weight": 0.2996
-          },
-          {
-            "name": "基础化工",
-            "etf_code": "516020",
-            "etf_name": "化工ETF华宝",
-            "weight_in_sleeve": null,
-            "portfolio_weight": 0.1902
-          },
-          {
-            "name": "电力设备",
-            "etf_code": "516850",
-            "etf_name": "新能源ETF华夏",
-            "weight_in_sleeve": null,
-            "portfolio_weight": 0.136
-          }
-        ],
-        "execution_mode": "T_PLUS_1_OPEN",
-        "execution_date": "2026-12-14",
-        "execution_window_cn": "下一交易日开盘",
-        "execution_status": "PENDING"
-      }
-    ],
+    "status": "OFFICIAL_PENDING",
+    "headline_cn": "2026-12-15 正式 Flex 策略待生成",
+    "items": [],
     "execution_events": [
       {
         "event_type": "EXIT",
@@ -44799,15 +44700,15 @@
       "label_cn": "信号交易日至执行交易日收盘"
     },
     "data_quality": {
-      "report_as_of": "2026-12-11",
+      "report_as_of": "2026-12-15",
       "strategy_as_of": "2026-12-11",
-      "strategy_publication_status": "CURRENT",
-      "official_strategy_pending": false,
+      "strategy_publication_status": "OFFICIAL_PENDING",
+      "official_strategy_pending": true,
       "strategy_provisional": false,
       "marks_as_of": "2026-12-11",
       "marks_quality": "OK",
       "risk_check_status": "TRIGGERED",
-      "complete": true
+      "complete": false
     },
     "provenance": {
       "source": "FLEX_ENGINE_ATOMIC_SNAPSHOT",
