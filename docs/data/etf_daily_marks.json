@@ -51,24 +51,13 @@
     "510300",
     "512400",
     "515220",
-    "516020",
-    "516850"
+    "516020"
   ],
   "complete_as_of": "2026-12-14",
   "coverage_missing_codes": [],
   "coverage_stale_codes": [
-    "159666",
-    "159697",
-    "159730",
-    "159745",
-    "159766",
-    "159886",
-    "159928",
-    "159995",
-    "159998",
     "510300",
     "512010",
-    "512200",
     "512400",
     "512430",
     "512580",
@@ -82,10 +71,7 @@
     "515710",
     "515880",
     "516020",
-    "516110",
-    "516670",
-    "516850",
-    "560620"
+    "516110"
   ],
   "coverage_complete_as_of": "2026-12-14",
   "quality": "WARN_INCOMPLETE_AS_OF",
@@ -1088,12 +1074,18 @@
           "close": 1.0,
           "high": 1.003,
           "low": 0.99
+        },
+        "2026-12-15": {
+          "open": 1.003,
+          "close": 0.999,
+          "high": 1.003,
+          "low": 0.993
         }
       },
-      "bar_count": 166,
+      "bar_count": 167,
       "first": "2026-04-13",
-      "last": "2026-12-14",
-      "fresh_for_as_of": false
+      "last": "2026-12-15",
+      "fresh_for_as_of": true
     },
     "159697": {
       "etf_code": "159697",
@@ -2093,12 +2085,18 @@
           "close": 1.208,
           "high": 1.21,
           "low": 1.186
+        },
+        "2026-12-15": {
+          "open": 1.208,
+          "close": 1.213,
+          "high": 1.213,
+          "low": 1.197
         }
       },
-      "bar_count": 166,
+      "bar_count": 167,
       "first": "2026-04-13",
-      "last": "2026-12-14",
-      "fresh_for_as_of": false
+      "last": "2026-12-15",
+      "fresh_for_as_of": true
     },
     "159730": {
       "etf_code": "159730",
@@ -3098,12 +3096,18 @@
           "close": 1.089,
           "high": 1.103,
           "low": 1.083
+        },
+        "2026-12-15": {
+          "open": 1.09,
+          "close": 1.098,
+          "high": 1.102,
+          "low": 1.084
         }
       },
-      "bar_count": 166,
+      "bar_count": 167,
       "first": "2026-04-13",
-      "last": "2026-12-14",
-      "fresh_for_as_of": false
+      "last": "2026-12-15",
+      "fresh_for_as_of": true
     },
     "159745": {
       "etf_code": "159745",
@@ -4103,12 +4107,18 @@
           "close": 0.494,
           "high": 0.496,
           "low": 0.486
+        },
+        "2026-12-15": {
+          "open": 0.491,
+          "close": 0.489,
+          "high": 0.494,
+          "low": 0.486
         }
       },
-      "bar_count": 166,
+      "bar_count": 167,
       "first": "2026-04-13",
-      "last": "2026-12-14",
-      "fresh_for_as_of": false
+      "last": "2026-12-15",
+      "fresh_for_as_of": true
     },
     "159766": {
       "etf_code": "159766",
@@ -5108,12 +5118,18 @@
           "close": 0.567,
           "high": 0.578,
           "low": 0.561
+        },
+        "2026-12-15": {
+          "open": 0.564,
+          "close": 0.558,
+          "high": 0.572,
+          "low": 0.556
         }
       },
-      "bar_count": 166,
+      "bar_count": 167,
       "first": "2026-04-13",
-      "last": "2026-12-14",
-      "fresh_for_as_of": false
+      "last": "2026-12-15",
+      "fresh_for_as_of": true
     },
     "159886": {
       "etf_code": "159886",
@@ -6113,12 +6129,18 @@
           "close": 0.714,
           "high": 0.72,
           "low": 0.705
+        },
+        "2026-12-15": {
+          "open": 0.71,
+          "close": 0.709,
+          "high": 0.71,
+          "low": 0.704
         }
       },
-      "bar_count": 166,
+      "bar_count": 167,
       "first": "2026-04-13",
-      "last": "2026-12-14",
-      "fresh_for_as_of": false
+      "last": "2026-12-15",
+      "fresh_for_as_of": true
     },
     "159928": {
       "etf_code": "159928",
@@ -7118,12 +7140,18 @@
           "close": 0.75,
           "high": 0.756,
           "low": 0.743
+        },
+        "2026-12-15": {
+          "open": 0.747,
+          "close": 0.746,
+          "high": 0.757,
+          "low": 0.745
         }
       },
-      "bar_count": 166,
+      "bar_count": 167,
       "first": "2026-04-13",
-      "last": "2026-12-14",
-      "fresh_for_as_of": false
+      "last": "2026-12-15",
+      "fresh_for_as_of": true
     },
     "159995": {
       "etf_code": "159995",
@@ -8123,12 +8151,18 @@
           "close": 0.863,
           "high": 0.89,
           "low": 0.854
+        },
+        "2026-12-15": {
+          "open": 0.851,
+          "close": 0.873,
+          "high": 0.878,
+          "low": 0.85
         }
       },
-      "bar_count": 166,
+      "bar_count": 167,
       "first": "2026-04-13",
-      "last": "2026-12-14",
-      "fresh_for_as_of": false
+      "last": "2026-12-15",
+      "fresh_for_as_of": true
     },
     "159998": {
       "etf_code": "159998",
@@ -9128,12 +9162,18 @@
           "close": 0.818,
           "high": 0.838,
           "low": 0.808
+        },
+        "2026-12-15": {
+          "open": 0.81,
+          "close": 0.815,
+          "high": 0.819,
+          "low": 0.807
         }
       },
-      "bar_count": 166,
+      "bar_count": 167,
       "first": "2026-04-13",
-      "last": "2026-12-14",
-      "fresh_for_as_of": false
+      "last": "2026-12-15",
+      "fresh_for_as_of": true
     },
     "510300": {
       "etf_code": "510300",
@@ -12143,12 +12183,18 @@
           "close": 1.088,
           "high": 1.103,
           "low": 1.075
+        },
+        "2026-12-15": {
+          "open": 1.084,
+          "close": 1.078,
+          "high": 1.086,
+          "low": 1.069
         }
       },
-      "bar_count": 166,
+      "bar_count": 167,
       "first": "2026-04-13",
-      "last": "2026-12-14",
-      "fresh_for_as_of": false
+      "last": "2026-12-15",
+      "fresh_for_as_of": true
     },
     "512400": {
       "etf_code": "512400",
@@ -27140,12 +27186,18 @@
           "close": 0.621,
           "high": 0.629,
           "low": 0.613
+        },
+        "2026-12-15": {
+          "open": 0.621,
+          "close": 0.616,
+          "high": 0.622,
+          "low": 0.615
         }
       },
-      "bar_count": 166,
+      "bar_count": 167,
       "first": "2026-04-13",
-      "last": "2026-12-14",
-      "fresh_for_as_of": false
+      "last": "2026-12-15",
+      "fresh_for_as_of": true
     },
     "516850": {
       "etf_code": "516850",
@@ -28145,12 +28197,18 @@
           "close": 0.677,
           "high": 0.683,
           "low": 0.672
+        },
+        "2026-12-15": {
+          "open": 0.674,
+          "close": 0.677,
+          "high": 0.678,
+          "low": 0.669
         }
       },
-      "bar_count": 166,
+      "bar_count": 167,
       "first": "2026-04-13",
-      "last": "2026-12-14",
-      "fresh_for_as_of": false
+      "last": "2026-12-15",
+      "fresh_for_as_of": true
     },
     "560620": {
       "etf_code": "560620",
@@ -29150,15 +29208,21 @@
           "close": 0.961,
           "high": 0.962,
           "low": 0.953
+        },
+        "2026-12-15": {
+          "open": 0.961,
+          "close": 0.962,
+          "high": 0.965,
+          "low": 0.957
         }
       },
-      "bar_count": 166,
+      "bar_count": 167,
       "first": "2026-04-13",
-      "last": "2026-12-14",
-      "fresh_for_as_of": false
+      "last": "2026-12-15",
+      "fresh_for_as_of": true
     }
   },
-  "updated_at": "2026-12-15T04:11:20+00:00",
+  "updated_at": "2026-12-15T05:24:52+00:00",
   "published_bar_preservation": {
     "status": "used",
     "candidate_as_of": "2026-12-15",
