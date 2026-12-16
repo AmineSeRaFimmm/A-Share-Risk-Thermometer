@@ -1,41 +1,43 @@
 {
-  "trade_date": "2026-12-15",
+  "trade_date": "2026-12-16",
   "temperature_mode": "NOWCAST",
   "data_health": {
-    "options_history": "OK",
-    "options_realtime": "WARN",
+    "options_history": "WARN",
+    "options_realtime": "OK",
     "qvix": "WARN",
     "indices": "OK",
     "breadth": "OK",
     "shibor": "OK"
   },
   "realtime_avix": {
-    "quality": "WARN_NOT_BRACKET_30D",
+    "quality": "OK",
     "usable": true,
     "usable_nowcast": true,
-    "usable_gap_fill": false,
-    "note": "nearest two terms do not bracket 30D",
-    "avix_mid": 18.1124
+    "usable_gap_fill": true,
+    "note": "exact 30D term",
+    "avix_mid": 18.2342
   },
   "nowcast": {
     "active": true,
-    "quality": "OK_NOWCAST|WARN_NOT_BRACKET_30D|WARN_QVIX_MISSING|WARN_ROLLOVER_SINGLE_TERM_30D",
-    "risk_temperature": 47.5,
+    "quality": "OK_NOWCAST|OK_REALTIME_AVIX_ESTIMATE|WARN_QVIX_REALTIME_PROXY|WARN_INDEX_CROSSCHECKED|WARN_INDEX_TIME_UNVERIFIED|WARN_OFFICIAL_AVIX_MISSING",
+    "risk_temperature": 55.3,
     "baseline_trade_date": "2026-12-14",
-    "method": "Realtime AVIX factors + previous official close non-AVIX factors"
+    "method": "Estimated close from realtime volatility and index factors; official close history remains separate"
   },
   "model_confidence": {
-    "score": 83.0,
-    "coverage_score": 88.0,
-    "data_quality_score": 94.3,
+    "score": 82.0,
+    "coverage_score": 100.0,
+    "data_quality_score": 82.0,
     "grade": "MEDIUM",
-    "missing_components": "QVIX"
+    "missing_components": "QVIX_PROXY"
   },
   "warnings": [
     "OK_NOWCAST",
-    "WARN_NOT_BRACKET_30D",
-    "WARN_QVIX_MISSING",
-    "WARN_ROLLOVER_SINGLE_TERM_30D"
+    "OK_REALTIME_AVIX_ESTIMATE",
+    "WARN_INDEX_CROSSCHECKED",
+    "WARN_INDEX_TIME_UNVERIFIED",
+    "WARN_OFFICIAL_AVIX_MISSING",
+    "WARN_QVIX_REALTIME_PROXY"
   ],
-  "last_successful_update": "2026-12-15T15:45:57+08:00"
+  "last_successful_update": "2026-12-16T10:13:45+08:00"
 }

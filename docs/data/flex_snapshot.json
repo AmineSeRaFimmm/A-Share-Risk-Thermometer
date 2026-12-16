@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "revision": "986abb912f74123192ffff0ea05927610e9e31a80fbd42ccd68ecdf480780e2f",
-  "built_at": "2026-12-15T16:32:48+08:00",
+  "revision": "0e92b5a4a7b624fa34ab4138b90208c222d2966b05a790ebb432afaf20dab9d0",
+  "built_at": "2026-12-16T10:13:45+08:00",
   "strategy_as_of": "2026-12-15",
   "marks_as_of": "2026-12-15",
   "marks_quality": "OK_FINAL_QUOTE_PENDING_DAILY_CONFIRMATION",
@@ -43474,10 +43474,10 @@
     "schema_version": 2,
     "strategy_id": "FLEX_AGGRESSIVE",
     "mode": "aggressive",
-    "as_of": "2026-12-15",
+    "as_of": "2026-12-16",
     "marks_as_of": "2026-12-15",
     "status": "OFFICIAL_PENDING",
-    "headline_cn": "2026-12-15 正式 Flex 策略待生成",
+    "headline_cn": "2026-12-16 正式 Flex 策略待生成",
     "items": [],
     "execution_events": [
       {
@@ -44829,7 +44829,7 @@
       "label_cn": "信号交易日至执行交易日收盘"
     },
     "data_quality": {
-      "report_as_of": "2026-12-15",
+      "report_as_of": "2026-12-16",
       "strategy_as_of": "2026-12-15",
       "strategy_publication_status": "OFFICIAL_PENDING",
       "official_strategy_pending": true,
