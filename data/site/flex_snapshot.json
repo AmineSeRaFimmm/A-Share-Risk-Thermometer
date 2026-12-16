@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "revision": "0e92b5a4a7b624fa34ab4138b90208c222d2966b05a790ebb432afaf20dab9d0",
-  "built_at": "2026-12-16T10:56:39+08:00",
-  "strategy_as_of": "2026-12-15",
-  "marks_as_of": "2026-12-15",
-  "marks_quality": "OK_FINAL_QUOTE_PENDING_DAILY_CONFIRMATION",
+  "revision": "83121dc78baf8d84bc8104a0244373a0c4680f3d5c9084d9753a4dcb354f88a6",
+  "built_at": "2026-12-16T11:10:18+08:00",
+  "strategy_as_of": "2026-12-16",
+  "marks_as_of": "2026-12-16",
+  "marks_quality": "OK",
   "strategy_publication_status": "OFFICIAL_PENDING",
   "official_strategy_pending": true,
   "calendar_coverage_through": "2026-12-31",
@@ -45,29 +45,29 @@
         "research/output/core_plus_sectors/core_plus_sectors_report.md"
       ]
     },
-    "as_of": "2026-12-15",
+    "as_of": "2026-12-16",
     "data_quality": {
       "risk_source": "OFFICIAL_PLUS_NOWCAST_BRIDGE",
-      "official_as_of": "2026-12-14",
+      "official_as_of": "2026-12-15",
       "bridged": true,
       "bridged_dates": [
-        "2026-12-15"
+        "2026-12-16"
       ],
       "bridge_source": "NOWCAST_RT",
       "note_cn": "策略日期已用指数日历和盘中估算桥接正式风险因子缺口；正式温度历史不受影响。"
     },
     "market_state": {
-      "trade_date": "2026-12-15",
-      "rt": 47.5,
+      "trade_date": "2026-12-16",
+      "rt": 52.3,
       "prev_rt": 50.6,
-      "rt_d1": -3.1000000000000014,
-      "rt_d5": -9.799999999999997,
+      "rt_d1": 1.6999999999999957,
+      "rt_d5": -7.0,
       "rt_rollmax_10": 67.5,
-      "hs300_dd60": -0.12174084867539137,
+      "hs300_dd60": -0.12254092120121773,
       "regime": "CAUTION",
       "regime_cn": "警戒",
       "quality": "WARN_QVIX_MISSING|WARN_ROLLOVER_SINGLE_TERM_30D|NOWCAST_BRIDGE",
-      "model_confidence": 83.0
+      "model_confidence": 81.5
     },
     "active_stage_ids": [
       "FALLING_HARD"
@@ -198,10 +198,10 @@
         "weight_target": 0.3741,
         "weight_hint": "37%",
         "why": "卫星持仓中，不重叠新开",
-        "days_held": 2,
-        "days_remaining": 6,
+        "days_held": 3,
+        "days_remaining": 5,
         "entry": "—",
-        "exit": "约剩 6 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+        "exit": "约剩 5 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
         "sector": "有色金属",
         "etf_code": "512400",
         "etf_name": "有色金属ETF南方",
@@ -223,10 +223,10 @@
         "weight_target": 0.2996,
         "weight_hint": "30%",
         "why": "卫星持仓中，不重叠新开",
-        "days_held": 2,
-        "days_remaining": 6,
+        "days_held": 3,
+        "days_remaining": 5,
         "entry": "—",
-        "exit": "约剩 6 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+        "exit": "约剩 5 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
         "sector": "煤炭",
         "etf_code": "515220",
         "etf_name": "煤炭ETF国泰",
@@ -248,10 +248,10 @@
         "weight_target": 0.1902,
         "weight_hint": "19%",
         "why": "卫星持仓中，不重叠新开",
-        "days_held": 2,
-        "days_remaining": 6,
+        "days_held": 3,
+        "days_remaining": 5,
         "entry": "—",
-        "exit": "约剩 6 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+        "exit": "约剩 5 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
         "sector": "基础化工",
         "etf_code": "516020",
         "etf_name": "化工ETF华宝",
@@ -273,10 +273,10 @@
         "weight_target": 0.136,
         "weight_hint": "14%",
         "why": "卫星持仓中，不重叠新开",
-        "days_held": 2,
-        "days_remaining": 6,
+        "days_held": 3,
+        "days_remaining": 5,
         "entry": "—",
-        "exit": "约剩 6 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+        "exit": "约剩 5 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
         "sector": "电力设备",
         "etf_code": "516850",
         "etf_name": "新能源ETF华夏",
@@ -600,7 +600,7 @@
       "status": "持有",
       "status_code": "SAT_ONLY",
       "headline": "组合 Flex v2：持仓管理（无新开）",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "execution_cn": "CORE严格条件且盘中连续稳定 → T日14:50尾盘执行；其余信号 → T+1开盘",
       "core_tail_policy": {
         "id": "CORE_STRICT_TAIL_V2",
@@ -2805,11 +2805,11 @@
         }
       },
       "market_state": {
-        "rt": 47.5,
-        "rt_d1": -3.1000000000000014,
-        "rt_d5": -9.799999999999997,
-        "hs300_dd60": -0.12174084867539137,
-        "model_confidence": 83.0,
+        "rt": 52.3,
+        "rt_d1": 1.6999999999999957,
+        "rt_d5": -7.0,
+        "hs300_dd60": -0.12254092120121773,
+        "model_confidence": 81.5,
         "regime_cn": "警戒"
       },
       "active_stages": [
@@ -2819,7 +2819,7 @@
       "suppressed_avoid_conflicts": [],
       "merge_note_cn": "多阶段合并：FALLING_HARD；被门控压制：无",
       "position_state": {
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "mode": "aggressive",
         "core": {
           "status": "flat",
@@ -2841,8 +2841,8 @@
           "entry_signal_date": "2026-12-11",
           "entry_date": "2026-12-14",
           "exit_due_date": "2026-12-23",
-          "days_held": 2,
-          "days_remaining": 6,
+          "days_held": 3,
+          "days_remaining": 5,
           "stage_id": "FALLING_HARD",
           "names": [
             "有色金属",
@@ -4203,9 +4203,9 @@
           "transaction_cost_bps_one_way": 1.0,
           "return_formula": "sum(weight * close / entry_open) / (1 + entry_cost_rate) - 1",
           "status": "CLEAR",
-          "checked_through": "2026-12-15",
-          "latest_return": 0.012950438174773371,
-          "days_held": 2,
+          "checked_through": "2026-12-16",
+          "latest_return": 0.02271018105340339,
+          "days_held": 3,
           "reason_cn": "截至共同 EOD 尚未触发卫星止盈止损"
         }
       },
@@ -5508,7 +5508,7 @@
         "core": "2026-12-14"
       },
       "exit_plan": {
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "core": {
           "status": "flat",
           "entry_signal_date": null,
@@ -5523,7 +5523,7 @@
           "status": "open",
           "entry_signal_date": "2026-12-11",
           "entry_date": "2026-12-14",
-          "days_held": 2,
+          "days_held": 3,
           "stage_id": "FALLING_HARD",
           "rules": {
             "min_hold": 3,
@@ -5544,7 +5544,7 @@
           },
           "note_cn": "卫星篮子内标的按同一 sleeve 同日进出。MAX_HOLD 为确定性到期；EVENT_FLIP / DEFAULT_NO_STAGE 条件满足当天必进 close_list。",
           "exit_due_date": "2026-12-23",
-          "days_to_max": 6
+          "days_to_max": 5
         },
         "guarantee_cn": "日更成功且 as_of=当日时：任一 close_code 触发必写入 close_list；执行台必须展示策略平仓提示（本机未点买也可看，点买后可记账平仓）。日更失败则页面不会刷新——需看 Actions。"
       },
@@ -5877,8 +5877,8 @@
           "entry_signal_date": "2026-12-11",
           "entry_date": "2026-12-14",
           "exit_due_date": "2026-12-23",
-          "days_held": 2,
-          "days_remaining": 6,
+          "days_held": 3,
+          "days_remaining": 5,
           "stage_id": "FALLING_HARD",
           "names": [
             "有色金属",
@@ -5912,10 +5912,10 @@
           "weight_target": 0.3741,
           "weight_hint": "37%",
           "why": "卫星持仓中，不重叠新开",
-          "days_held": 2,
-          "days_remaining": 6,
+          "days_held": 3,
+          "days_remaining": 5,
           "entry": "—",
-          "exit": "约剩 6 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+          "exit": "约剩 5 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
           "sector": "有色金属",
           "etf_code": "512400",
           "etf_name": "有色金属ETF南方",
@@ -5937,10 +5937,10 @@
           "weight_target": 0.2996,
           "weight_hint": "30%",
           "why": "卫星持仓中，不重叠新开",
-          "days_held": 2,
-          "days_remaining": 6,
+          "days_held": 3,
+          "days_remaining": 5,
           "entry": "—",
-          "exit": "约剩 6 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+          "exit": "约剩 5 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
           "sector": "煤炭",
           "etf_code": "515220",
           "etf_name": "煤炭ETF国泰",
@@ -5962,10 +5962,10 @@
           "weight_target": 0.1902,
           "weight_hint": "19%",
           "why": "卫星持仓中，不重叠新开",
-          "days_held": 2,
-          "days_remaining": 6,
+          "days_held": 3,
+          "days_remaining": 5,
           "entry": "—",
-          "exit": "约剩 6 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+          "exit": "约剩 5 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
           "sector": "基础化工",
           "etf_code": "516020",
           "etf_name": "化工ETF华宝",
@@ -5987,10 +5987,10 @@
           "weight_target": 0.136,
           "weight_hint": "14%",
           "why": "卫星持仓中，不重叠新开",
-          "days_held": 2,
-          "days_remaining": 6,
+          "days_held": 3,
+          "days_remaining": 5,
           "entry": "—",
-          "exit": "约剩 6 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+          "exit": "约剩 5 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
           "sector": "电力设备",
           "etf_code": "516850",
           "etf_name": "新能源ETF华夏",
@@ -6167,10 +6167,10 @@
           "weight_target": 0.3741,
           "weight_hint": "37%",
           "why": "卫星持仓中，不重叠新开",
-          "days_held": 2,
-          "days_remaining": 6,
+          "days_held": 3,
+          "days_remaining": 5,
           "entry": "—",
-          "exit": "约剩 6 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+          "exit": "约剩 5 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
           "sector": "有色金属",
           "etf_code": "512400",
           "etf_name": "有色金属ETF南方",
@@ -6192,10 +6192,10 @@
           "weight_target": 0.2996,
           "weight_hint": "30%",
           "why": "卫星持仓中，不重叠新开",
-          "days_held": 2,
-          "days_remaining": 6,
+          "days_held": 3,
+          "days_remaining": 5,
           "entry": "—",
-          "exit": "约剩 6 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+          "exit": "约剩 5 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
           "sector": "煤炭",
           "etf_code": "515220",
           "etf_name": "煤炭ETF国泰",
@@ -6217,10 +6217,10 @@
           "weight_target": 0.1902,
           "weight_hint": "19%",
           "why": "卫星持仓中，不重叠新开",
-          "days_held": 2,
-          "days_remaining": 6,
+          "days_held": 3,
+          "days_remaining": 5,
           "entry": "—",
-          "exit": "约剩 6 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+          "exit": "约剩 5 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
           "sector": "基础化工",
           "etf_code": "516020",
           "etf_name": "化工ETF华宝",
@@ -6242,10 +6242,10 @@
           "weight_target": 0.136,
           "weight_hint": "14%",
           "why": "卫星持仓中，不重叠新开",
-          "days_held": 2,
-          "days_remaining": 6,
+          "days_held": 3,
+          "days_remaining": 5,
           "entry": "—",
-          "exit": "约剩 6 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
+          "exit": "约剩 5 日；收益≤-3%止损 / ≥4%止盈 / 事件退出",
           "sector": "电力设备",
           "etf_code": "516850",
           "etf_name": "新能源ETF华夏",
@@ -9092,8 +9092,8 @@
     "title": "Flex ETF daily marks (EOD)",
     "policy": "SIM_ENTRY_OPEN_MARK_CLOSE",
     "policy_cn": "模拟仓专业口径：入场价=入场日开盘价；盯市价=as_of收盘价；不做盘中轮询；与策略/回测日频一致。",
-    "as_of": "2026-12-15",
-    "start": "2026-08-17",
+    "as_of": "2026-12-16",
+    "start": "2026-08-18",
     "source": "AKSHARE_FUND_ETF_HIST_EM",
     "fetch_workers": 4,
     "not_broker_feed": true,
@@ -9141,15 +9141,11 @@
     "code_count": 29,
     "missing_codes": [],
     "stale_codes": [],
-    "complete_as_of": "2026-12-15",
+    "complete_as_of": "2026-12-16",
     "coverage_missing_codes": [],
-    "coverage_stale_codes": [
-      "512580",
-      "515880",
-      "516110"
-    ],
-    "coverage_complete_as_of": "2026-12-14",
-    "quality": "OK_FINAL_QUOTE_PENDING_DAILY_CONFIRMATION",
+    "coverage_stale_codes": [],
+    "coverage_complete_as_of": "2026-12-16",
+    "quality": "OK",
     "by_code": {
       "159666": {
         "etf_code": "159666",
@@ -10155,11 +10151,17 @@
             "close": 0.998,
             "high": 1.003,
             "low": 0.993
+          },
+          "2026-12-16": {
+            "open": 0.995,
+            "close": 0.989,
+            "high": 0.996,
+            "low": 0.986
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
+        "last": "2026-12-16",
         "fresh_for_as_of": true
       },
       "159697": {
@@ -11166,11 +11168,17 @@
             "close": 1.211,
             "high": 1.215,
             "low": 1.197
+          },
+          "2026-12-16": {
+            "open": 1.206,
+            "close": 1.206,
+            "high": 1.209,
+            "low": 1.198
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
+        "last": "2026-12-16",
         "fresh_for_as_of": true
       },
       "159730": {
@@ -12177,11 +12185,17 @@
             "close": 1.094,
             "high": 1.102,
             "low": 1.084
+          },
+          "2026-12-16": {
+            "open": 1.092,
+            "close": 1.082,
+            "high": 1.092,
+            "low": 1.081
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
+        "last": "2026-12-16",
         "fresh_for_as_of": true
       },
       "159745": {
@@ -13188,11 +13202,17 @@
             "close": 0.489,
             "high": 0.494,
             "low": 0.486
+          },
+          "2026-12-16": {
+            "open": 0.487,
+            "close": 0.485,
+            "high": 0.487,
+            "low": 0.481
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
+        "last": "2026-12-16",
         "fresh_for_as_of": true
       },
       "159766": {
@@ -14199,11 +14219,17 @@
             "close": 0.559,
             "high": 0.572,
             "low": 0.556
+          },
+          "2026-12-16": {
+            "open": 0.554,
+            "close": 0.543,
+            "high": 0.557,
+            "low": 0.542
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
+        "last": "2026-12-16",
         "fresh_for_as_of": true
       },
       "159886": {
@@ -15210,11 +15236,17 @@
             "close": 0.709,
             "high": 0.711,
             "low": 0.704
+          },
+          "2026-12-16": {
+            "open": 0.703,
+            "close": 0.714,
+            "high": 0.714,
+            "low": 0.703
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
+        "last": "2026-12-16",
         "fresh_for_as_of": true
       },
       "159928": {
@@ -16221,15 +16253,18 @@
             "close": 0.744,
             "high": 0.757,
             "low": 0.742
+          },
+          "2026-12-16": {
+            "open": 0.742,
+            "close": 0.732,
+            "high": 0.744,
+            "low": 0.731
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
-        "fresh_for_as_of": true,
-        "bar_sources": {
-          "2026-12-15": "TENCENT_ETF_FINAL_QUOTE"
-        }
+        "last": "2026-12-16",
+        "fresh_for_as_of": true
       },
       "159995": {
         "etf_code": "159995",
@@ -17235,11 +17270,17 @@
             "close": 0.877,
             "high": 0.885,
             "low": 0.85
+          },
+          "2026-12-16": {
+            "open": 0.869,
+            "close": 0.885,
+            "high": 0.885,
+            "low": 0.862
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
+        "last": "2026-12-16",
         "fresh_for_as_of": true
       },
       "159998": {
@@ -18246,11 +18287,17 @@
             "close": 0.817,
             "high": 0.82,
             "low": 0.807
+          },
+          "2026-12-16": {
+            "open": 0.812,
+            "close": 0.82,
+            "high": 0.82,
+            "low": 0.808
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
+        "last": "2026-12-16",
         "fresh_for_as_of": true
       },
       "510300": {
@@ -19257,11 +19304,17 @@
             "close": 4.065,
             "high": 4.08,
             "low": 4.048
+          },
+          "2026-12-16": {
+            "open": 4.045,
+            "close": 4.077,
+            "high": 4.079,
+            "low": 4.038
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
+        "last": "2026-12-16",
         "fresh_for_as_of": true
       },
       "512010": {
@@ -20268,11 +20321,17 @@
             "close": 0.385,
             "high": 0.389,
             "low": 0.384
+          },
+          "2026-12-16": {
+            "open": 0.384,
+            "close": 0.386,
+            "high": 0.388,
+            "low": 0.381
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
+        "last": "2026-12-16",
         "fresh_for_as_of": true
       },
       "512200": {
@@ -21279,11 +21338,17 @@
             "close": 1.076,
             "high": 1.086,
             "low": 1.069
+          },
+          "2026-12-16": {
+            "open": 1.072,
+            "close": 1.067,
+            "high": 1.072,
+            "low": 1.057
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
+        "last": "2026-12-16",
         "fresh_for_as_of": true
       },
       "512400": {
@@ -22290,11 +22355,17 @@
             "close": 1.325,
             "high": 1.332,
             "low": 1.305
+          },
+          "2026-12-16": {
+            "open": 1.32,
+            "close": 1.337,
+            "high": 1.337,
+            "low": 1.316
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
+        "last": "2026-12-16",
         "fresh_for_as_of": true
       },
       "512430": {
@@ -23223,11 +23294,17 @@
             "close": 0.872,
             "high": 0.877,
             "low": 0.869
+          },
+          "2026-12-16": {
+            "open": 0.868,
+            "close": 0.865,
+            "high": 0.869,
+            "low": 0.861
           }
         },
-        "bar_count": 154,
+        "bar_count": 155,
         "first": "2026-04-30",
-        "last": "2026-12-15",
+        "last": "2026-12-16",
         "fresh_for_as_of": true
       },
       "512580": {
@@ -24228,12 +24305,24 @@
             "close": 0.952,
             "high": 0.955,
             "low": 0.942
+          },
+          "2026-12-15": {
+            "open": 0.947,
+            "close": 0.952,
+            "high": 0.955,
+            "low": 0.943
+          },
+          "2026-12-16": {
+            "open": 0.952,
+            "close": 0.958,
+            "high": 0.958,
+            "low": 0.945
           }
         },
-        "bar_count": 166,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-14",
-        "fresh_for_as_of": false
+        "last": "2026-12-16",
+        "fresh_for_as_of": true
       },
       "512660": {
         "etf_code": "512660",
@@ -25239,11 +25328,17 @@
             "close": 0.955,
             "high": 0.961,
             "low": 0.948
+          },
+          "2026-12-16": {
+            "open": 0.948,
+            "close": 0.958,
+            "high": 0.958,
+            "low": 0.941
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
+        "last": "2026-12-16",
         "fresh_for_as_of": true
       },
       "512800": {
@@ -26250,11 +26345,17 @@
             "close": 0.892,
             "high": 0.9,
             "low": 0.891
+          },
+          "2026-12-16": {
+            "open": 0.891,
+            "close": 0.893,
+            "high": 0.898,
+            "low": 0.89
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
+        "last": "2026-12-16",
         "fresh_for_as_of": true
       },
       "512880": {
@@ -27261,11 +27362,17 @@
             "close": 0.964,
             "high": 0.969,
             "low": 0.961
+          },
+          "2026-12-16": {
+            "open": 0.961,
+            "close": 0.962,
+            "high": 0.963,
+            "low": 0.957
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
+        "last": "2026-12-16",
         "fresh_for_as_of": true
       },
       "512980": {
@@ -28272,15 +28379,18 @@
             "close": 0.752,
             "high": 0.762,
             "low": 0.749
+          },
+          "2026-12-16": {
+            "open": 0.748,
+            "close": 0.749,
+            "high": 0.753,
+            "low": 0.741
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
-        "fresh_for_as_of": true,
-        "bar_sources": {
-          "2026-12-15": "TENCENT_ETF_FINAL_QUOTE"
-        }
+        "last": "2026-12-16",
+        "fresh_for_as_of": true
       },
       "513180": {
         "etf_code": "513180",
@@ -29286,11 +29396,17 @@
             "close": 0.448,
             "high": 0.451,
             "low": 0.446
+          },
+          "2026-12-16": {
+            "open": 0.444,
+            "close": 0.443,
+            "high": 0.444,
+            "low": 0.437
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
+        "last": "2026-12-16",
         "fresh_for_as_of": true
       },
       "515210": {
@@ -30297,11 +30413,17 @@
             "close": 1.025,
             "high": 1.03,
             "low": 1.016
+          },
+          "2026-12-16": {
+            "open": 1.025,
+            "close": 1.024,
+            "high": 1.025,
+            "low": 1.015
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
+        "last": "2026-12-16",
         "fresh_for_as_of": true
       },
       "515220": {
@@ -31308,15 +31430,18 @@
             "close": 1.2,
             "high": 1.209,
             "low": 1.186
+          },
+          "2026-12-16": {
+            "open": 1.2,
+            "close": 1.222,
+            "high": 1.228,
+            "low": 1.197
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
-        "fresh_for_as_of": true,
-        "bar_sources": {
-          "2026-12-15": "TENCENT_ETF_FINAL_QUOTE"
-        }
+        "last": "2026-12-16",
+        "fresh_for_as_of": true
       },
       "515710": {
         "etf_code": "515710",
@@ -32322,11 +32447,17 @@
             "close": 0.557,
             "high": 0.566,
             "low": 0.554
+          },
+          "2026-12-16": {
+            "open": 0.555,
+            "close": 0.547,
+            "high": 0.555,
+            "low": 0.546
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
+        "last": "2026-12-16",
         "fresh_for_as_of": true
       },
       "515880": {
@@ -33327,12 +33458,24 @@
             "close": 0.406,
             "high": 0.412,
             "low": 0.399
+          },
+          "2026-12-15": {
+            "open": 0.399,
+            "close": 0.409,
+            "high": 0.411,
+            "low": 0.396
+          },
+          "2026-12-16": {
+            "open": 0.403,
+            "close": 0.42,
+            "high": 0.42,
+            "low": 0.4
           }
         },
-        "bar_count": 166,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-14",
-        "fresh_for_as_of": false
+        "last": "2026-12-16",
+        "fresh_for_as_of": true
       },
       "516020": {
         "etf_code": "516020",
@@ -34338,15 +34481,18 @@
             "close": 0.71,
             "high": 0.712,
             "low": 0.699
+          },
+          "2026-12-16": {
+            "open": 0.707,
+            "close": 0.709,
+            "high": 0.71,
+            "low": 0.704
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
-        "fresh_for_as_of": true,
-        "bar_sources": {
-          "2026-12-15": "TENCENT_ETF_FINAL_QUOTE"
-        }
+        "last": "2026-12-16",
+        "fresh_for_as_of": true
       },
       "516110": {
         "etf_code": "516110",
@@ -35346,12 +35492,24 @@
             "close": 1.051,
             "high": 1.065,
             "low": 1.023
+          },
+          "2026-12-15": {
+            "open": 1.049,
+            "close": 1.071,
+            "high": 1.073,
+            "low": 1.048
+          },
+          "2026-12-16": {
+            "open": 1.069,
+            "close": 1.066,
+            "high": 1.069,
+            "low": 1.056
           }
         },
-        "bar_count": 166,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-14",
-        "fresh_for_as_of": false
+        "last": "2026-12-16",
+        "fresh_for_as_of": true
       },
       "516670": {
         "etf_code": "516670",
@@ -36357,11 +36515,17 @@
             "close": 0.616,
             "high": 0.622,
             "low": 0.615
+          },
+          "2026-12-16": {
+            "open": 0.615,
+            "close": 0.609,
+            "high": 0.618,
+            "low": 0.608
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
+        "last": "2026-12-16",
         "fresh_for_as_of": true
       },
       "516850": {
@@ -37368,15 +37532,18 @@
             "close": 0.679,
             "high": 0.68,
             "low": 0.669
+          },
+          "2026-12-16": {
+            "open": 0.673,
+            "close": 0.684,
+            "high": 0.684,
+            "low": 0.671
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
-        "fresh_for_as_of": true,
-        "bar_sources": {
-          "2026-12-15": "TENCENT_ETF_FINAL_QUOTE"
-        }
+        "last": "2026-12-16",
+        "fresh_for_as_of": true
       },
       "560620": {
         "etf_code": "560620",
@@ -38379,21 +38546,27 @@
           },
           "2026-12-15": {
             "open": 0.961,
-            "close": 0.962,
+            "close": 0.958,
             "high": 0.965,
             "low": 0.957
+          },
+          "2026-12-16": {
+            "open": 0.953,
+            "close": 0.955,
+            "high": 0.958,
+            "low": 0.951
           }
         },
-        "bar_count": 167,
+        "bar_count": 168,
         "first": "2026-04-13",
-        "last": "2026-12-15",
+        "last": "2026-12-16",
         "fresh_for_as_of": true
       }
     },
-    "updated_at": "2026-12-15T07:47:00+00:00",
+    "updated_at": "2026-12-16T03:10:18+00:00",
     "published_bar_preservation": {
       "status": "used",
-      "candidate_as_of": "2026-12-15",
+      "candidate_as_of": "2026-12-16",
       "codes": [
         "159666",
         "159697",
@@ -38512,7 +38685,8 @@
           "2026-08-11",
           "2026-08-12",
           "2026-08-13",
-          "2026-08-14"
+          "2026-08-14",
+          "2026-08-17"
         ],
         "159697": [
           "2026-04-13",
@@ -38600,7 +38774,8 @@
           "2026-08-11",
           "2026-08-12",
           "2026-08-13",
-          "2026-08-14"
+          "2026-08-14",
+          "2026-08-17"
         ],
         "159730": [
           "2026-04-13",
@@ -38688,7 +38863,8 @@
           "2026-08-11",
           "2026-08-12",
           "2026-08-13",
-          "2026-08-14"
+          "2026-08-14",
+          "2026-08-17"
         ],
         "159745": [
           "2026-04-13",
@@ -38776,7 +38952,8 @@
           "2026-08-11",
           "2026-08-12",
           "2026-08-13",
-          "2026-08-14"
+          "2026-08-14",
+          "2026-08-17"
         ],
         "159766": [
           "2026-04-13",
@@ -38864,7 +39041,8 @@
           "2026-08-11",
           "2026-08-12",
           "2026-08-13",
-          "2026-08-14"
+          "2026-08-14",
+          "2026-08-17"
         ],
         "159886": [
           "2026-04-13",
@@ -38952,7 +39130,8 @@
           "2026-08-11",
           "2026-08-12",
           "2026-08-13",
-          "2026-08-14"
+          "2026-08-14",
+          "2026-08-17"
         ],
         "159928": [
           "2026-04-13",
@@ -39041,7 +39220,7 @@
           "2026-08-12",
           "2026-08-13",
           "2026-08-14",
-          "2026-12-15"
+          "2026-08-17"
         ],
         "159995": [
           "2026-04-13",
@@ -39129,7 +39308,8 @@
           "2026-08-11",
           "2026-08-12",
           "2026-08-13",
-          "2026-08-14"
+          "2026-08-14",
+          "2026-08-17"
         ],
         "159998": [
           "2026-04-13",
@@ -39217,7 +39397,8 @@
           "2026-08-11",
           "2026-08-12",
           "2026-08-13",
-          "2026-08-14"
+          "2026-08-14",
+          "2026-08-17"
         ],
         "510300": [
           "2026-04-13",
@@ -39305,7 +39486,8 @@
           "2026-08-11",
           "2026-08-12",
           "2026-08-13",
-          "2026-08-14"
+          "2026-08-14",
+          "2026-08-17"
         ],
         "512010": [
           "2026-04-13",
@@ -39394,7 +39576,7 @@
           "2026-08-12",
           "2026-08-13",
           "2026-08-14",
-          "2026-12-15"
+          "2026-08-17"
         ],
         "512200": [
           "2026-04-13",
@@ -39482,7 +39664,8 @@
           "2026-08-11",
           "2026-08-12",
           "2026-08-13",
-          "2026-08-14"
+          "2026-08-14",
+          "2026-08-17"
         ],
         "512400": [
           "2026-04-13",
@@ -39570,7 +39753,8 @@
           "2026-08-11",
           "2026-08-12",
           "2026-08-13",
-          "2026-08-14"
+          "2026-08-14",
+          "2026-08-17"
         ],
         "512430": [
           "2026-04-30",
@@ -39646,7 +39830,7 @@
           "2026-08-12",
           "2026-08-13",
           "2026-08-14",
-          "2026-12-15"
+          "2026-08-17"
         ],
         "512580": [
           "2026-04-13",
@@ -39734,7 +39918,8 @@
           "2026-08-11",
           "2026-08-12",
           "2026-08-13",
-          "2026-08-14"
+          "2026-08-14",
+          "2026-08-17"
         ],
         "512660": [
           "2026-04-13",
@@ -39822,7 +40007,8 @@
           "2026-08-11",
           "2026-08-12",
           "2026-08-13",
-          "2026-08-14"
+          "2026-08-14",
+          "2026-08-17"
         ],
         "512800": [
           "2026-04-13",
@@ -39911,7 +40097,7 @@
           "2026-08-12",
           "2026-08-13",
           "2026-08-14",
-          "2026-12-15"
+          "2026-08-17"
         ],
         "512880": [
           "2026-04-13",
@@ -40000,7 +40186,7 @@
           "2026-08-12",
           "2026-08-13",
           "2026-08-14",
-          "2026-12-15"
+          "2026-08-17"
         ],
         "512980": [
           "2026-04-13",
@@ -40089,7 +40275,7 @@
           "2026-08-12",
           "2026-08-13",
           "2026-08-14",
-          "2026-12-15"
+          "2026-08-17"
         ],
         "513180": [
           "2026-04-13",
@@ -40178,7 +40364,7 @@
           "2026-08-12",
           "2026-08-13",
           "2026-08-14",
-          "2026-12-15"
+          "2026-08-17"
         ],
         "515210": [
           "2026-04-13",
@@ -40267,7 +40453,7 @@
           "2026-08-12",
           "2026-08-13",
           "2026-08-14",
-          "2026-12-15"
+          "2026-08-17"
         ],
         "515220": [
           "2026-04-13",
@@ -40356,7 +40542,7 @@
           "2026-08-12",
           "2026-08-13",
           "2026-08-14",
-          "2026-12-15"
+          "2026-08-17"
         ],
         "515710": [
           "2026-04-13",
@@ -40445,7 +40631,7 @@
           "2026-08-12",
           "2026-08-13",
           "2026-08-14",
-          "2026-12-15"
+          "2026-08-17"
         ],
         "515880": [
           "2026-04-13",
@@ -40533,7 +40719,8 @@
           "2026-08-11",
           "2026-08-12",
           "2026-08-13",
-          "2026-08-14"
+          "2026-08-14",
+          "2026-08-17"
         ],
         "516020": [
           "2026-04-13",
@@ -40622,7 +40809,7 @@
           "2026-08-12",
           "2026-08-13",
           "2026-08-14",
-          "2026-12-15"
+          "2026-08-17"
         ],
         "516110": [
           "2026-04-13",
@@ -40710,7 +40897,8 @@
           "2026-08-11",
           "2026-08-12",
           "2026-08-13",
-          "2026-08-14"
+          "2026-08-14",
+          "2026-08-17"
         ],
         "516670": [
           "2026-04-13",
@@ -40799,7 +40987,7 @@
           "2026-08-12",
           "2026-08-13",
           "2026-08-14",
-          "2026-12-15"
+          "2026-08-17"
         ],
         "516850": [
           "2026-04-13",
@@ -40888,7 +41076,7 @@
           "2026-08-12",
           "2026-08-13",
           "2026-08-14",
-          "2026-12-15"
+          "2026-08-17"
         ],
         "560620": [
           "2026-04-13",
@@ -40977,48 +41165,8 @@
           "2026-08-12",
           "2026-08-13",
           "2026-08-14",
-          "2026-12-15"
+          "2026-08-17"
         ]
-      }
-    },
-    "eod_completion_source": "PRESERVED_POST_CLOSE_FINAL_QUOTE",
-    "final_quote_fallback": {
-      "trade_date": "2026-12-15",
-      "status": "complete",
-      "code_count": 8,
-      "quotes": {
-        "159928": {
-          "source": "TENCENT_ETF_FINAL_QUOTE",
-          "quote_time": "2026-12-15T15:10:45+08:00"
-        },
-        "159998": {
-          "source": "TENCENT_ETF_FINAL_QUOTE",
-          "quote_time": "2026-12-15T15:10:15+08:00"
-        },
-        "510300": {
-          "source": "TENCENT_ETF_FINAL_QUOTE",
-          "quote_time": "2026-12-15T15:10:47+08:00"
-        },
-        "512400": {
-          "source": "TENCENT_ETF_FINAL_QUOTE",
-          "quote_time": "2026-12-15T15:10:47+08:00"
-        },
-        "512980": {
-          "source": "TENCENT_ETF_FINAL_QUOTE",
-          "quote_time": "2026-12-15T15:10:49+08:00"
-        },
-        "515220": {
-          "source": "TENCENT_ETF_FINAL_QUOTE",
-          "quote_time": "2026-12-15T15:10:48+08:00"
-        },
-        "516020": {
-          "source": "TENCENT_ETF_FINAL_QUOTE",
-          "quote_time": "2026-12-15T15:10:39+08:00"
-        },
-        "516850": {
-          "source": "TENCENT_ETF_FINAL_QUOTE",
-          "quote_time": "2026-12-15T15:10:32+08:00"
-        }
       }
     }
   },
@@ -41028,7 +41176,7 @@
     "authoritative": true,
     "coverage_from": "1990-12-19",
     "coverage_through": "2026-12-31",
-    "generated_for": "2026-12-15",
+    "generated_for": "2026-12-16",
     "dates": [
       "2016-12-19",
       "2016-12-20",
@@ -43475,7 +43623,7 @@
     "strategy_id": "FLEX_AGGRESSIVE",
     "mode": "aggressive",
     "as_of": "2026-12-16",
-    "marks_as_of": "2026-12-15",
+    "marks_as_of": "2026-12-16",
     "status": "OFFICIAL_PENDING",
     "headline_cn": "2026-12-16 正式 Flex 策略待生成",
     "items": [],
@@ -44816,9 +44964,9 @@
       "transaction_cost_bps_one_way": 1.0,
       "return_formula": "sum(weight * close / entry_open) / (1 + entry_cost_rate) - 1",
       "status": "CLEAR",
-      "checked_through": "2026-12-15",
-      "latest_return": 0.012950438174773371,
-      "days_held": 2,
+      "checked_through": "2026-12-16",
+      "latest_return": 0.02271018105340339,
+      "days_held": 3,
       "reason_cn": "截至共同 EOD 尚未触发卫星止盈止损"
     },
     "visibility_policy": {
@@ -44830,12 +44978,12 @@
     },
     "data_quality": {
       "report_as_of": "2026-12-16",
-      "strategy_as_of": "2026-12-15",
+      "strategy_as_of": "2026-12-16",
       "strategy_publication_status": "OFFICIAL_PENDING",
       "official_strategy_pending": true,
       "strategy_provisional": true,
-      "marks_as_of": "2026-12-15",
-      "marks_quality": "OK_FINAL_QUOTE_PENDING_DAILY_CONFIRMATION",
+      "marks_as_of": "2026-12-16",
+      "marks_quality": "OK",
       "risk_check_status": "CLEAR",
       "complete": false
     },

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "mode": "aggressive",
   "core": {
     "status": "flat",
@@ -21,8 +21,8 @@
     "entry_signal_date": "2026-12-11",
     "entry_date": "2026-12-14",
     "exit_due_date": "2026-12-23",
-    "days_held": 2,
-    "days_remaining": 6,
+    "days_held": 3,
+    "days_remaining": 5,
     "stage_id": "FALLING_HARD",
     "names": [
       "有色金属",
@@ -1383,9 +1383,9 @@
     "transaction_cost_bps_one_way": 1.0,
     "return_formula": "sum(weight * close / entry_open) / (1 + entry_cost_rate) - 1",
     "status": "CLEAR",
-    "checked_through": "2026-12-15",
-    "latest_return": 0.012950438174773371,
-    "days_held": 2,
+    "checked_through": "2026-12-16",
+    "latest_return": 0.02271018105340339,
+    "days_held": 3,
     "reason_cn": "截至共同 EOD 尚未触发卫星止盈止损"
   }
 }
