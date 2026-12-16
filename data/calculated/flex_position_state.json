@@ -1384,7 +1384,7 @@
     "return_formula": "sum(weight * close / entry_open) / (1 + entry_cost_rate) - 1",
     "status": "CLEAR",
     "checked_through": "2026-12-16",
-    "latest_return": 0.02271018105340339,
+    "latest_return": 0.019358455960036602,
     "days_held": 3,
     "reason_cn": "截至共同 EOD 尚未触发卫星止盈止损"
   }

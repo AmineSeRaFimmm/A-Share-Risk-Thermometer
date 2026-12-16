@@ -37,27 +37,25 @@
   },
   "as_of": "2026-12-16",
   "data_quality": {
-    "risk_source": "OFFICIAL_PLUS_NOWCAST_BRIDGE",
-    "official_as_of": "2026-12-15",
-    "bridged": true,
-    "bridged_dates": [
-      "2026-12-16"
-    ],
-    "bridge_source": "NOWCAST_RT",
-    "note_cn": "策略日期已用指数日历和盘中估算桥接正式风险因子缺口；正式温度历史不受影响。"
+    "risk_source": "OFFICIAL_CLOSE",
+    "official_as_of": "2026-12-16",
+    "bridged": false,
+    "bridged_dates": [],
+    "bridge_source": null,
+    "note_cn": "策略日期与正式风险因子日期一致。"
   },
   "market_state": {
     "trade_date": "2026-12-16",
-    "rt": 52.4,
+    "rt": 50.3,
     "prev_rt": 50.6,
-    "rt_d1": 1.7999999999999972,
-    "rt_d5": -6.899999999999999,
+    "rt_d1": -0.30000000000000426,
+    "rt_d5": -9.0,
     "rt_rollmax_10": 67.5,
-    "hs300_dd60": -0.1190246508594398,
+    "hs300_dd60": -0.120887746039905,
     "regime": "CAUTION",
     "regime_cn": "警戒",
-    "quality": "WARN_QVIX_MISSING|WARN_ROLLOVER_SINGLE_TERM_30D|NOWCAST_BRIDGE",
-    "model_confidence": 81.5
+    "quality": "WARN_QVIX_MISSING",
+    "model_confidence": 86.5
   },
   "active_stage_ids": [
     "FALLING_HARD"
@@ -2795,11 +2793,11 @@
       }
     },
     "market_state": {
-      "rt": 52.4,
-      "rt_d1": 1.7999999999999972,
-      "rt_d5": -6.899999999999999,
-      "hs300_dd60": -0.1190246508594398,
-      "model_confidence": 81.5,
+      "rt": 50.3,
+      "rt_d1": -0.30000000000000426,
+      "rt_d5": -9.0,
+      "hs300_dd60": -0.120887746039905,
+      "model_confidence": 86.5,
       "regime_cn": "警戒"
     },
     "active_stages": [
@@ -4194,7 +4192,7 @@
         "return_formula": "sum(weight * close / entry_open) / (1 + entry_cost_rate) - 1",
         "status": "CLEAR",
         "checked_through": "2026-12-16",
-        "latest_return": 0.02271018105340339,
+        "latest_return": 0.019358455960036602,
         "days_held": 3,
         "reason_cn": "截至共同 EOD 尚未触发卫星止盈止损"
       }
