@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "revision": "cfe8332f52585527bc3486716ce84f879f31d8626fa2aa548c4d519c789cf331",
-  "built_at": "2026-12-18T00:35:05+08:00",
+  "revision": "c25e7e8880e07f5231a91e1d41a42f4eec98671aa7f3f94c897d83c867e7629e",
+  "built_at": "2026-12-18T14:34:39+08:00",
   "strategy_as_of": "2026-12-17",
   "marks_as_of": "2026-12-17",
   "marks_quality": "OK",
-  "strategy_publication_status": "CURRENT",
-  "official_strategy_pending": false,
+  "strategy_publication_status": "OFFICIAL_PENDING",
+  "official_strategy_pending": true,
   "calendar_coverage_through": "2026-12-31",
   "stage_playbook": {
     "title": "风险温度分阶段交易指令（严格研究版）",
@@ -43822,10 +43822,10 @@
     "schema_version": 2,
     "strategy_id": "FLEX_AGGRESSIVE",
     "mode": "aggressive",
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "marks_as_of": "2026-12-17",
-    "status": "HOLD",
-    "headline_cn": "今日无新动作，维持策略持仓",
+    "status": "OFFICIAL_PENDING",
+    "headline_cn": "2026-12-18 正式 Flex 策略待生成",
     "items": [],
     "execution_events": [
       {
@@ -45177,15 +45177,15 @@
       "label_cn": "信号交易日至执行交易日收盘"
     },
     "data_quality": {
-      "report_as_of": "2026-12-17",
+      "report_as_of": "2026-12-18",
       "strategy_as_of": "2026-12-17",
-      "strategy_publication_status": "CURRENT",
-      "official_strategy_pending": false,
+      "strategy_publication_status": "OFFICIAL_PENDING",
+      "official_strategy_pending": true,
       "strategy_provisional": false,
       "marks_as_of": "2026-12-17",
       "marks_quality": "OK",
       "risk_check_status": "CLEAR",
-      "complete": true
+      "complete": false
     },
     "provenance": {
       "source": "FLEX_ENGINE_ATOMIC_SNAPSHOT",
