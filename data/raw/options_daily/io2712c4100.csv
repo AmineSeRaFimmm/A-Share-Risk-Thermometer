@@ -1,0 +1,2 @@
+date,open,high,low,close,volume,contract,month,cp,strike,source,fetch_time
+2026-12-21,131.0,134.8,128.4,132.4,34.0,io2712c4100,2027-12,C,4100,CFFEX_RTJ_XML,2026-12-21T17:12:20
