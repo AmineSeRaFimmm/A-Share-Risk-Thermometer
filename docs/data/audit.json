@@ -1,8 +1,8 @@
 {
-  "trade_date": "2026-12-18",
-  "temperature_mode": "OFFICIAL_CLOSE",
+  "trade_date": "2026-12-21",
+  "temperature_mode": "CLOSE_PENDING",
   "data_health": {
-    "options_history": "OK",
+    "options_history": "WARN",
     "options_realtime": "OK",
     "qvix": "WARN",
     "indices": "OK",
@@ -15,21 +15,28 @@
     "usable_nowcast": true,
     "usable_gap_fill": true,
     "note": "normal two-term interpolation",
-    "avix_mid": 17.4275
+    "avix_mid": 17.2989
   },
   "nowcast": {
-    "active": false,
-    "reason_cn": "盘中 nowcast 未激活；正式收盘优先官方 AVIX"
+    "active": true,
+    "quality": "OK_CLOSE_PENDING|OK_REALTIME_AVIX_ESTIMATE|WARN_QVIX_REALTIME_PROXY|WARN_INDEX_TIME_UNVERIFIED|WARN_OFFICIAL_AVIX_MISSING",
+    "risk_temperature": 42.8,
+    "baseline_trade_date": "2026-12-18",
+    "method": "Estimated close from realtime volatility and index factors; official close history remains separate"
   },
   "model_confidence": {
-    "score": 86.5,
-    "coverage_score": 88.0,
-    "data_quality_score": 98.3,
+    "score": 76.0,
+    "coverage_score": 100.0,
+    "data_quality_score": 76.0,
     "grade": "MEDIUM",
-    "missing_components": "QVIX"
+    "missing_components": "QVIX_PROXY"
   },
   "warnings": [
-    "WARN_QVIX_MISSING"
+    "OK_CLOSE_PENDING",
+    "OK_REALTIME_AVIX_ESTIMATE",
+    "WARN_INDEX_TIME_UNVERIFIED",
+    "WARN_OFFICIAL_AVIX_MISSING",
+    "WARN_QVIX_REALTIME_PROXY"
   ],
-  "last_successful_update": "2026-12-19T00:15:34+08:00"
+  "last_successful_update": "2026-12-21T15:15:38+08:00"
 }
