@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "revision": "5a1641e29732a7950a8ca7265fdb68c3dcf2cb318d6a74a2b1d038302e3ba540",
-  "built_at": "2026-12-22T03:54:00+08:00",
+  "revision": "d5b58a1367d7277fc2303d7f8d62f4c9ff5aa9e1a5401a92b6457bc366d9aa30",
+  "built_at": "2026-12-22T23:18:16+08:00",
   "strategy_as_of": "2026-12-21",
-  "marks_as_of": "2026-12-21",
+  "marks_as_of": "2026-12-22",
   "marks_quality": "OK",
   "strategy_publication_status": "OFFICIAL_PENDING",
   "official_strategy_pending": true,
@@ -9090,10 +9090,10 @@
     "title": "Flex ETF daily marks (EOD)",
     "policy": "SIM_ENTRY_OPEN_MARK_CLOSE",
     "policy_cn": "模拟仓专业口径：入场价=入场日开盘价；盯市价=as_of收盘价；不做盘中轮询；与策略/回测日频一致。",
-    "as_of": "2026-12-21",
-    "start": "2026-08-23",
+    "as_of": "2026-12-22",
+    "start": "2026-08-24",
     "source": "AKSHARE_FUND_ETF_HIST_EM",
-    "fetch_workers": 4,
+    "fetch_workers": 1,
     "not_broker_feed": true,
     "required_codes": [
       "159928",
@@ -9139,10 +9139,10 @@
     "code_count": 29,
     "missing_codes": [],
     "stale_codes": [],
-    "complete_as_of": "2026-12-21",
+    "complete_as_of": "2026-12-22",
     "coverage_missing_codes": [],
     "coverage_stale_codes": [],
-    "coverage_complete_as_of": "2026-12-21",
+    "coverage_complete_as_of": "2026-12-22",
     "quality": "OK",
     "by_code": {
       "159666": {
@@ -10173,11 +10173,17 @@
             "close": 0.99,
             "high": 0.997,
             "low": 0.987
+          },
+          "2026-12-22": {
+            "open": 0.989,
+            "close": 0.997,
+            "high": 0.999,
+            "low": 0.986
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "159697": {
@@ -11208,11 +11214,17 @@
             "close": 1.225,
             "high": 1.232,
             "low": 1.217
+          },
+          "2026-12-22": {
+            "open": 1.223,
+            "close": 1.232,
+            "high": 1.237,
+            "low": 1.222
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "159730": {
@@ -12243,11 +12255,17 @@
             "close": 1.08,
             "high": 1.083,
             "low": 1.076
+          },
+          "2026-12-22": {
+            "open": 1.081,
+            "close": 1.076,
+            "high": 1.081,
+            "low": 1.074
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "159745": {
@@ -13278,11 +13296,17 @@
             "close": 0.48,
             "high": 0.481,
             "low": 0.475
+          },
+          "2026-12-22": {
+            "open": 0.479,
+            "close": 0.477,
+            "high": 0.48,
+            "low": 0.475
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "159766": {
@@ -14313,11 +14337,17 @@
             "close": 0.552,
             "high": 0.553,
             "low": 0.545
+          },
+          "2026-12-22": {
+            "open": 0.552,
+            "close": 0.55,
+            "high": 0.553,
+            "low": 0.546
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "159886": {
@@ -15348,11 +15378,17 @@
             "close": 0.712,
             "high": 0.715,
             "low": 0.702
+          },
+          "2026-12-22": {
+            "open": 0.719,
+            "close": 0.709,
+            "high": 0.72,
+            "low": 0.708
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "159928": {
@@ -16383,11 +16419,17 @@
             "close": 0.724,
             "high": 0.728,
             "low": 0.718
+          },
+          "2026-12-22": {
+            "open": 0.722,
+            "close": 0.733,
+            "high": 0.733,
+            "low": 0.719
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "159995": {
@@ -17418,11 +17460,17 @@
             "close": 0.869,
             "high": 0.881,
             "low": 0.867
+          },
+          "2026-12-22": {
+            "open": 0.865,
+            "close": 0.831,
+            "high": 0.873,
+            "low": 0.83
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "159998": {
@@ -18453,11 +18501,17 @@
             "close": 0.841,
             "high": 0.845,
             "low": 0.808
+          },
+          "2026-12-22": {
+            "open": 0.843,
+            "close": 0.82,
+            "high": 0.843,
+            "low": 0.812
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "510300": {
@@ -19488,11 +19542,17 @@
             "close": 4.065,
             "high": 4.09,
             "low": 4.063
+          },
+          "2026-12-22": {
+            "open": 4.06,
+            "close": 4.032,
+            "high": 4.072,
+            "low": 4.027
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "512010": {
@@ -20523,11 +20583,17 @@
             "close": 0.387,
             "high": 0.387,
             "low": 0.382
+          },
+          "2026-12-22": {
+            "open": 0.386,
+            "close": 0.385,
+            "high": 0.387,
+            "low": 0.383
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "512200": {
@@ -21558,11 +21624,17 @@
             "close": 1.057,
             "high": 1.058,
             "low": 1.039
+          },
+          "2026-12-22": {
+            "open": 1.053,
+            "close": 1.046,
+            "high": 1.055,
+            "low": 1.03
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "512400": {
@@ -22593,11 +22665,17 @@
             "close": 1.327,
             "high": 1.337,
             "low": 1.315
+          },
+          "2026-12-22": {
+            "open": 1.322,
+            "close": 1.322,
+            "high": 1.336,
+            "low": 1.316
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "512430": {
@@ -23550,11 +23628,17 @@
             "close": 0.862,
             "high": 0.863,
             "low": 0.85
+          },
+          "2026-12-22": {
+            "open": 0.866,
+            "close": 0.859,
+            "high": 0.866,
+            "low": 0.857
           }
         },
-        "bar_count": 158,
+        "bar_count": 159,
         "first": "2026-04-30",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "512580": {
@@ -24585,11 +24669,17 @@
             "close": 0.949,
             "high": 0.952,
             "low": 0.937
+          },
+          "2026-12-22": {
+            "open": 0.95,
+            "close": 0.942,
+            "high": 0.958,
+            "low": 0.939
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "512660": {
@@ -25620,11 +25710,17 @@
             "close": 0.979,
             "high": 0.982,
             "low": 0.948
+          },
+          "2026-12-22": {
+            "open": 0.976,
+            "close": 0.962,
+            "high": 0.981,
+            "low": 0.961
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "512800": {
@@ -26655,11 +26751,17 @@
             "close": 0.886,
             "high": 0.897,
             "low": 0.886
+          },
+          "2026-12-22": {
+            "open": 0.887,
+            "close": 0.899,
+            "high": 0.899,
+            "low": 0.883
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "512880": {
@@ -27690,11 +27792,17 @@
             "close": 0.963,
             "high": 0.966,
             "low": 0.954
+          },
+          "2026-12-22": {
+            "open": 0.962,
+            "close": 0.959,
+            "high": 0.964,
+            "low": 0.958
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "512980": {
@@ -28725,11 +28833,17 @@
             "close": 0.766,
             "high": 0.767,
             "low": 0.732
+          },
+          "2026-12-22": {
+            "open": 0.76,
+            "close": 0.753,
+            "high": 0.761,
+            "low": 0.748
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "513180": {
@@ -29760,11 +29874,17 @@
             "close": 0.455,
             "high": 0.457,
             "low": 0.445
+          },
+          "2026-12-22": {
+            "open": 0.452,
+            "close": 0.445,
+            "high": 0.455,
+            "low": 0.445
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "515210": {
@@ -30795,11 +30915,17 @@
             "close": 1.018,
             "high": 1.018,
             "low": 1.006
+          },
+          "2026-12-22": {
+            "open": 1.018,
+            "close": 1.008,
+            "high": 1.019,
+            "low": 1.007
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "515220": {
@@ -31830,11 +31956,17 @@
             "close": 1.21,
             "high": 1.238,
             "low": 1.208
+          },
+          "2026-12-22": {
+            "open": 1.212,
+            "close": 1.215,
+            "high": 1.216,
+            "low": 1.202
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "515710": {
@@ -32865,11 +32997,17 @@
             "close": 0.544,
             "high": 0.547,
             "low": 0.539
+          },
+          "2026-12-22": {
+            "open": 0.544,
+            "close": 0.551,
+            "high": 0.551,
+            "low": 0.539
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "515880": {
@@ -33900,11 +34038,17 @@
             "close": 0.423,
             "high": 0.427,
             "low": 0.418
+          },
+          "2026-12-22": {
+            "open": 0.42,
+            "close": 0.393,
+            "high": 0.424,
+            "low": 0.393
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "516020": {
@@ -34935,11 +35079,17 @@
             "close": 0.707,
             "high": 0.711,
             "low": 0.702
+          },
+          "2026-12-22": {
+            "open": 0.708,
+            "close": 0.705,
+            "high": 0.712,
+            "low": 0.702
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "516110": {
@@ -35970,11 +36120,17 @@
             "close": 1.071,
             "high": 1.071,
             "low": 1.047
+          },
+          "2026-12-22": {
+            "open": 1.069,
+            "close": 1.073,
+            "high": 1.084,
+            "low": 1.065
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "516670": {
@@ -37005,11 +37161,17 @@
             "close": 0.602,
             "high": 0.602,
             "low": 0.592
+          },
+          "2026-12-22": {
+            "open": 0.6,
+            "close": 0.601,
+            "high": 0.603,
+            "low": 0.598
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "516850": {
@@ -38040,11 +38202,17 @@
             "close": 0.68,
             "high": 0.683,
             "low": 0.671
+          },
+          "2026-12-22": {
+            "open": 0.679,
+            "close": 0.672,
+            "high": 0.687,
+            "low": 0.671
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       },
       "560620": {
@@ -39075,18 +39243,24 @@
             "close": 0.938,
             "high": 0.948,
             "low": 0.936
+          },
+          "2026-12-22": {
+            "open": 0.935,
+            "close": 0.942,
+            "high": 0.942,
+            "low": 0.933
           }
         },
-        "bar_count": 171,
+        "bar_count": 172,
         "first": "2026-04-13",
-        "last": "2026-12-21",
+        "last": "2026-12-22",
         "fresh_for_as_of": true
       }
     },
-    "updated_at": "2026-12-21T19:52:33+00:00",
+    "updated_at": "2026-12-22T15:18:16+00:00",
     "published_bar_preservation": {
       "status": "used",
-      "candidate_as_of": "2026-12-21",
+      "candidate_as_of": "2026-12-22",
       "codes": [
         "159666",
         "159697",
@@ -44254,7 +44428,7 @@
     "strategy_id": "FLEX_AGGRESSIVE",
     "mode": "aggressive",
     "as_of": "2026-12-22",
-    "marks_as_of": "2026-12-21",
+    "marks_as_of": "2026-12-22",
     "status": "OFFICIAL_PENDING",
     "headline_cn": "2026-12-22 正式 Flex 策略待生成",
     "items": [],
@@ -45613,7 +45787,7 @@
       "strategy_publication_status": "OFFICIAL_PENDING",
       "official_strategy_pending": true,
       "strategy_provisional": false,
-      "marks_as_of": "2026-12-21",
+      "marks_as_of": "2026-12-22",
       "marks_quality": "OK",
       "risk_check_status": "CLEAR",
       "complete": false
