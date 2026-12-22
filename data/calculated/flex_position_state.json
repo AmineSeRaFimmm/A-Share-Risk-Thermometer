@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "mode": "aggressive",
   "core": {
     "status": "flat",
@@ -21,8 +21,8 @@
     "entry_signal_date": "2026-12-11",
     "entry_date": "2026-12-14",
     "exit_due_date": "2026-12-23",
-    "days_held": 6,
-    "days_remaining": 2,
+    "days_held": 7,
+    "days_remaining": 1,
     "stage_id": "FALLING_HARD",
     "names": [
       "有色金属",
@@ -1334,6 +1334,70 @@
         }
       ],
       "execution_basis": "ETF_OPEN_CONFIRMED"
+    },
+    {
+      "event_type": "EXIT",
+      "close_code": "DEFAULT_NO_STAGE",
+      "reason_cn": "卫星已持有 7 日 ≥ 默认 5 日，且当日无 high/observe 阶段，按默认路径平仓",
+      "days_held": 7,
+      "id": "satellite:2026-12-11:2026-12-14:2026-12-22:DEFAULT_NO_STAGE",
+      "sleeve": "satellite",
+      "trigger_date": "2026-12-22",
+      "signal_date": "2026-12-22",
+      "execution_date": "2026-12-23",
+      "execution_status": "PENDING",
+      "execution_bar_complete": false,
+      "position": {
+        "status": "open",
+        "entry_signal_date": "2026-12-11",
+        "entry_date": "2026-12-14",
+        "exit_due_date": "2026-12-23",
+        "days_held": 7,
+        "days_remaining": 1,
+        "stage_id": "FALLING_HARD",
+        "names": [
+          "有色金属",
+          "煤炭",
+          "基础化工",
+          "电力设备"
+        ],
+        "weights": {
+          "有色金属": 0.3741,
+          "煤炭": 0.2996,
+          "基础化工": 0.1902,
+          "电力设备": 0.136
+        },
+        "etf_code": null,
+        "execution_mode": "T_PLUS_1_OPEN",
+        "entry_price_type": "open",
+        "planned_hold_days": null
+      },
+      "reentry_policy": "NO_SIGNAL_ON_EXIT_SESSION_NEXT_SESSION_SIGNAL",
+      "event_id": "satellite:2026-12-11:2026-12-14:2026-12-22:DEFAULT_NO_STAGE",
+      "signal_id": "2026-12-11",
+      "requires_open_marks": true,
+      "members": [
+        {
+          "name": "有色金属",
+          "etf_code": "512400",
+          "weight_in_sleeve": 0.3741
+        },
+        {
+          "name": "煤炭",
+          "etf_code": "515220",
+          "weight_in_sleeve": 0.2996
+        },
+        {
+          "name": "基础化工",
+          "etf_code": "516020",
+          "weight_in_sleeve": 0.1902
+        },
+        {
+          "name": "电力设备",
+          "etf_code": "516850",
+          "weight_in_sleeve": 0.136
+        }
+      ]
     }
   ],
   "cooldown_through": {
@@ -1383,9 +1447,9 @@
     "transaction_cost_bps_one_way": 1.0,
     "return_formula": "sum(weight * close / entry_open) / (1 + entry_cost_rate) - 1",
     "status": "CLEAR",
-    "checked_through": "2026-12-21",
-    "latest_return": 0.015456570166933359,
-    "days_held": 6,
+    "checked_through": "2026-12-22",
+    "latest_return": 0.013156344915345342,
+    "days_held": 7,
     "reason_cn": "截至共同 EOD 尚未触发卫星止盈止损"
   }
 }
