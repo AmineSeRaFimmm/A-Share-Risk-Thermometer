@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "mode": "aggressive",
   "core": {
     "status": "flat",
@@ -17,25 +17,15 @@
     "planned_hold_days": null
   },
   "satellite": {
-    "status": "open",
-    "entry_signal_date": "2026-12-11",
-    "entry_date": "2026-12-14",
-    "exit_due_date": "2026-12-23",
-    "days_held": 7,
-    "days_remaining": 1,
-    "stage_id": "FALLING_HARD",
-    "names": [
-      "有色金属",
-      "煤炭",
-      "基础化工",
-      "电力设备"
-    ],
-    "weights": {
-      "有色金属": 0.3741,
-      "煤炭": 0.2996,
-      "基础化工": 0.1902,
-      "电力设备": 0.136
-    },
+    "status": "flat",
+    "entry_signal_date": null,
+    "entry_date": null,
+    "exit_due_date": null,
+    "days_held": 0,
+    "days_remaining": 0,
+    "stage_id": null,
+    "names": [],
+    "weights": {},
     "etf_code": null,
     "execution_mode": "T_PLUS_1_OPEN",
     "entry_price_type": "open",
@@ -1345,8 +1335,8 @@
       "trigger_date": "2026-12-22",
       "signal_date": "2026-12-22",
       "execution_date": "2026-12-23",
-      "execution_status": "PENDING",
-      "execution_bar_complete": false,
+      "execution_status": "EXECUTED",
+      "execution_bar_complete": true,
       "position": {
         "status": "open",
         "entry_signal_date": "2026-12-11",
@@ -1397,11 +1387,12 @@
           "etf_code": "516850",
           "weight_in_sleeve": 0.136
         }
-      ]
+      ],
+      "execution_basis": "ETF_OPEN_CONFIRMED"
     }
   ],
   "cooldown_through": {
-    "satellite": "2026-12-10",
+    "satellite": "2026-12-23",
     "core": "2026-12-14"
   },
   "satellite_risk_check": {
