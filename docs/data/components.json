@@ -1,45 +1,45 @@
 {
-  "trade_date": "2026-12-22",
-  "temperature_mode": "OFFICIAL_CLOSE",
+  "trade_date": "2026-12-23",
+  "temperature_mode": "CLOSE_PENDING",
   "components": [
     {
       "key": "avix_percentile_2y",
       "name": "AVIX两年分位",
-      "score": 21.2302,
+      "score": 19.8413,
       "weight": 0.28,
-      "contribution": 5.9444,
+      "contribution": 5.5556,
       "observed": true,
-      "raw_value": 16.9258,
-      "source": "OFFICIAL_CLOSE",
-      "quote_time": "2026-12-22",
+      "raw_value": 16.8776,
+      "source": "SINA_AKSHARE_REALTIME_MONTH_MID",
+      "quote_time": "2026-12-23T15:14:20+08:00",
       "fetch_time": null,
-      "quality": "WARN_QVIX_REALTIME_PROXY"
+      "quality": "TIME_UNVERIFIED"
     },
     {
       "key": "avix_zscore_1y",
       "name": "AVIX Z-score",
-      "score": 29.2677,
+      "score": 28.7018,
       "weight": 0.14,
-      "contribution": 4.0975,
+      "contribution": 4.0183,
       "observed": true,
-      "raw_value": 16.9258,
-      "source": "OFFICIAL_CLOSE",
-      "quote_time": "2026-12-22",
+      "raw_value": 16.8776,
+      "source": "SINA_AKSHARE_REALTIME_MONTH_MID",
+      "quote_time": "2026-12-23T15:14:20+08:00",
       "fetch_time": null,
-      "quality": "WARN_QVIX_REALTIME_PROXY"
+      "quality": "TIME_UNVERIFIED"
     },
     {
       "key": "avix_5d_change",
       "name": "AVIX 5日变化",
-      "score": 36.9146,
+      "score": 37.0675,
       "weight": 0.08,
-      "contribution": 2.9532,
+      "contribution": 2.9654,
       "observed": true,
-      "raw_value": 16.9258,
-      "source": "OFFICIAL_CLOSE",
-      "quote_time": "2026-12-22",
+      "raw_value": 16.8776,
+      "source": "SINA_AKSHARE_REALTIME_MONTH_MID",
+      "quote_time": "2026-12-23T15:14:20+08:00",
       "fetch_time": null,
-      "quality": "WARN_QVIX_REALTIME_PROXY"
+      "quality": "TIME_UNVERIFIED"
     },
     {
       "key": "qvix_confirmation",
@@ -49,62 +49,62 @@
       "contribution": 7.2,
       "observed": true,
       "raw_value": 20.73,
-      "source": "OPTBBS_300ETF_EOD_QVIX_PROXY_CROSSCHECKED_EASTMONEY_DELAYED",
-      "quote_time": "2026-12-22T15:00:57+08:00",
+      "source": "AKSHARE_300ETF_MIN_QVIX_PROXY",
+      "quote_time": "2026-12-23T15:00:57+08:00",
       "fetch_time": null,
-      "quality": "CROSS_CONFIRMED|DELAYED|EOD_PROVISIONAL|PROXY"
+      "quality": "CROSSCHECKED|PROXY"
     },
     {
       "key": "realized_vol_percentile",
       "name": "实现波动率",
-      "score": 73.8095,
+      "score": 66.8651,
       "weight": 0.12,
-      "contribution": 8.8571,
+      "contribution": 8.0238,
       "observed": true,
-      "raw_value": null,
-      "source": "OFFICIAL_CLOSE",
-      "quote_time": "2026-12-22",
-      "fetch_time": null,
-      "quality": "WARN_QVIX_REALTIME_PROXY"
+      "raw_value": 17.5587,
+      "source": "EASTMONEY_INDEX_QUOTE_RT",
+      "quote_time": null,
+      "fetch_time": "2026-12-23T15:14:25+08:00",
+      "quality": "REALTIME_INDEX"
     },
     {
       "key": "drawdown_pressure",
       "name": "回撤压力",
-      "score": 96.4974,
+      "score": 97.2746,
       "weight": 0.12,
-      "contribution": 11.5797,
+      "contribution": 11.673,
       "observed": true,
-      "raw_value": null,
-      "source": "OFFICIAL_CLOSE",
-      "quote_time": "2026-12-22",
-      "fetch_time": null,
-      "quality": "WARN_QVIX_REALTIME_PROXY"
+      "raw_value": -0.1301,
+      "source": "EASTMONEY_INDEX_QUOTE_RT",
+      "quote_time": null,
+      "fetch_time": "2026-12-23T15:14:25+08:00",
+      "quality": "REALTIME_INDEX"
     },
     {
       "key": "market_breadth_pressure",
       "name": "市场宽度",
-      "score": 90.1895,
+      "score": 87.4322,
       "weight": 0.1,
-      "contribution": 9.0189,
+      "contribution": 8.7432,
       "observed": true,
-      "raw_value": null,
-      "source": "OFFICIAL_CLOSE",
-      "quote_time": "2026-12-22",
+      "raw_value": 0.1263,
+      "source": "PARSE_EM_ZDFENBU",
+      "quote_time": null,
       "fetch_time": null,
-      "quality": "WARN_QVIX_REALTIME_PROXY"
+      "quality": "SINGLE_SOURCE"
     },
     {
       "key": "turnover_stress",
       "name": "成交压力",
-      "score": 2.5593,
+      "score": 1.6297,
       "weight": 0.04,
-      "contribution": 0.1024,
+      "contribution": 0.0652,
       "observed": true,
-      "raw_value": null,
-      "source": "OFFICIAL_CLOSE",
-      "quote_time": "2026-12-22",
-      "fetch_time": null,
-      "quality": "WARN_QVIX_REALTIME_PROXY"
+      "raw_value": 0.8196,
+      "source": "EASTMONEY_INDEX_QUOTE_RT",
+      "quote_time": null,
+      "fetch_time": "2026-12-23T15:14:25+08:00",
+      "quality": "SESSION_NORMALIZED"
     }
   ]
 }

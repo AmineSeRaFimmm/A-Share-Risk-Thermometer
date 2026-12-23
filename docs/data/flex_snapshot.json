@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "revision": "c6264c31f2d1a483e1f768a90e9eb2ed76dcf0e4e201d2051ab7ba523f442eb5",
-  "built_at": "2026-12-23T01:36:50+08:00",
+  "revision": "f0894b89e80ed1e4a6d6c87002b2cb77d4c1bfb12ede33911f1b58076a0e5615",
+  "built_at": "2026-12-23T15:14:45+08:00",
   "strategy_as_of": "2026-12-22",
   "marks_as_of": "2026-12-22",
   "marks_quality": "OK",
-  "strategy_publication_status": "CURRENT",
-  "official_strategy_pending": false,
+  "strategy_publication_status": "OFFICIAL_PENDING",
+  "official_strategy_pending": true,
   "calendar_coverage_through": "2026-12-31",
   "stage_playbook": {
     "title": "风险温度分阶段交易指令（严格研究版）",
@@ -43807,10 +43807,10 @@
     "schema_version": 2,
     "strategy_id": "FLEX_AGGRESSIVE",
     "mode": "aggressive",
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "marks_as_of": "2026-12-22",
     "status": "ACTION",
-    "headline_cn": "2026-12-22 有 1 项处于执行窗口的策略动作",
+    "headline_cn": "2026-12-23 有 1 项处于执行窗口的策略动作",
     "items": [
       {
         "event_type": "EXIT",
@@ -45317,15 +45317,15 @@
       "label_cn": "信号交易日至执行交易日收盘"
     },
     "data_quality": {
-      "report_as_of": "2026-12-22",
+      "report_as_of": "2026-12-23",
       "strategy_as_of": "2026-12-22",
-      "strategy_publication_status": "CURRENT",
-      "official_strategy_pending": false,
+      "strategy_publication_status": "OFFICIAL_PENDING",
+      "official_strategy_pending": true,
       "strategy_provisional": false,
       "marks_as_of": "2026-12-22",
       "marks_quality": "OK",
       "risk_check_status": "CLEAR",
-      "complete": true
+      "complete": false
     },
     "provenance": {
       "source": "FLEX_ENGINE_ATOMIC_SNAPSHOT",
