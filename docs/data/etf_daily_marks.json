@@ -5,10 +5,17 @@
   "as_of": "2026-12-24",
   "start": "2026-08-26",
   "source": "AKSHARE_FUND_ETF_HIST_EM",
-  "fetch_workers": 1,
+  "fetch_workers": 4,
   "not_broker_feed": true,
   "required_codes": [
-    "510300"
+    "159928",
+    "159998",
+    "510300",
+    "512400",
+    "512980",
+    "515220",
+    "516020",
+    "516850"
   ],
   "coverage_codes": [
     "159666",
@@ -30510,7 +30517,7 @@
       "fresh_for_as_of": true
     }
   },
-  "updated_at": "2026-12-24T15:04:53+00:00",
+  "updated_at": "2026-12-24T15:11:00+00:00",
   "published_bar_preservation": {
     "status": "used",
     "candidate_as_of": "2026-12-24",

@@ -1,110 +1,110 @@
 {
-  "trade_date": "2026-12-23",
+  "trade_date": "2026-12-24",
   "temperature_mode": "OFFICIAL_CLOSE",
   "components": [
     {
       "key": "avix_percentile_2y",
       "name": "AVIX两年分位",
-      "score": 21.2302,
+      "score": 13.2937,
       "weight": 0.28,
-      "contribution": 5.9444,
+      "contribution": 3.7222,
       "observed": true,
-      "raw_value": 16.9156,
+      "raw_value": 16.3528,
       "source": "OFFICIAL_CLOSE",
-      "quote_time": "2026-12-23",
+      "quote_time": "2026-12-24",
       "fetch_time": null,
-      "quality": "WARN_QVIX_REALTIME_PROXY"
+      "quality": "WARN_QVIX_MISSING"
     },
     {
       "key": "avix_zscore_1y",
       "name": "AVIX Z-score",
-      "score": 29.0642,
+      "score": 23.6654,
       "weight": 0.14,
-      "contribution": 4.069,
+      "contribution": 3.3132,
       "observed": true,
-      "raw_value": 16.9156,
+      "raw_value": 16.3528,
       "source": "OFFICIAL_CLOSE",
-      "quote_time": "2026-12-23",
+      "quote_time": "2026-12-24",
       "fetch_time": null,
-      "quality": "WARN_QVIX_REALTIME_PROXY"
+      "quality": "WARN_QVIX_MISSING"
     },
     {
       "key": "avix_5d_change",
       "name": "AVIX 5日变化",
-      "score": 37.4893,
+      "score": 33.9893,
       "weight": 0.08,
-      "contribution": 2.9991,
+      "contribution": 2.7191,
       "observed": true,
-      "raw_value": 16.9156,
+      "raw_value": 16.3528,
       "source": "OFFICIAL_CLOSE",
-      "quote_time": "2026-12-23",
+      "quote_time": "2026-12-24",
       "fetch_time": null,
-      "quality": "WARN_QVIX_REALTIME_PROXY"
+      "quality": "WARN_QVIX_MISSING"
     },
     {
       "key": "qvix_confirmation",
       "name": "QVIX确认",
-      "score": 60.0,
+      "score": 50.0,
       "weight": 0.12,
-      "contribution": 7.2,
-      "observed": true,
-      "raw_value": 20.73,
-      "source": "OPTBBS_300ETF_EOD_QVIX_PROXY_CROSSCHECKED_EASTMONEY_DELAYED",
-      "quote_time": "2026-12-23T15:00:57+08:00",
+      "contribution": 6.0,
+      "observed": false,
+      "raw_value": null,
+      "source": null,
+      "quote_time": null,
       "fetch_time": null,
-      "quality": "CROSS_CONFIRMED|DELAYED|EOD_PROVISIONAL|PROXY"
+      "quality": null
     },
     {
       "key": "realized_vol_percentile",
       "name": "实现波动率",
-      "score": 66.8651,
+      "score": 67.0635,
       "weight": 0.12,
-      "contribution": 8.0238,
+      "contribution": 8.0476,
       "observed": true,
       "raw_value": null,
       "source": "OFFICIAL_CLOSE",
-      "quote_time": "2026-12-23",
+      "quote_time": "2026-12-24",
       "fetch_time": null,
-      "quality": "WARN_QVIX_REALTIME_PROXY"
+      "quality": "WARN_QVIX_MISSING"
     },
     {
       "key": "drawdown_pressure",
       "name": "回撤压力",
-      "score": 97.2748,
+      "score": 90.4757,
       "weight": 0.12,
-      "contribution": 11.673,
+      "contribution": 10.8571,
       "observed": true,
       "raw_value": null,
       "source": "OFFICIAL_CLOSE",
-      "quote_time": "2026-12-23",
+      "quote_time": "2026-12-24",
       "fetch_time": null,
-      "quality": "WARN_QVIX_REALTIME_PROXY"
+      "quality": "WARN_QVIX_MISSING"
     },
     {
       "key": "market_breadth_pressure",
       "name": "市场宽度",
-      "score": 87.4322,
+      "score": 34.9331,
       "weight": 0.1,
-      "contribution": 8.7432,
+      "contribution": 3.4933,
       "observed": true,
       "raw_value": null,
       "source": "OFFICIAL_CLOSE",
-      "quote_time": "2026-12-23",
+      "quote_time": "2026-12-24",
       "fetch_time": null,
-      "quality": "WARN_QVIX_REALTIME_PROXY"
+      "quality": "WARN_QVIX_MISSING"
     },
     {
       "key": "turnover_stress",
       "name": "成交压力",
-      "score": 1.6297,
+      "score": 0.0,
       "weight": 0.04,
-      "contribution": 0.0652,
+      "contribution": 0.0,
       "observed": true,
       "raw_value": null,
       "source": "OFFICIAL_CLOSE",
-      "quote_time": "2026-12-23",
+      "quote_time": "2026-12-24",
       "fetch_time": null,
-      "quality": "WARN_QVIX_REALTIME_PROXY"
+      "quality": "WARN_QVIX_MISSING"
     }
   ]
 }
