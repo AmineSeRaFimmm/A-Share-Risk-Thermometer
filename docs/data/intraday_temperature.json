@@ -1,17 +1,17 @@
 {
   "status": "ok",
-  "trade_date": "2026-12-24",
+  "trade_date": "2026-12-25",
   "sample_count": 1,
   "eligible_count": 1,
   "excluded_count": 0,
   "has_final": true,
-  "first_sample_at": "2026-12-24T15:00:00+08:00",
-  "last_sample_at": "2026-12-24T15:00:00+08:00",
+  "first_sample_at": "2026-12-25T15:00:00+08:00",
+  "last_sample_at": "2026-12-25T15:00:00+08:00",
   "rows": [
     {
-      "sampled_at": "2026-12-24T15:00:00+08:00",
+      "sampled_at": "2026-12-25T15:00:00+08:00",
       "time": "15:00",
-      "risk_temperature": 38.2,
+      "risk_temperature": 35.4,
       "temperature_mode": "OFFICIAL_CLOSE",
       "temperature_mode_cn": "收盘正式",
       "is_final": true,
@@ -20,7 +20,7 @@
       "model_coverage_score": 88.0,
       "model_data_quality_score": 98.3,
       "model_missing_components": "QVIX",
-      "hs300_drawdown_60d": -0.1148,
+      "hs300_drawdown_60d": -0.1044,
       "breadth_mode": "STOCK_A",
       "breadth_quality": "OK",
       "breadth_source": "PARSE_EM_ZDFENBU",
@@ -135,12 +135,13 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
   ],
   "core_tail_signal": {
     "status": "FINAL",
     "status_cn": "已转正式收盘，尾盘窗口结束",
-    "trade_date": "2026-12-24",
+    "trade_date": "2026-12-25",
     "candidate": false,
     "stable": false,
     "actionable": false,
@@ -152,8 +153,8 @@
     "degraded_uncertainty": null,
     "latest_sample_state": "INVALID",
     "latest_sample_state_cn": "数据结构无效",
-    "last_sample_at": "2026-12-24T15:00:00+08:00",
-    "valid_until": "2026-12-24T15:15:00+08:00",
+    "last_sample_at": "2026-12-25T15:00:00+08:00",
+    "valid_until": "2026-12-25T15:15:00+08:00",
     "conditions": {
       "state": "INVALID",
       "eligible": false,
@@ -192,8 +193,8 @@
         "intraday_mode"
       ],
       "values": {
-        "risk_temperature": 38.2,
-        "hs300_drawdown_60d": -0.1148,
+        "risk_temperature": 35.4,
+        "hs300_drawdown_60d": -0.1044,
         "model_confidence": 86.5,
         "model_coverage_score": 88.0,
         "model_data_quality_score": 98.3,
