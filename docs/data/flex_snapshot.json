@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "revision": "38488f7cd50561b6990e0be38865dba80b895dc50dc8e92a05ac37a356845aeb",
-  "built_at": "2026-12-29T02:16:02+08:00",
+  "revision": "8ed0e95be6692f5c3fda8183c9a3dbcd3136b14bbc912d54b6ca3afd578e58a9",
+  "built_at": "2026-12-29T03:11:58+08:00",
   "strategy_as_of": "2026-12-28",
   "marks_as_of": "2026-12-28",
   "marks_quality": "OK",
@@ -40300,7 +40300,7 @@
         "fresh_for_as_of": true
       }
     },
-    "updated_at": "2026-12-28T18:14:09+00:00",
+    "updated_at": "2026-12-28T19:11:58+00:00",
     "published_bar_preservation": {
       "status": "used",
       "candidate_as_of": "2026-12-28",
