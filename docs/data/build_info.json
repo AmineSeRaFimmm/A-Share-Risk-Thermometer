@@ -1,10 +1,10 @@
 {
-  "build_time": "2026-12-30T23:33:03+08:00",
+  "build_time": "2026-12-31T00:20:04+08:00",
   "etf_marks_as_of": "2026-12-30",
   "etf_marks_quality": "OK",
   "etf_marks_revision": "2026-12-30|OK",
-  "flex_snapshot_revision": "fdf5a72bc5929114a3cc37d09a3453b874be7b02b14232964782af8fdc83d078",
-  "flex_snapshot_strategy_as_of": "2026-12-29",
-  "flex_snapshot_marks_as_of": "2026-12-29",
-  "revision_reason": "ETF_EOD_MARKS"
+  "flex_snapshot_revision": "cdb05b8f4f11ad5d7aad64608f8cf9ccd716827acd1d15b346b0d57794f8d6c9",
+  "flex_snapshot_strategy_as_of": "2026-12-30",
+  "flex_snapshot_marks_as_of": "2026-12-30",
+  "revision_reason": "SITE_BUILD"
 }
